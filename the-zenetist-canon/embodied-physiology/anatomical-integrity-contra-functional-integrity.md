@@ -63,7 +63,7 @@ The following distinctions extend the domain-realization record in `SN12-neural-
 | What is expressed? | Task, available output pathway, observable response, and contextual demand |
 | What changes with conditions? | Position, activity, elapsed time, recovery interval, and concurrent influences |
 | What is reported? | Experienced sensation, timing, localization, reproducibility, and stated uncertainty |
-| What remains unresolved? | Untested relations, competing explanations, technical limitations, and missing evidence |
+| What remains unresolved? | Untested relations, alternative explanations, technical limitations, and missing evidence |
 
 For example, a record may distinguish an anatomically intact pathway from its measured conduction, and conduction from the successful execution of an activity. No single measurement substitutes for the other objects of inquiry. A composite conclusion must name the relations examined and the relations still unknown.
 
@@ -79,7 +79,7 @@ A person's ability to perform one activity does not establish equivalent capacit
 
 ## 6. Investigative Implications
 
-The next question after a negative result is not necessarily another examination. It is whether the result resolves the proposed relation, narrows competing explanations, or leaves a different investigable question open. The answer may warrant review of prior findings, a different measurement, clinical reassessment, or no additional investigation. The decision depends on risk, expected information, feasibility, and the person's circumstances.
+The next question after a negative result is not necessarily another examination. It is whether the result resolves the proposed relation, narrows the range of plausible explanations, or leaves a different investigable question open. The answer may warrant review of prior findings, a different measurement, clinical reassessment, or no additional investigation. The decision depends on risk, expected information, feasibility, and the person's circumstances.
 
 Serious or progressive clinical warning signs require timely assessment. Some mechanisms remain unresolved after appropriate investigation.
 
