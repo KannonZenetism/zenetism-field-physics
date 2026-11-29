@@ -45,7 +45,7 @@ Such attempts inevitably result in **entropic dissolution** — the patterns col
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Neuroscience — Zenetist Canon  
 **Status:** Active  
-**Dependency:** `SN02-the-resonant-mind.md` · `SN03-neurodivergent-cognition-and-the-architecture-of-mind.md` · `SN07-collective-cognition-and-centropy-forward-social-architecture.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` · `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md` · `LM06-applied-structural-dynamics.md` · `LM07-collective-dynamics-recovery-formalism-and-the-khaonic-expression-ratio.md`  
+**Dependency:** `all-life-first-principle.md` §6.1 · `SN02-the-resonant-mind.md` · `SN03-neurodivergent-cognition-and-the-architecture-of-mind.md` · `SN07-collective-cognition-and-centropy-forward-social-architecture.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` · `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md` · `LM06-applied-structural-dynamics.md` · `LM07-collective-dynamics-recovery-formalism-and-the-khaonic-expression-ratio.md`  
 
 ---
 
@@ -184,12 +184,14 @@ Universal worth does not entail identical consideration for every microbe and se
 
 ### 4.1 Structural Description
 
-Embodiment at the metric terminus (L₁ / IL₁) entails corporeal density — weight, constraint, and hunger. It remains a structural tragedy that life feeds upon life. This is not moral failure but structural condition: the corporeal realm operates through consumption as an inherent feature of its density.
+Embodiment at the metric terminus (L₁ / IL₁) entails corporeal density — weight, constraint, and hunger. It remains a structural tragedy that life feeds upon life. The need for nourishment describes a condition of embodiment. Ethical assessment concerns the act and the beings affected.
 
 The Coherence Standard evaluates this structurally:
 
-- **Centropic orientation within embodiment:** Seek integration; minimize harm; practice restraint, care, and reverence. Where consumption is necessary, honor the life given for life sustained.
+- **Centropic orientation within embodiment:** Seek integration; minimize harm; practice restraint, care, and reverence. Where nourishment requires taking life, acknowledge the harm involved. Necessity confers no ethical entitlement to that life, and gratitude cannot make the taking voluntary.
 - **Entropic orientation within embodiment:** Accept taking as default; maximize consumption; treat other life as resource. This is the prevailing civilizational mode (`SN07-collective-cognition-and-centropy-forward-social-architecture.md` §3.1).
+
+See `all-life-first-principle.md` §6.1 for the distinction between taking and voluntary provision.
 
 ### 4.2 The Impulse Toward Least Harm
 
@@ -364,7 +366,7 @@ SN09 establishes:
 
 **Discipline:** Structural Neuroscience  
 **Document:** `SN09-the-all-life-first-principle.md`  
-**Dependency:** `SN02-the-resonant-mind.md` · `SN03-neurodivergent-cognition-and-the-architecture-of-mind.md` · `SN07-collective-cognition-and-centropy-forward-social-architecture.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` · `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md` · `LM06-applied-structural-dynamics.md` · `LM07-collective-dynamics-recovery-formalism-and-the-khaonic-expression-ratio.md`  
+**Dependency:** `all-life-first-principle.md` §6.1 · `SN02-the-resonant-mind.md` · `SN03-neurodivergent-cognition-and-the-architecture-of-mind.md` · `SN07-collective-cognition-and-centropy-forward-social-architecture.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` · `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md` · `LM06-applied-structural-dynamics.md` · `LM07-collective-dynamics-recovery-formalism-and-the-khaonic-expression-ratio.md`  
 **Relation:** Ninth foundational document of Structural Neuroscience; extends the cognitive architecture framework to encompass all awareness across all substrates; formalizes the All-Life-First Principle within SN  
 
 Future expansions may include:

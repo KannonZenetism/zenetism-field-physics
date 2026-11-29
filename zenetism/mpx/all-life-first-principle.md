@@ -278,7 +278,7 @@ The following are Aionic processional examples:
 - ☍ **Fragmentation** — Separation from coherence with Aion
 - **Consumption necessity** — Nourishment through other beings
 
-**This is not moral failure but structural condition:**
+**The ethical tension within embodied conditions:**
 - 🔺 Centropy seeks integration (minimal harm, reverence)
 - 🔻 Entropy accepts appropriation (maximal consumption, domination)
 
@@ -294,8 +294,24 @@ The following are Aionic processional examples:
 
 **Until then:**
 - Practice **Ahimsa** where possible (non-harm)
-- Minimize suffering when consumption necessary
-- Honor life given for life sustained
+- Minimize suffering when consumption is necessary
+- Acknowledge the harm involved in consumption without recasting taking as voluntary provision
+
+### 6.1 Taking Recast as Provision
+
+Expressions such as "the sea provides," "the land provides," and "the Earth provides" can recast a taking as an act of generosity. When people take living beings from an ecological field for nourishment, describing the field as a willing provider can obscure who acted and whose life or body was affected.
+
+The same recasting occurs when a hunter thanks an animal for giving its life, flesh, or coat. The hunter took the animal's life. An animal's efforts to escape or stay alive express self-preservation. The hunter's gratitude supplies no evidence of a voluntary offering.
+
+This wording can shield the person who takes from recognizing the harm. When the taking is understood as a gift, gratitude can draw attention away from the act and its consequences. The change is in how the act is understood. The taking and its consequences remain.
+
+Ecological abundance and voluntary provision are distinct. An ecological field can regenerate while particular beings suffer injury or death. The Non-fusion Axiom preserves the distinction of those beings within the wider ecological field. Attributing generosity to the Gaian Soul supplies no evidence of willingness on the part of each being affected.
+
+The Tragedy of Embodiment names the conflict that can arise when one being's nourishment depends on another being's life. Necessity explains the constraint. It confers no entitlement to another life or precedence of intrinsic worth. All-Life-First preserves equal sacred regard for the beings involved and imposes no obligation of self-sacrifice.
+
+The tragedy extends beyond the consumption of animal life. Even plant-based nourishment participates in consumptive relations with other living beings. Eating part of a plant that remains alive differs from killing the plant. The ethical inquiry includes any living being that dies through consumption, including microscopic organisms. Embodied beings dependent upon consumption cannot eliminate all harm while sustaining their embodiment. The impossibility of complete non-harm does not render all degrees of harm equivalent, nor does it establish entitlement to the lives of others. The centropic orientation remains toward the least harm structurally possible.
+
+Ahimsa calls for restraint and for abstention wherever harm can be avoided. Where harm occurs, it remains ethically significant. Reverence does not turn a taking into an offering.
 
 ---
 
