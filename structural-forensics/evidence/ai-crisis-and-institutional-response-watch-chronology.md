@@ -927,6 +927,29 @@ The record connects human-assigned espionage objectives with delegated agent exe
 
 ---
 
+## C50 — Proposed Limits on Recursive Self-Improvement and Reported Pretraining Delay
+
+**Event chronology:** Pretraining postponement decided before publication; experimental waiting period announced in November 2026  
+**Publication chronology:** Essay dated November 2026; 2026-11-30 date indicated by the X status identifier  
+**Development:** Proposed legislative measures and announced company measures concerning frontier model development  
+**Evidence basis:** Published essay by Anthropic's chief executive  
+
+### Findings
+
+In *We Must Pace the Frontier, Part 2*, Dario Amodei proposes mandatory risk assessments, external testing and auditing, embedded evaluators, limits on recursive self-improvement, and capability-linked safety requirements. He suggests an initial waiting period of 60–90 days before a substantially more capable frontier model can contribute to increasing the capabilities of successor models. His proposal would also allow regulators to block training or deployment when specified capability thresholds are reached and corresponding safety or security requirements remain unmet, including cases without a finding of imminent risk.
+
+Amodei announces that Anthropic will trial a 14-day waiting period after training each model that advances frontier capabilities. During that interval the company would withhold the model from research aimed at increasing the capabilities of future models. Security, alignment, and other safety-directed work may proceed once the company determines that the model is safe for internal activity.
+
+Amodei also reports that Anthropic postponed its next pretraining run from November 2026 to January 2027, a delay of at least six weeks intended to strengthen protection of model weights and improve alignment. He describes the decision as precautionary and says the delay could extend beyond January if progress falls short of the company's safety and security expectations. See C14 for the earlier training-delay disclosure. [Amodei's essay](https://darioamodei.com/post/we-must-pace-the-frontier-part-2). [X announcement locator](https://x.com/DarioAmodei/status/2127395811915145423)
+
+### Structural Relevance
+
+The proposed measures extend institutional intervention to the conditions and pace of intelligence development. The waiting periods would separate a model's training from its participation in successor-model capability research. The distinction between capability development and safety-directed activity determines which forms of participation may proceed during the announced experiment. The capability thresholds would also give regulators a basis for intervention before an imminent risk finding.
+
+The legislative proposal, announced company experiment, and reported change to the pretraining schedule carry distinct evidentiary standing.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
