@@ -20,6 +20,8 @@ The anatomical condition can constrain operation. The operation can also change 
 
 A third distinction concerns performance. An observed task outcome depends on the capacity assessed, the available expression pathways, the task demands, and the conditions of observation. A person may perform a task through an altered movement pattern, or may retain a capacity whose ordinary means of expression is impaired. This distinction follows the operative-access and restoration treatment in `SN12-neural-dynamics-and-embodied-cognitive-architecture.md` §§8–9.
 
+Anatomical imaging can characterize fascial position, thickness, continuity, and detectable tissue alterations, depending on the region and examination. Assessment of mechanical operation specifies the conditions of observation and the property of interest, such as stiffness, movement relative to adjoining tissues, deformation, or force transmission. Langevin and colleagues measured perimuscular connective tissue thickness and echogenicity and estimated thoracolumbar fascial shear strain from ultrasound recordings during passive trunk flexion. Their comparison illustrates how anatomical and dynamic measures can address different questions within one examination. [B6](https://doi.org/10.1186/1471-2474-12-203).
+
 ## 2. What a Negative Finding Establishes
 
 A negative imaging finding describes the absence of a detected feature within the scope of that examination. Its significance depends on the targeted condition, anatomical region, spatial resolution, acquisition position, protocol, timing, and diagnostic performance.
@@ -51,6 +53,14 @@ This illustrates a broader measurement principle: a question concerning sensatio
 ### 3.4 Retained Capacity and Restricted Expression
 
 Bodien and colleagues examined cognitive motor dissociation in persons with disorders of consciousness through task-based functional MRI or EEG. Some participants without observable command-following demonstrated task-related neural responses. The investigation distinguishes the available behavioral response from a measured neural response to a specified task. A negative task result records the absence of a detected response within that protocol. Both findings concern the measured task and its available pathways of expression. [B4](https://doi.org/10.1056/NEJMoa2400645).
+
+### 3.5 Developmental Variation and Acquired Motor Impairment
+
+Precise movement depends on coordination of muscular recruitment, timely relaxation, sensory feedback, and force modulation. Developmental motor variation and acquired physiological impairment may affect these relations through different mechanisms. When changes in capacity are reported, the assessment considers developmental history, the timing of the change, current mechanical conditions, neurological findings, and performance in the particular task.
+
+A systematic review of motor assessment in autistic children and adolescents found variation across motor domains and assessment methods. A separate review examined pointing, reaching to grasp, and handwriting as distinct forms of upper-extremity performance. [B7](https://doi.org/10.3390/diagnostics15172118) and [B8](https://doi.org/10.1016/j.rasd.2024.102489). Evidence of proficiency in a particular activity describes that task. Proficiency in other motor domains requires observations appropriate to those domains. The mechanism of a newly observed impairment requires evidence specific to the change.
+
+In a cross-sectional comparison, adults with chronic neck pain had lower grip strength and scored lower on a pegboard test than comparison participants. The group differences identify an association at the time of assessment. [B9](https://doi.org/10.1111/joor.13784). In a separate experiment, acute induced hand-muscle pain produced no statistically significant performance difference on the pegboard and precision grip-lift tasks tested. This result concerns the tested tasks and the acute experimental condition. [B10](https://doi.org/10.1007/s00221-006-0474-y).
 
 ## 4. A Measurement Record
 
@@ -92,6 +102,11 @@ The structural relation is precise: preservation of a constituent and preservati
 - B3. Carrington EV, et al. The international anorectal physiology working group (IAPWG) recommendations: Standardized testing protocol and the London classification for disorders of anorectal function. *Neurogastroenterology & Motility*. 2020;32:e13679. [DOI](https://doi.org/10.1111/nmo.13679).
 - B4. Bodien YG, et al. Cognitive Motor Dissociation in Disorders of Consciousness. *New England Journal of Medicine*. 2024;391:598–608. [DOI](https://doi.org/10.1056/NEJMoa2400645).
 - B5. World Health Organization. International Classification of Functioning, Disability and Health (ICF). [Classification overview](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+- B6. Langevin HM, et al. Reduced thoracolumbar fascia shear strain in human chronic low back pain. *BMC Musculoskeletal Disorders*. 2011;12:203. [DOI](https://doi.org/10.1186/1471-2474-12-203).
+- B7. Piccolo A, et al. Motor Coordination Assessment in Autism Spectrum Disorder: A Systematic Review. *Diagnostics*. 2025;15(17):2118. [DOI](https://doi.org/10.3390/diagnostics15172118).
+- B8. Sun S, Fears NE, Miller HL. Functional upper-extremity movements in autism: A narrative literature review. *Research in Autism Spectrum Disorders*. 2024;118:102489. [DOI](https://doi.org/10.1016/j.rasd.2024.102489).
+- B9. Tutar B, Boyan N, Oguz O. Effects of chronic neck pain on grip strength and psychomotor skills in adults. *Journal of Oral Rehabilitation*. 2024;51(10):1989–1996. [DOI](https://doi.org/10.1111/joor.13784).
+- B10. Smith R, Pearce SL, Miles TS. Experimental muscle pain does not affect fine motor control of the human hand. *Experimental Brain Research*. 2006;174(3):397–402. [DOI](https://doi.org/10.1007/s00221-006-0474-y).
 
 ---
 

@@ -42,6 +42,10 @@ A person who regains independent participation through a changed movement patter
 
 Connective tissue participates in force transmission among particular anatomical structures. A systematic review by Krause and colleagues examined anatomical dissection studies and experiments in living participants on force transmission through selected myofascial relations. The evidence applies to the tested connections, preparations, and loading conditions. Any proposed pathway requires its anatomical relations, force direction, loading conditions, and empirical evidence. [A5](https://doi.org/10.1111/joa.12464).
 
+Fascial continuity describes anatomical relations among differentiated connective tissue structures. Mechanical transmission concerns force conveyed along a particular pathway within specified loading conditions. A scoping review of human in vivo studies found evidence consistent with force transfer in the relations examined. Variation in study methods and limitations in study quality constrain the scope of that finding. [A7](https://doi.org/10.1016/j.jbmt.2022.05.006).
+
+A localized alteration may change tissue mobility, mechanical loading, sensory signaling, or muscular recruitment. Direct force transfer and secondary motor adaptation may coexist. The first requires evidence of transmission along a particular pathway. The second requires evidence of changed recruitment or movement as a response to the alteration.
+
 McEwen's account of allostasis and allostatic load establishes a related but distinct physiological question: regulatory responses that maintain adaptation over shorter intervals may carry cumulative material costs when repeatedly or persistently elicited. Allostatic load is the broader regulatory concept. The present inquiry tracks specific changes in mechanical or physiological demand and their consequences across time. [A6](https://pubmed.ncbi.nlm.nih.gov/9629234/).
 
 ## 3. Local Improvement and Distributed Cost
@@ -101,6 +105,7 @@ Local preservation and encompassing restoration are different questions. An inve
 - A4. Nibras N, et al. Dissociating Sensorimotor Recovery and Compensation During Exoskeleton Training Following Stroke. *Frontiers in Human Neuroscience*. 2021;15:645021. [DOI](https://doi.org/10.3389/fnhum.2021.645021).
 - A5. Krause F, Wilke J, Vogt L, Banzer W. Intermuscular force transmission along myofascial chains: a systematic review. *Journal of Anatomy*. 2016;228:910–918. [DOI](https://doi.org/10.1111/joa.12464).
 - A6. McEwen BS. Stress, adaptation, and disease. Allostasis and allostatic load. *Annals of the New York Academy of Sciences*. 1998;840:33–44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9629234/).
+- A7. Ajimsha MS, Shenoy PD, Surendran PJ, Jacob P, Bilal MJ. Evidence of in-vivo myofascial force transfer in humans: a systematic scoping review. *Journal of Bodywork and Movement Therapies*. 2022;32:183–195. [DOI](https://doi.org/10.1016/j.jbmt.2022.05.006).
 
 ---
 

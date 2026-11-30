@@ -66,6 +66,8 @@ For example, falling glucose can elicit autonomic counterregulation. Symptoms re
 
 Chemical exposures provide another distinct relation. Medication and dietary exposures may alter cardiovascular regulation, intestinal motility, or neural activity. A recorded response requires consideration of dose, timing, concurrent exposures, relevant physiological measurements, and alternative explanations. Shared metabolic processing does not establish a clinically significant drug interaction. Similar outward manifestations do not establish a shared biochemical mechanism.
 
+A preparation containing a particular chemical constituent may elicit a different physiological response from that constituent in isolation. In a human study, both regular and decaffeinated coffee stimulated gastric acid secretion, and each elicited a larger maximal acid response than caffeine alone on the study's cup-equivalent basis. [D10](https://doi.org/10.1056/NEJM197510302931803). A separate human study reported differences in gastric responses among coffees prepared from beans processed by different methods. [D11](https://pubmed.ncbi.nlm.nih.gov/1551346/). The exposure record can distinguish the preparation's composition and amount, the quantity of the constituent, concurrent intake, timing, and activity. Attribution to a particular constituent requires evidence specific to its contribution within that exposure configuration.
+
 The evidentiary distinction is fundamental: recognition of an expression is not identification of its initiating process. The experience remains part of the record while its causal interpretation remains subject to investigation.
 
 ## 5. From Interaction to Feedback
@@ -117,6 +119,8 @@ Distinct operations can participate in sustained interdependence. Investigation 
 - D7. Cryer PE, et al. Evaluation and management of adult hypoglycemic disorders: an Endocrine Society clinical practice guideline. *Journal of Clinical Endocrinology & Metabolism*. 2009;94(3):709–728. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19088155/).
 - D8. Rayas MS, Salehi M. Non-Diabetic Hypoglycemia. *Endotext*. Updated January 27, 2024. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK355894/).
 - D9. Naramore S, Aziz F, Alexander CP, Methratta S, Cilley R, Rocourt D. Fecal impaction causing pelvic venous compression and edema. *Pediatric Reports*. 2015;7(3):5999. [DOI](https://doi.org/10.4081/pr.2015.5999).
+- D10. Cohen S, Booth GH Jr. Gastric acid secretion and lower-esophageal-sphincter pressure in response to coffee and caffeine. *New England Journal of Medicine*. 1975;293(18):897–899. [DOI](https://doi.org/10.1056/NEJM197510302931803).
+- D11. Van Deventer G, et al. Lower esophageal sphincter pressure, acid secretion, and blood gastrin after coffee consumption. *Digestive Diseases and Sciences*. 1992;37(4):558–569. [PubMed](https://pubmed.ncbi.nlm.nih.gov/1551346/).
 
 ---
 
