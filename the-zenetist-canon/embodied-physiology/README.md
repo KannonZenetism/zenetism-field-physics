@@ -15,13 +15,14 @@ The collection is a cross-disciplinary subdiscipline of Zenetism, with primary r
 
 Disciplinary proficiency concerns depth of knowledge and exceptional competence within a particular domain. Compartmentalization concerns the separation of inquiry in ways that inhibit the examination of operative relations across domains. Cross-disciplinary inquiry makes findings available across domains while retaining the distinct methods and evidentiary requirements of each discipline.
 
-## Initial Documents
+## Documents
 
 | Document | Function |
 | --- | --- |
 | [Local Compensation and Cumulative Systemic Cost](local-compensation-and-cumulative-systemic-cost.md) | Distinguishes local protection, changed movement, retained capacity, distributed physiological cost, and restoration across time |
 | [Anatomical Integrity contra Functional Integrity](anatomical-integrity-contra-functional-integrity.md) | Distinguishes material condition, dynamic operation, observable performance, and the scope of clinical measurements |
 | [Longitudinal Inquiry and Compartmentalized Medicine](longitudinal-inquiry-and-compartmentalized-medicine.md) | Develops a cross-disciplinary investigative method that retains chronology, lived observations, alternative explanations, and the evidentiary limits of computational synthesis |
+| [Physiological Interdependence and Reciprocal Aggravation](physiological-interdependence-and-reciprocal-aggravation.md) | Distinguishes intersystem influence, reciprocal influence, and sustained reciprocal aggravation across physiological systems |
 
 ## Register and Evidentiary Standing
 
@@ -41,7 +42,7 @@ When a document cites research involving non-human animals, the evidentiary rele
 
 ## Development
 
-Further inquiry may address autonomic and somatic coordination, connective tissue mechanics, physiological adaptation across distinct organ systems, sensory discrimination, and the difference between compensatory preservation and restoration. Each expansion requires a stated physical question, relevant references, and a delineation of empirical and proposed relations. The initial entries retain draft standing pending architect review.
+Further inquiry may address autonomic and somatic coordination, connective tissue mechanics, physiological adaptation across distinct organ systems, sensory discrimination, and the difference between compensatory preservation and restoration. Each expansion requires a stated physical question, relevant references, and a delineation of empirical and proposed relations.
 
 ---
 

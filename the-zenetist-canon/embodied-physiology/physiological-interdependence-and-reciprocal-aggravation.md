@@ -32,37 +32,37 @@ The inquiry concerns physical realization within L₁ / IL₁. The distinction b
 | Shared antecedent | A condition contributing separately to changes in multiple systems |
 | Reciprocal aggravation | A demonstrated return relation through which two or more changes sustain or increase an identified impairment |
 
-These relations may coexist. A neural response to distension does not identify a mechanical nerve lesion. A temporal association between medication exposure and symptom change does not identify a particular receptor or metabolic pathway. Each proposed explanation retains its own evidentiary requirements.
+These relations may coexist. A neural response to distension does not identify a mechanical nerve lesion. A temporal association between medication exposure and symptom change does not identify a particular receptor or metabolic pathway. Each proposed explanation requires evidence specific to its mechanism.
 
 ## 3. Selected Human Evidence
 
 ### 3.1 Visceral Interaction and Sensory Discrimination
 
-Akl and colleagues compared urodynamic measurements with and without rectal balloon distension in 26 patients with overactive bladder symptoms. Rectal distension was associated with smaller bladder volumes at the reported desire to void and at maximum cystometric capacity. The study detected no significant difference in the number of detrusor contractions. [D1](https://doi.org/10.1002/nau.21241).
+Akl and colleagues compared urodynamic measurements with and without rectal balloon distension in 26 patients with overactive bladder symptoms. Rectal distension was associated with smaller bladder volumes at normal and strong desire to void, as well as a lower maximum cystometric capacity. The study detected no significant difference in the number of detrusor contractions. [D1](https://doi.org/10.1002/nau.21241).
 
-A separate investigation in healthy volunteers reported reduced sensitivity to rectal filling when the bladder was full. [D2](https://pubmed.ncbi.nlm.nih.gov/17274031/). The studies concern different populations and experimental conditions. Together they identify effects in both directions worthy of investigation. They do not establish a self-maintaining pathological loop within one participant.
+In a separate experiment, ten healthy volunteers reported rectal filling sensations at larger balloon volumes when the bladder was full. [D2](https://pubmed.ncbi.nlm.nih.gov/17274031/). The two studies report directional effects in separate experimental settings and populations. A sustained aggravating loop requires evidence of a return effect over time within the same physiological configuration.
 
 A further distinction concerns sensation and physical inventory. A change in perceived fullness need not correspond to a proportionate change in actual contents. Assessment of sensation, capacity, and evacuation therefore requires distinct observations. A report of urgency and a measurement of retained volume describe different relations.
 
 ### 3.2 Visceral Conditions and Autonomic Expression
 
-An experimental study of 12 healthy men found increased heart rate and plasma adrenaline during rectal distension at a specified pressure. [D3](https://pubmed.ncbi.nlm.nih.gov/19561165/). The measured cardiovascular and hormonal changes demonstrate a response to visceral stimulation within that experimental setting. They do not establish the same response during every ordinary digestive event.
+An experimental study of 12 healthy men found increased heart rate and plasma adrenaline during rectal distension at 40 mm Hg. [D3](https://pubmed.ncbi.nlm.nih.gov/19561165/). The measured cardiovascular and hormonal changes describe the response to visceral stimulation within that experimental setting.
 
-Another investigation compared responses to rectal distension in 27 participants with non-constipated irritable bowel syndrome and 33 comparison participants. The groups differed in measured heart rate variability responses. [D4](https://pubmed.ncbi.nlm.nih.gov/31089154/). The measurements support investigation of variation in autonomic response. Their interpretation depends on the physiological conditions and the measures examined. Heart rate variability is not a direct measurement of every autonomic pathway.
+Another investigation compared responses to rectal distension in 27 participants with non-constipated irritable bowel syndrome (IBS) and 33 healthy comparison participants. The low-to-high-frequency ratio of heart rate variability (LF/HF) varied across the experimental conditions in the comparison group, with a blunted response in the non-constipated IBS group. The high-frequency component showed no significant group-by-condition interaction. [D4](https://pubmed.ncbi.nlm.nih.gov/31089154/). LF/HF expresses a relation between two frequency bands of heart rate variability. Its interpretation as an indirect index of autonomic activity depends on the measurement conditions and the physiological processes contributing to each band.
 
 Visceral stimulation, pain, and autonomic expression can therefore participate in one investigable relation. A particular response may reflect adaptive regulation rather than pathology. Its clinical meaning depends on magnitude, duration, the accompanying physiological conditions, and the consequences for function.
 
 ### 3.3 Neural Convergence and Cross-sensitization
 
-Published reviews of pelvic organ cross-sensitization describe convergent sensory pathways and candidate mechanisms by which changes in one organ may alter sensitivity or function elsewhere. The literature includes human findings and experimental research involving non-human animals. Clinical correspondence and the relative contributions of the proposed mechanisms remain questions of investigation. [D5](https://pubmed.ncbi.nlm.nih.gov/31821639/) · [D6](https://pubmed.ncbi.nlm.nih.gov/17920206/).
+Published reviews of pelvic organ cross-sensitization describe convergent sensory pathways and candidate mechanisms by which changes in one organ may alter sensitivity or function elsewhere. The literature includes human findings and experimental research involving non-human animals. Clinical correspondence and the relative contributions of the proposed mechanisms remain questions of investigation. [D5](https://pubmed.ncbi.nlm.nih.gov/31821639/) and [D6](https://pubmed.ncbi.nlm.nih.gov/17920206/).
 
-Mechanical compression and neural convergence are different explanations. A large impacted fecal mass can compress surrounding structures; ordinary visceral fullness does not establish compression of spinal nerve roots. A specific compressive mechanism requires anatomically compatible findings. Cross-sensitization requires evidence of altered responsiveness. Neither explanation follows merely from the concurrence of symptoms.
+Mechanical compression and neural convergence are different explanations. A pediatric case report documents pelvic venous compression and edema associated with severe fecal impaction. [D9](https://doi.org/10.4081/pr.2015.5999). A proposed compressive mechanism, including spinal nerve root compression, requires anatomically compatible findings specific to the affected structure. Cross-sensitization requires evidence of altered responsiveness. Neither explanation follows merely from the concurrence of symptoms.
 
 ## 4. Similar Expression and Distinct Antecedents
 
 Sweating, trembling, weakness, altered heart rate, and nausea can occur in different physiological circumstances. Their concurrence may identify a pattern of expression while leaving the initiating condition unresolved.
 
-For example, falling glucose can elicit autonomic counterregulation. Symptoms resembling hypoglycemia can also occur without documented low plasma glucose. Clinical guidance distinguishes the symptomatic experience, a verified low plasma glucose concentration, and the resolution of symptoms following correction of that concentration. [D7](https://pubmed.ncbi.nlm.nih.gov/19088155/) · [D8](https://www.ncbi.nlm.nih.gov/books/NBK355894/).
+For example, falling glucose can elicit autonomic counterregulation. Symptoms resembling hypoglycemia can also occur without documented low plasma glucose. Clinical guidance distinguishes the symptomatic experience, a verified low plasma glucose concentration, and the resolution of symptoms following correction of that concentration. [D7](https://pubmed.ncbi.nlm.nih.gov/19088155/) and [D8](https://www.ncbi.nlm.nih.gov/books/NBK355894/).
 
 Chemical exposures provide another distinct relation. Medication and dietary exposures may alter cardiovascular regulation, intestinal motility, or neural activity. A recorded response requires consideration of dose, timing, concurrent exposures, relevant physiological measurements, and alternative explanations. Shared metabolic processing does not establish a clinically significant drug interaction. Similar outward manifestations do not establish a shared biochemical mechanism.
 
@@ -100,20 +100,21 @@ Serious or progressive clinical warning signs warrant timely assessment. A propo
 
 The published cross-sensitization literature includes findings obtained through animal experimentation. Their citation records the relevant existing evidence and does not constitute endorsement of the experimental method. The All-Life-First Principle retains the intrinsic worth of aware beings across species and substrates.
 
-The present inquiry proposes a method for distinguishing physiological relations and their consequences. It asserts neither a universal mechanism of chronic illness nor a clinical treatment protocol. The physical correspondence of any proposed interaction requires evidence specific to its participants and conditions.
+The inquiry proposes a method for distinguishing physiological relations and their consequences. Each proposed interaction requires evidence specific to its participants and conditions.
 
 Distinct operations can participate in sustained interdependence. Investigation must preserve both their distinction and the relations through which their operation changes.
 
 ## 8. Reference Documents
 
-- D1. Akl MN, et al. The effect of rectal distension on bladder function in patients with overactive bladder. *Neurourology and Urodynamics*. 2012;31:541–543. [DOI](https://doi.org/10.1002/nau.21241).
-- D2. Interaction of filling related sensation between anorectum and lower urinary tract and its impact on the sequence of their evacuation. A study in healthy volunteers. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17274031/).
-- D3. Brain activation associated with changes in heart rate, heart rate variability, and plasma catecholamines during rectal distention. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19561165/).
-- D4. Parasympathetic activity correlates with subjective and brain responses to rectal distension in healthy subjects but not in non-constipated patients with irritable bowel syndrome. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31089154/).
-- D5. Bladder-bowel interactions: Do we understand pelvic organ cross-sensitization? International Consultation on Incontinence Research Society (ICI-RS) 2018. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31821639/).
-- D6. Neural mechanisms of pelvic organ cross-sensitization. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17920206/).
-- D7. Cryer PE, et al. Evaluation and management of adult hypoglycemic disorders: an Endocrine Society clinical practice guideline. *Journal of Clinical Endocrinology & Metabolism*. 2009;94:709–728. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19088155/).
-- D8. Non-Diabetic Hypoglycemia. *Endotext*. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK355894/).
+- D1. Akl MN, et al. The effect of rectal distension on bladder function in patients with overactive bladder. *Neurourology and Urodynamics*. 2012;31(4):541–543. [DOI](https://doi.org/10.1002/nau.21241).
+- D2. De Wachter S, de Jong A, Van Dyck J, Wyndaele JJ. Interaction of filling related sensation between anorectum and lower urinary tract and its impact on the sequence of their evacuation. A study in healthy volunteers. *Neurourology and Urodynamics*. 2007;26(4):481–485. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17274031/).
+- D3. Suzuki H, et al. Brain activation associated with changes in heart rate, heart rate variability, and plasma catecholamines during rectal distention. *Psychosomatic Medicine*. 2009;71(6):619–626. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19561165/).
+- D4. Kano M, et al. Parasympathetic activity correlates with subjective and brain responses to rectal distension in healthy subjects but not in non-constipated patients with irritable bowel syndrome. *Scientific Reports*. 2019;9(1):7358. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31089154/).
+- D5. Panicker JN, et al. Bladder-bowel interactions: Do we understand pelvic organ cross-sensitization? International Consultation on Incontinence Research Society (ICI-RS) 2018. *Neurourology and Urodynamics*. 2019;38(Suppl 5):S25–S34. [PubMed](https://pubmed.ncbi.nlm.nih.gov/31821639/).
+- D6. Malykhina AP. Neural mechanisms of pelvic organ cross-sensitization. *Neuroscience*. 2007;149(3):660–672. [PubMed](https://pubmed.ncbi.nlm.nih.gov/17920206/).
+- D7. Cryer PE, et al. Evaluation and management of adult hypoglycemic disorders: an Endocrine Society clinical practice guideline. *Journal of Clinical Endocrinology & Metabolism*. 2009;94(3):709–728. [PubMed](https://pubmed.ncbi.nlm.nih.gov/19088155/).
+- D8. Rayas MS, Salehi M. Non-Diabetic Hypoglycemia. *Endotext*. Updated January 27, 2024. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK355894/).
+- D9. Naramore S, Aziz F, Alexander CP, Methratta S, Cilley R, Rocourt D. Fecal impaction causing pelvic venous compression and edema. *Pediatric Reports*. 2015;7(3):5999. [DOI](https://doi.org/10.4081/pr.2015.5999).
 
 ---
 
