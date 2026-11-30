@@ -4,7 +4,7 @@
 **Classification:** Embodied Physiology — Intersystem Relations and Regulatory Dynamics  
 **Status:** Active  
 **Dependency:** `SN12-neural-dynamics-and-embodied-cognitive-architecture.md` §§4, 5, 8–10 · `LM08-cross-disciplinary-dynamics-and-domain-realization.md` §4.2 · `SN09-the-all-life-first-principle.md` · `conceptual-lockdown-protocol.md` · `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
-**Companion:** `local-compensation-and-cumulative-systemic-cost.md` · `anatomical-integrity-contra-functional-integrity.md` · `longitudinal-inquiry-and-compartmentalized-medicine.md`  
+**Companion:** `local-compensation-and-cumulative-systemic-cost.md` · `anatomical-integrity-contra-functional-integrity.md` · `longitudinal-inquiry-and-compartmentalized-medicine.md` · `connective-tissue-continuity-and-distributed-mechanical-function.md`  
 
 ---
 

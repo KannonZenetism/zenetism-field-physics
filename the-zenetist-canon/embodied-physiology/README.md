@@ -23,6 +23,7 @@ Disciplinary proficiency concerns depth of knowledge and exceptional competence 
 | [Anatomical Integrity contra Functional Integrity](anatomical-integrity-contra-functional-integrity.md) | Distinguishes material condition, dynamic operation, observable performance, and the scope of clinical measurements |
 | [Longitudinal Inquiry and Compartmentalized Medicine](longitudinal-inquiry-and-compartmentalized-medicine.md) | Develops a cross-disciplinary investigative method that retains chronology, lived observations, alternative explanations, and the evidentiary limits of computational synthesis |
 | [Physiological Interdependence and Reciprocal Aggravation](physiological-interdependence-and-reciprocal-aggravation.md) | Distinguishes intersystem influence, reciprocal influence, and sustained reciprocal aggravation across physiological systems |
+| [Connective Tissue Continuity and Distributed Mechanical Function](connective-tissue-continuity-and-distributed-mechanical-function.md) | Distinguishes anatomical continuity, force transmission, tissue mobility, and distributed mechanical consequences |
 
 ## Register and Evidentiary Standing
 
