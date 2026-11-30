@@ -28,7 +28,7 @@ The inquiry concerns physical realization within L₁ / IL₁. The distinction b
 | Viscerovisceral interaction | A change in one visceral operation associated with a change in another, through a pathway to be specified |
 | Viscerosomatic interaction | A relation between visceral conditions and somatic sensation or motor activity |
 | Autonomic regulation | A change in autonomic activity or an autonomically regulated physiological function |
-| Metabolic or pharmacological interaction | A change in substrate availability, chemical exposure, receptor activity, or another specified biochemical relation |
+| Metabolic, endocrine, or pharmacological interaction | A change in substrate availability, endogenous hormonal regulation, circulating mediators, chemical exposure, receptor activity, or another specified biochemical relation |
 | Shared antecedent | A condition contributing separately to changes in multiple systems |
 | Reciprocal aggravation | A demonstrated return relation through which two or more changes sustain or increase an identified impairment |
 
@@ -85,12 +85,14 @@ The companion inquiry into local compensation examines retained function and dis
 | Record item | Required specification |
 | --- | --- |
 | Participating systems | Identified physiological operations and physical scope |
-| Antecedent change | Documented change, time, conditions, and uncertainty |
+| Antecedent change | Documented change, timing, duration, conditions, relevant timescale, and uncertainty |
 | Consequent change | Specified response, measurement, onset, and duration |
 | Candidate pathway | Mechanical, neural, metabolic, pharmacological, or another stated relation |
 | Return influence | Evidence for a consequent change altering the initiating condition |
 | Alternatives | Shared antecedents, independent pathology, compensation, and measurement limitations |
-| Continuation | Persistence, recurrence, recovery, and the relation to encompassing function |
+| Continuation | Persistence, recurrence, recovery, cumulative consequences across relevant timescales, and the relation to encompassing function |
+
+The relevant observation interval may span seconds, minutes, hours, or years. An acute regulatory response, a recurrent physiological disturbance, and a cumulative structural adaptation require different temporal resolutions. A longitudinal investigation retains the relations among these timescales without presuming that they share one initiating mechanism.
 
 A longitudinal record should retain the temporal distinctions established in `longitudinal-inquiry-and-compartmentalized-medicine.md`. Measurement scope follows `anatomical-integrity-contra-functional-integrity.md`. The inquiry may compare naturally occurring changes and clinically appropriate observations without requiring deliberate symptom provocation or unsupervised medication alteration.
 
