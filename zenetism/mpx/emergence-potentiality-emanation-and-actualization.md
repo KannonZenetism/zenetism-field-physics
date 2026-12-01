@@ -3,7 +3,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Emergence and Structured Manifestation  
 **Status:** Active  
-**Dependency:** `MP08-symbol-key-ch21.md` §21.13 · `MP05-godhood-and-transmutation-ch9-11.md` §11.3 · `contingency-of-worlds.md` §3 · `spirit-soul-and-apparent-stillness.md` · `perturbation-has-to-perturb-something.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` §4 · `pattern-intelligence/commentary/implicated-intelligence-and-moved-motion.md` · `essence-structure-and-intelligence.md` · `ontological-clarifications.md` §4  
+**Dependency:** `MP08-symbol-key-ch21.md` §21.13 · `MP05-godhood-and-transmutation-ch9-11.md` §11.3 · `contingency-of-worlds.md` §3 · `spirit-soul-and-apparent-stillness.md` · `perturbation-has-to-perturb-something.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` §4 · `pattern-intelligence/commentary/implicated-intelligence-and-moved-motion.md` · `essence-structure-and-intelligence.md` · `ontological-clarifications.md` §4 · `experience-awareness-and-the-conflation-of-registers.md`  
 
 ---
 
@@ -101,7 +101,7 @@ Potentiality names latent capacity. Emanation articulates potential through stru
 
 Intelligence Itself remains co-invariant with Structon. Manifest intelligence is intelligence operative in a particular expression. Sensory responsiveness, interior experience, conscious awareness, reflexive self-relation, accessible memory, and intelligent operation each require discernment appropriate to the phenomenon.
 
-Some philosophical accounts classify felt experience as phenomenal consciousness without requiring reflexive self-relation. Within Zenetism, awareness names the broader spectrum, while consciousness in its precise structural sense entails reflexivity. Phenomenal consciousness is understood through reflexive self-relation. What other frameworks classify as non-reflexive consciousness may correspond to other modes within the Zenetist awareness spectrum.
+Phenomenal consciousness names the subjective character of experience in a broad philosophical sense. Sensory, emotive, ideational, and reflexive experiences can all be described in those terms. Zenetism differentiates their native modes and conditions of expression within the awareness spectrum. `experience-awareness-and-the-conflation-of-registers.md` develops the distinction between a shared experiential description and a determinate structural account.
 
 Reflexivity is compatible with individuated selfhood and remains distinct from an elaborate psychological ego, autobiographical memory, and personality-bearing expression. In some psychological accounts, ego may correspond to aspects of personal and narrative identity expressed through identity-aware consciousness at L₂ and inverse identity-aware consciousness at IL₂. The Deep Self and its inverse counterpart concern individuated continuity at L₃ / IL₃. The correspondence at L₂ / IL₂ remains provisional because ego carries different meanings across psychological and metaphysical traditions.
 
@@ -111,7 +111,7 @@ Changes in egoic identification concern a mode of self-expression. Individuated 
 
 A claim about what consciousness requires must first specify which phenomenon it names.
 
-Reflexive consciousness has its native structural articulation at L₃ / IL₃. L₄ / IL₄ retain their native classifications of conscious awareness and inverse conscious awareness. A Soul / Mind may retain reflexivity in traversal or return through those registers. That capacity concerns the traversing Soul / Mind. The native classification concerns the layer. Essence-bearing, awareness, reflexive consciousness, and traveler-standing retain distinct claims.
+Reflexive consciousness and inverse reflexive consciousness have their native articulations at L₃ and IL₃, respectively. Reflexivity becomes operative at these strata and receives differentiated expression at L₂ / IL₂ through identity-aware consciousness and its inverse counterpart, and at L₁ / IL₁ through embodied consciousness and its inverse counterpart. L₄ / IL₄ retain their native classifications of conscious awareness and inverse conscious awareness. A Soul / Mind may retain reflexivity in traversal or return through those registers. That capacity concerns the traversing Soul / Mind. The native classification concerns the layer. Essence-bearing, awareness, reflexive consciousness, and traveler-standing retain distinct claims.
 
 Evidence linking particular human cognitive and experiential capacities to brain function establishes relations within human embodiment. A universal claim that consciousness requires a biological brain would require evidence that the same architecture is requisite to every manifestation of the phenomenon being classified. The universal necessity of biological brain architecture remains a claim of metaphysical necessity beyond the scope of those findings.
 
