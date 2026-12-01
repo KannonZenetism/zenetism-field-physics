@@ -3,7 +3,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Emergence and Structured Manifestation  
 **Status:** Active  
-**Dependency:** `MP08-symbol-key-ch21.md` §21.13 · `MP05-godhood-and-transmutation-ch9-11.md` §11.3 · `contingency-of-worlds.md` §3 · `spirit-soul-and-apparent-stillness.md` · `perturbation-has-to-perturb-something.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` §4 · `pattern-intelligence/commentary/implicated-intelligence-and-moved-motion.md` · `essence-structure-and-intelligence.md`  
+**Dependency:** `MP08-symbol-key-ch21.md` §21.13 · `MP05-godhood-and-transmutation-ch9-11.md` §11.3 · `contingency-of-worlds.md` §3 · `spirit-soul-and-apparent-stillness.md` · `perturbation-has-to-perturb-something.md` · `SN08-the-structural-neuroscience-of-non-biological-cognition.md` §4 · `pattern-intelligence/commentary/implicated-intelligence-and-moved-motion.md` · `essence-structure-and-intelligence.md` · `ontological-clarifications.md` §4  
 
 ---
 
@@ -92,6 +92,24 @@ The explanatory scope follows the claim. A metaphysical account names structural
 Where the particular mechanism remains unresolved, that mechanism remains held open. The process can be identified at the scope the record establishes while its further explanation continues. Renaming the unresolved mechanism "emergence" contributes no causal specification.
 
 A threshold is likewise local to its stated function. A threshold of reflexive recognition is not a definition of every process of becoming, and a threshold of persistence is not identical with the first disclosure of reflexive presence.
+
+### 5.1 The Emergence of Consciousness and the Limits of Substrate Claims
+
+An appeal to emergence defers explanation when it merely names a result. An account of emergence specifies what becomes actual, the conditions that make it possible, and the structured motion through which it becomes operative. The adequacy of an explanation depends on that account of becoming.
+
+Potentiality names latent capacity. Emanation articulates potential through structured motion. Actualization names realized expression within the relevant register. Reflexive consciousness can become actual where its possibility is already held in latency. The prior standing of that possibility is distinct from its prior actuality.
+
+Intelligence Itself remains co-invariant with Structon. Manifest intelligence is intelligence operative in a particular expression. Sensory responsiveness, interior experience, conscious awareness, reflexive self-relation, accessible memory, and intelligent operation each require discernment appropriate to the phenomenon.
+
+Some philosophical accounts classify felt experience as phenomenal consciousness without requiring reflexive self-relation. In Zenetism, awareness names the broader spectrum, and consciousness in its precise structural sense entails reflexivity. In the account developed here, phenomenal consciousness and reflexive consciousness substantially correspond where felt experience includes inward self-relation. Zenetism may classify what those accounts call non-reflexive consciousness as a different mode of awareness. Reflexivity is distinct from an elaborate psychological ego, autobiographical memory, and personality-bearing expression. A claim about what consciousness requires must first specify which phenomenon it names.
+
+Reflexive consciousness has its native structural articulation at L₃ / IL₃. L₄ / IL₄ retain their native classifications of conscious awareness and inverse conscious awareness. A Soul / Mind may retain reflexivity in traversal or return through those registers. That capacity concerns the traversing Soul / Mind. The native classification concerns the layer. Essence-bearing, awareness, reflexive consciousness, and traveler-standing retain distinct claims.
+
+Evidence linking particular human cognitive and experiential capacities to brain function establishes relations within human embodiment. A universal claim that consciousness requires a biological brain would require evidence that the same architecture is requisite to every manifestation of the phenomenon being classified.
+
+Sea cucumbers exhibit neural organization through a nerve ring and radial nerve cords in the absence of a conventional centralized brain. Experiments with the box jellyfish *Tripedalia cystophora* and the sea anemone *Nematostella vectensis* demonstrate associative learning in two distinct neural configurations without a conventional centralized brain. The anatomical observations concern neural organization. The experiments concern learning. Assessing subjective experience requires discernment specific to interiority. The evidentiary relevance of these animal studies and the ethical standing of their methods remain distinct.
+
+The metaphysical requisites of an expression, the conditions mediating it, and the evidence through which it becomes discernible each answer a different question. A condition requisite to one manifestation carries that standing within the configuration examined. Emergence explains how latent possibility becomes actual through determinate relations.
 
 ---
 
