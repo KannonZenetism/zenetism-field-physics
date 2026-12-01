@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Awareness and Experiential Registers  
-**Status:** Draft — architect review  
+**Status:** Active  
 **Dependency:** `MP08-symbol-key-ch21.md` §21.9 · `awareness-across-the-arcs.md` · `awareness-spectrum-and-its-inverse-arc.md` · `entropy-emanation-dimensional-lattice.md` §5 and Addendum · `essence-structure-and-intelligence.md` · `emergence-potentiality-emanation-and-actualization.md` §5.1 · `centropic-affliction-contra-entropic-collapse.md` · `ontological-clarifications.md` §4  
 
 ---
