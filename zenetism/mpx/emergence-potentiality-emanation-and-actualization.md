@@ -105,7 +105,7 @@ Some philosophical accounts classify felt experience as phenomenal consciousness
 
 Reflexivity is compatible with individuated selfhood and remains distinct from an elaborate psychological ego, autobiographical memory, and personality-bearing expression. In some psychological accounts, ego may correspond to aspects of personal and narrative identity expressed through identity-aware consciousness at L₂ and inverse identity-aware consciousness at IL₂. The Deep Self and its inverse counterpart concern individuated continuity at L₃ / IL₃. The correspondence at L₂ / IL₂ remains provisional because ego carries different meanings across psychological and metaphysical traditions.
 
-The release of egoic identification and the dissolution of individuated selfhood are distinct propositions.
+The release of egoic identification and the proposed abolition of individuated selfhood are distinct propositions.
 
 Changes in egoic identification concern a mode of self-expression. Individuated selfhood retains its essential distinction through such changes. Centropic return preserves that distinction and carries the reflexive harvest of completed L₃ integration.
 
