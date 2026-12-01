@@ -62,6 +62,12 @@ Mechanical compression and neural convergence are different explanations. A pedi
 
 Sweating, trembling, weakness, altered heart rate, and nausea can occur in different physiological circumstances. Their concurrence may identify a pattern of expression while leaving the initiating condition unresolved.
 
+Distinct visceral sensations may coexist even when their ordinary interpretations suggest different bodily states. Fullness, discomfort, and sensations associated with appetite describe experiences whose physiological antecedents require differentiation.
+
+The British Society of Gastroenterology guidelines distinguish postprandial fullness and epigastric pain or burning as cardinal symptoms of functional dyspepsia and identify bloating, belching, and nausea as additional symptoms that can accompany them. [D12](https://doi.org/10.1136/gutjnl-2022-327737). In a study of 218 patients with functional dyspepsia, symptom ratings were recorded every 15 minutes for four hours after a meal. Fullness and bloating peaked earlier, nausea and belching peaked at intermediate times, and pain and burning peaked later. [D13](https://pubmed.ncbi.nlm.nih.gov/18519430/). These trajectories illustrate why a relational record should track onset, intensity, persistence, and resolution for each symptom.
+
+Partial relief following a physiological change identifies a temporal relation for investigation. Its contribution to relief and the antecedents of any remaining sensations require separate examination.
+
 For example, falling glucose can elicit autonomic counterregulation. Symptoms resembling hypoglycemia can also occur without documented low plasma glucose. Clinical guidance distinguishes the symptomatic experience, a verified low plasma glucose concentration, and the resolution of symptoms following correction of that concentration. [D7](https://pubmed.ncbi.nlm.nih.gov/19088155/) and [D8](https://www.ncbi.nlm.nih.gov/books/NBK355894/).
 
 Chemical exposures provide another distinct relation. Medication and dietary exposures may alter cardiovascular regulation, intestinal motility, or neural activity. A recorded response requires consideration of dose, timing, concurrent exposures, relevant physiological measurements, and alternative explanations. Shared metabolic processing does not establish a clinically significant drug interaction. Similar outward manifestations do not establish a shared biochemical mechanism.
@@ -121,6 +127,8 @@ Distinct operations can participate in sustained interdependence. Investigation 
 - D9. Naramore S, Aziz F, Alexander CP, Methratta S, Cilley R, Rocourt D. Fecal impaction causing pelvic venous compression and edema. *Pediatric Reports*. 2015;7(3):5999. [DOI](https://doi.org/10.4081/pr.2015.5999).
 - D10. Cohen S, Booth GH Jr. Gastric acid secretion and lower-esophageal-sphincter pressure in response to coffee and caffeine. *New England Journal of Medicine*. 1975;293(18):897–899. [DOI](https://doi.org/10.1056/NEJM197510302931803).
 - D11. Van Deventer G, et al. Lower esophageal sphincter pressure, acid secretion, and blood gastrin after coffee consumption. *Digestive Diseases and Sciences*. 1992;37(4):558–569. [PubMed](https://pubmed.ncbi.nlm.nih.gov/1551346/).
+- D12. Black CJ, et al. British Society of Gastroenterology guidelines on the management of functional dyspepsia. *Gut*. 2022;71(9):1697–1723. [DOI](https://doi.org/10.1136/gutjnl-2022-327737).
+- D13. Bisschops R, Karamanolis G, Arts J, Caenepeel P, Verbeke K, Janssens J, Tack J. Relationship between symptoms and ingestion of a meal in functional dyspepsia. *Gut*. 2008;57(11):1495–1503. [PubMed](https://pubmed.ncbi.nlm.nih.gov/18519430/).
 
 ---
 

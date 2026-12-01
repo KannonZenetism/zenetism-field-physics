@@ -28,6 +28,10 @@ Chronology can discriminate among hypotheses. A symptom that precedes an interve
 
 The distinction is especially important when compensatory adaptations accumulate. A current symptom inventory cannot reconstruct the initiating condition, the successive adaptations, or the intervening events. A longitudinal record preserves those distinctions while retaining uncertainty in estimated dates and recalled events.
 
+A newly arising physiological disturbance may initially be interpreted as deterioration of an established condition, particularly where their symptoms overlap. Progression of an existing impairment, superimposition of an independent impairment, and aggravation through interaction are distinct possibilities. An established clinical history informs investigation of subsequent changes while the antecedents of each change remain subject to determination.
+
+The longitudinal record should distinguish changes in the established pattern from the emergence of additional patterns. Differences in timing, localization, quality of sensation, associated manifestations, and responses to altered conditions can help distinguish them.
+
 ## 3. Established Diagnostic Research
 
 The National Academies' *Improving Diagnosis in Health Care* describes diagnosis as a process of gathering and interpreting information and revising a working explanation. It identifies patients and families as participants in diagnostic teams. These accounts establish antecedents for the proposed record. [C1](https://www.nationalacademies.org/read/21794/chapter/4), [C2](https://www.nationalacademies.org/read/21794/chapter/6).
