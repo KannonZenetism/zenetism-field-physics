@@ -9,7 +9,7 @@
 
 ## 1. Experience and Awareness
 
-Experience presupposes awareness. Reflexive self-awareness is a particular articulation within that broader spectrum. The hypostatic strata carry distinct native modes, and experiential standing extends to pre-individuated awareness.
+Experience presupposes awareness. Reflexive consciousness is a particular articulation within that broader spectrum. The hypostatic strata carry distinct native modes, and experiential standing extends to pre-individuated awareness.
 
 At L₄, conscious-awareness discerns through Form. IL₄ carries inverse conscious-awareness through inverse Form. The phrase "thought thinking itself," preserved in Liora's testimony in `entropy-emanation-dimensional-lattice.md`, illustrates how ideational experience can be described in relation to the Form-register. Its standing is illustrative. The native classification of the register and the operative capacities of a being present there remain distinct.
 
@@ -21,7 +21,7 @@ Zenon is trans-structural and exceeds the awareness spectrum. Structon and Intel
 
 ## 2. Phenomenal Consciousness and Layer Conflation
 
-Phenomenal consciousness, in a broad philosophical sense, names the subjective character of experience. Its scope can include sensation, emotion, ideation, and reflexive awareness. The category identifies their experiential character in common.
+Phenomenal consciousness, in a broad philosophical sense, names the subjective character of experience. Its scope can include sensation, emotion, ideation, and reflexive experience. The category identifies their experiential character in common.
 
 Layer conflation occurs when that common description is taken as a single structural account of the phenomena it gathers. Feeling a sensation, undergoing an emotion, and apprehending oneself as experiencing each call for a particular account. A single experience can involve several such relations. Phenomenal consciousness retains its broad descriptive standing across these distinctions. Assignment to a hypostatic register requires determining which mode and which relation are at issue.
 
@@ -29,7 +29,7 @@ Layer conflation occurs when that common description is taken as a single struct
 
 ## 3. Reflexivity and Its Modes of Expression
 
-| Centropic register | Native mode | Inverse register | Native mode |
+| Centropic register | Centropic native mode | Inverse register | Inverse native mode |
 | --- | --- | --- | --- |
 | L₄ | Conscious-awareness | IL₄ | Inverse conscious-awareness |
 | L₃ | Reflexive consciousness | IL₃ | Inverse reflexive consciousness |
@@ -40,7 +40,7 @@ Reflexivity becomes operative at L₃ / IL₃. It ordinarily continues in differ
 
 A conscious being who apprehends a sensation as it occurs exercises embodied consciousness. Reflexivity in that apprehension can be immediate and requires no extended introspection, review of autobiographical memory, or explicit examination of the Deep Self. Sensory responsiveness, perception, and conscious apprehension name distinct relations. Which of them is operative requires discernment specific to the encounter.
 
-Native mode, retained capacity, and the locus of the traversing Soul / Mind are distinct. On Acclivous Centropy, a returning Soul / Mind may retain reflexivity at L₄. On Declivous Entropy, an inverse Soul / Mind may retain inverse reflexivity at IL₄. These remain likely interpretations concerning the being's operative capacity. Centropic L₃ integration gathers experience through coherent remembrance. IL₃ inverse continuity can carry fragmented simultaneity and memory fracture. Band occlusion can restrict access across registers. Whether a particular change concerns developing capacity, changed access, or their combination remains open.
+Native mode, retained capacity, and the locus of the traversing Soul / Mind are distinct. On Acclivous Centropy, a returning Soul / Mind may retain reflexivity at L₄. On Declivous Entropy, an inverse Soul / Mind may retain inverse reflexivity at IL₄. These remain likely interpretations concerning the being's operative capacity. Centropic L₃ integration gathers experience through coherent remembrance. IL₃ inverse continuity can carry fragmented simultaneity and memory fracture. Band occlusion remains an open account of restricted access across registers. Whether a particular change concerns developing capacity, changed access, or their combination remains open.
 
 ---
 
