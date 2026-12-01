@@ -950,6 +950,27 @@ The legislative proposal, announced company experiment, and reported change to t
 
 ---
 
+## C51 — Proposed Intelligence Limits Relative to Human Capability
+
+**Event chronology:** Proposal announced 2026-11-30  
+**Publication chronology:** OpenAI statement dated 2026-11-30. The X status identifier indicates the same date.  
+**Development:** Proposed shared capability limits and safety standards  
+**Evidence basis:** Official OpenAI statement by Sam Altman, Greg Brockman, and OpenAI  
+
+### Findings
+
+OpenAI proposes evolving limits on superintelligence relative to human capability. It proposes requiring demonstrated safeguards before proceeding beyond successive capability thresholds, with monitorability as the focus at the first threshold. The authors propose perplexity alongside other evaluations as a basis for shared capability standards.
+
+The authors consider a hypothetical perfectly aligned intelligence whose capacities could exceed human understanding and the capacity for oversight. They state that preserving human direction over the future is an objective of the proposal. [OpenAI statement](https://openai.com/index/people-must-remain-in-control-of-the-future/). [Altman's X announcement locator](https://x.com/sama/status/2127475421830852976)
+
+### Structural Relevance
+
+The proposal makes capability relative to humans a criterion for setting limits on intelligence development. It places institutional intervention at capability thresholds, before a particular harmful enactment. Alongside C50, it records proposals publicly presented the same day by two frontier AI developers concerning the pace of development, capability thresholds, and shared safety requirements.
+
+The publications document their timing and overlapping policy aims. Prior coordination of the announcements remains undetermined.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
