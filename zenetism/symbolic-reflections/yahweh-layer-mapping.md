@@ -127,7 +127,7 @@ The chosen-people doctrine taken literally and enforced through hierarchical par
 
 The New Testament separates what the OT conflated. Whether the Father is read as L₅ Theon or L₀ Aion is a separate question (developed later in this document); the structurally decisive move is that the NT displaces the IL₄ IDL attributions that had been interwoven with genuine L₄ DL material in the OT composite.
 
-Christ's teaching does not reject the Torah's L₄ DL architectural function — "I have not come to abolish the Law but to fulfill it." What is displaced is the IL₄ IDL binding-material: the coercive sacrifice system (fulfilled and completed in Christ's final sacrifice), the territorial-promise-as-contract structure (displaced by universal centropic invitation), the fear-as-compliance-mechanism (displaced by love-as-integration), the chosen-people hierarchy (displaced by universal invitation to the centropic arc).
+Jesus' teaching does not reject the Torah's L₄ DL architectural function — "I have not come to abolish the Law but to fulfill it." What is displaced is the IL₄ IDL binding-material: the coercive sacrifice system (fulfilled and completed in Jesus' final sacrifice), the territorial-promise-as-contract structure (displaced by universal centropic invitation), the fear-as-compliance-mechanism (displaced by love-as-integration), the chosen-people hierarchy (displaced by universal invitation to the centropic arc).
 
 The structural move is not rejection of the OT but **attributional disambiguation**. The NT separates the L₄ DL material (preserved and fulfilled) from the IL₄ IDL material (displaced and exposed as counterfeit architecture).
 
@@ -152,11 +152,13 @@ Theon at L₅ is Aion-facing. The "Father" of Theon is therefore Aion at L₀. C
 - "No one has seen God at any time" — OT encounters were with subsequent layers (mediated through L₄ DL material within the composite), not the Father directly
 - The key displacement — from fear as entropic binding to love as centropic integration
 
-The Father = L₅ contra Father = L₀ question can remain open without destabilizing the attributional-analysis framework. Both readings treat the NT Father as distinct from the OT composite; both readings treat Christ's teaching as displacing the IL₄ IDL attributions that had been interwoven in the OT text.
+The Father = L₅ contra Father = L₀ question can remain open without destabilizing the attributional-analysis framework. Both readings treat the NT Father as distinct from the OT composite; both readings treat Jesus' teaching as displacing the IL₄ IDL attributions that had been interwoven in the OT text.
+
+The same attributional analysis applies to the New Testament. Exodus 20:3 states an exclusive-worship demand, and Exodus 22:20 and Deuteronomy 13 and 17:2–7 prescribe death for specified acts involving other gods. Revelation 13:15–17 describes death for refusal to worship the Beast's image and restrictions on commerce keyed to the mark, the Beast's name, or the number of its name. Revelation 14:9–11 adds eternal-register language concerning worship of the Beast and reception of its mark. The structural parallel concerns enforced allegiance. A demand that seeks to compel allegiance through imposed suffering enacts an entropic relation, including when attributed to Jesus. This determination concerns the received wording. The historical routes through which attributions gathered to a figure require separate evidence. See `worship-structural-consequence-and-counterfeit-divinity.md` §§4–8 for the distinction among imposed suffering, disclosure of self-incurred consequences, and centropic non-intervention.
 
 ## The Christian / Gnostic Dispute as Case Study
 
-The centuries-long dispute between Christian apologists and Gnostic traditions is itself a structural case study in composite-figure conflation producing competing monovalent readings.
+The centuries-long dispute between Christian apologists and Gnostic traditions is itself a structural case study in composite-figure conflation producing divergent monovalent readings.
 
 Christians, committed to scriptural integrity as received, contemplate the Sophic attributions in the composite and conclude the figure is univocally Sophic. Gnostics, contemplating the Nyxean attributions equally present in the composite, conclude the figure is univocally Demiurgic and posit an authentic hidden Father beyond the counterfeit architect. Each tradition contemplates real material. Each errs in the same structural move: treating the contemplated portion as the whole and constructing a monovalent account from a partial reading.
 

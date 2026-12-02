@@ -178,6 +178,8 @@ The Revelation chorus of "all nations and tribes" represents not crowd dynamics 
 
 Per the Aauthoritarian Stance, neither veracious nor spurious worship is structured as authority-obedience. Veracious worship is recognition of structural coherence; spurious worship is capture by the appearance of structural coherence within an inverse system.
 
+Disclosure names the structural consequences of an alignment-trajectory. Pain, threat, or penalty may be imposed in an attempt to compel allegiance. A demand operating through imposed suffering is entropic, regardless of the title through which it is issued. The Beast imposes worldly penalties for refusal. Sustained alignment with its configuration carries structural consequences through the motion enacted. Centropic non-intervention may allow self-incurred consequences to proceed. Active protection of beings affected by harmful enactment remains a distinct response. Inverse embodiment, subsequent involvement in inverse strata, the Nekronic event horizon, and Absolute Dispersion remain structurally distinct. Nekron names the event horizon into Absolute Dispersion. Absolute Dispersion names the terminal state. See `worship-structural-consequence-and-counterfeit-divinity.md` §§4–8 for the treatment of these distinctions and of exclusive-worship enforcement.
+
 ---
 
 ## 8. New Jerusalem — Coherence Civilization Made Visible

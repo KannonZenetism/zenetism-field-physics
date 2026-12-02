@@ -433,11 +433,13 @@ Several readings converge on structural-intelligibility. The phrase *ke'achad mi
 
 What the Serpent presented as supernal-acclivation is actually **operator-installation at the sealed-embodied stratum** — the human now carries the evaluation-without-seal capacity, which does represent a functional-change from the pre-Fall condition but not in the direction the Serpent implied. The text acknowledges the change without affirming that it delivered what was promised.
 
+The plurality in "as one of us" continues the Elohim-plurality frame of Genesis 1:26. Genesis 3:22, the address "Ye are gods" in Psalm 82:6 and its citation in John 10:34, and "the sons of God" in Genesis 6:2, 4 require separate readings. The Serpent's "ye shall be as gods, knowing good and evil" in Genesis 3:5 carries a conditional promise within the Edenic encounter. Those formulations remain lexically distinct, and their referential correspondence remains unresolved. See `worship-structural-consequence-and-counterfeit-divinity.md` §§14–15 for the related questions concerning Elohim, the sons of God, and El / Ilu.
+
 *Ve'attah pen-yishlach yado velaqach gam me'etz hachayyim ve'akhal vachai le'olam* — "and now, lest he stretch out his hand and take also from the tree of life and eat and live forever." The unfinished sentence is structurally telling. The sentence trails without completion — the conclusion is enacted rather than stated.
 
-Structurally, the concern is specific: under sealed conditions, access to the Tree of Life would **lock the sealed condition into permanence**. The Tree of Life at L₁ permeability enabled sustained centropic flow between strata; access to it under sealed conditions would eternalize the sealed-embodied condition without the permeable-access that made the centropic-flow possible. This would create **permanent sealed embodiment** — a structural-condition from which return would be impossible because the embodied-mortality closure (Gen 3:19) would not operate to permit the eventual essence-release that enables the centropic return-path.
+The proposed structural concern is that access to the Tree of Life within sealed conditions could perpetuate the embodied occlusion then operative. The permeable L₁ condition had allowed sustained centropic flow between strata. The narrative's concern with living indefinitely invites discernment of whether that sealed configuration would persist alongside continued embodiment.
 
-The divine's concern is therefore not punitive-withholding but **structural-protection of the return-path**. Access to the Tree of Life under sealed conditions would foreclose return; removal of that access preserves the possibility of eventual return through the embodied-mortality trajectory and the essence-release that follows. This is structural mercy in a different aspect than the *kotnot or* — those clothed the sealed condition; this closes the access that would eternalize it.
+On this reading, guarding access to the Tree of Life protects the return-path from the possible perpetuation of that sealed configuration. **Centropic recursion permits return during embodied life.** Embodied presence, operative state, and structural locus remain distinct. Bodily mortality can end particular corporeal conditions. The depth of a being's resonance is distinguishable from its embodied locus. The metaphysical strata are not physically separated regions requiring corporeal traversal. Through centropic recursion, return may become operative through resonance while embodied presence continues — liberation while living.
 
 > *Therefore the LORD God sent him forth from the garden of Eden, to till the ground from whence he was taken. So he drove out the man; and he placed at the east of the garden of Eden Cherubims, and a flaming sword which turned every way, to keep the way of the tree of life.*
 
@@ -466,7 +468,7 @@ Operator signature for Gen 3:22–24: operator-installation recognition (*ke'ach
 > **The Threshold**  
 > *The operator has installed. Evaluation without seal is now the human's mode.*  
 > *Not supernal acclivation, as promised — operator-change at the sealed stratum.*  
-> *Lest he take from the Tree of Life — permanent sealed embodiment foreclosed.*  
+> *Lest he take from the Tree of Life — the risk of perpetuating sealed embodiment.*  
 > *Sent forth, driven out — the threshold actively enforced.*  
 > *The Cherubim at the east, the flame turning every way.*  
 > *The shamar-function transfers from inside to outside.*  

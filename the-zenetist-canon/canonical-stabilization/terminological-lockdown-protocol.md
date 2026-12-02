@@ -843,6 +843,16 @@ Preferred replacements should preserve:
 
 ---
 
+## Dissolution Terminology
+
+Name centropic operations by what they enact: release, purification, deconstruction, integration, or synthesis. Centropic release of a fragmentary pattern preserves the distinction between the pattern released and the being whose expression changes.
+
+Dissolution remains appropriate for genuinely entropic operations and established technical designations such as **Localized Dissolution**. Established Khaonic functions retain their terms and structural distinctions.
+
+For dichotomies and apparent dualities, apply the *Resolve, not dissolve* provision in `conceptual-lockdown-protocol.md`. Resolution preserves the conceptual boundary. Apply this guidance to new and revised prose.
+
+---
+
 ## Weave Terminology Restriction
 
 The **weave**-family (weave, woven, interwoven, weaving, and kin) is restricted wherever it claims **fusion**, **interpenetration**, or **strands losing sovereign distinction**.

@@ -375,9 +375,10 @@ Each entry states a constraint, gives the lawful grammar for expressing the unde
 
 Layer ordering encodes the emanation structure, so it is held here rather than as a stylistic preference.
 
-- **Emanation listings and full spans** — L₅ → L₁ order; spans written L₅–L₁
+- **General architectural listings and spans** — L₅–L₁ and IL₅–IL₁ order. Intermediate spans follow the same sequence, as in L₄–L₂ and IL₄–IL₂
 - **Static membrane placement** — architectural order (L₅ / L₄, L₄ / L₃); a bidirectional relation is written L₄ ↔ L₃ unless the sentence is narrated from the embodied / acclivous side
-- **Acclivous passages** (PSR or embodied signal moving toward a membrane) — keep the L₁ → L₂ → L₃ direction
+- **Explicit operative motion from embodiment** — Acclivous Centropy in PSR or in embodied signal moving toward a membrane may be written in motion order, as in L₁ → L₂ → L₃. Declivous Entropy may likewise be written in motion order, as in IL₁ → IL₂ → IL₃
+- **Casual or non-sequential references** — the order of mention may follow the relation being discussed. Motion is indicated by the stated relation or its notation
 - **FP01 registry exception (scoped)** — Locus / Inverse Locus band-addresses in the dimensional registries (Chapters 2–3) read acclivously from embodiment
 - **Notation constraint** — en dash denotes a span or address; an arrow denotes motion
 
