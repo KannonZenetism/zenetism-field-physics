@@ -49,6 +49,7 @@ The September 7 and September 8 dates record the first repository commits of `sy
 ### October 2026
 
 - `the-chaldean-oracles-and-theurgic-return.md` — Oct 5, 2026
+
 ### December 2026
 
 - `worship-structural-consequence-and-counterfeit-divinity.md` — Dec 2, 2026
