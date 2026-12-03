@@ -211,8 +211,8 @@
 
 | Figure | Tradition | Aspect | Function | Decode | Notes |
 |:--|:--|:--|:--|:--:|:--|
-| Jesus of Nazareth | Christian | SS / SM | The embodied personality-identity surrendered during crucifixion | 02 | Dissolved so L₃ synthesis can occur |
-| Inanna (pre-stripping) | Sumerian | SS / SM | Attributes (crown, rod, robes) systematically deconstructed at gates | 02 | L₂ attributes removed to reveal naked essence |
+| Jesus of Nazareth | Christian | SS / SM | Stripping in the crucifixion narrative articulates L₂ Deconstruction of personality-identity attributes | 02 | Attribute removal may disclose deeper individuated Soul / Mind at L₃. Synthesis is a distinct operation that preserves essential distinction |
+| Inanna (pre-stripping) | Sumerian | SS / SM | L₂ attributes (crown, rod, robes) are removed at the seven gates | 02 | Attribute removal may disclose deeper individuated Soul / Mind at L₃. Synthesis is a distinct operation that preserves essential distinction |
 | Oedipus | Greek | SM (Nousa) → DM (Noeüs) | Achieves centropic self-recognition by answering the Sphinx's riddle ("Human"); L₂ SM attaining L₃ DM insight — perceptual clarity about the nature of the human, not soul-integration | 08 | Cognitive / perceptual transition, not soul-integration |
 | Parzival (pre-transformation) | Arthurian | SS / SM | Innocent knight whose silence at Grail Castle reveals deficit of L₃ empathy | 09 | Origin at L₂; transforms through exile to L₃ |
 | Pandora | Greek | SS / SM | Curiosity-driven opening releasing entropic forces; internal L₂ drive activating the mirror | 11 | Only Hope remains — centropic potential hidden within embodiment |

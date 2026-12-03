@@ -283,7 +283,7 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 — Matthew 10:16, KJV
 
-**Proposed reading.** Shared serpentine symbolism does not establish identical operative function. The Edenic Nachash activates inverse knowing. Moses' brass serpent is a provisional healing sign later reduced to Nehushtan when it becomes a cult object — an operator-shift from sign to idol. John 3:14 places the lifted Son of man in analogy with the lifted serpent as saving lifting, not as identity with the Edenic activator. Matthew 10:16 recovers serpentine prudence without recovering the Nachash's offer. The proposed registry additions would record these as additional correspondences within the existing triple distinction, not as a collapse of the inverse serpent into Christ.
+**Proposed reading.** Shared serpentine symbolism does not establish identical operative function. The Edenic Nachash activates inverse knowing. Moses' brass serpent is a provisional healing sign later reduced to Nehushtan when it becomes a cult object — an operator-shift from sign to idol. John 3:14 places the lifted Son of man in analogy with the lifted serpent as saving lifting, not as identity with the Edenic activator. Matthew 10:16 recovers serpentine prudence without recovering the Nachash's offer. The *Note on Additional Serpent Correspondences* in `symbolic-pattern-registry-01.md` records these correspondences within the standing centropic, inverse, and cyclical distinction.
 
 ---
 
