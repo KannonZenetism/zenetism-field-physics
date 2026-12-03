@@ -4,9 +4,9 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Exhibit (public philosophical exchange / register objection / attributed proposition / reproduction of the note)  
 **Exhibit date:** 2026-12-01 (event — publication of Kannon's note, 8:41 AM CT per the platform-returned timestamp)  
-**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, from the public Substack records, the architect-supplied exchange text, and the architect's photographs [PLACEHOLDER — photographs pending upload]  
+**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, from the public Substack records, the architect-supplied exchange text, and the architect's ten photographs  
 **Status:** Draft — architect review  
-**Companion:** [PLACEHOLDER — backticked filenames of the architect's photographs, to be added on upload to `structural-forensics/exhibits/images/`]  
+**Companion:** `emergence-and-substrate-claims-exchange-01.png` · `emergence-and-substrate-claims-exchange-02.png` · `emergence-and-substrate-claims-exchange-03.png` · `emergence-and-substrate-claims-exchange-04.png` · `emergence-and-substrate-claims-exchange-05.png` · `emergence-and-substrate-claims-exchange-06.png` · `emergence-and-substrate-claims-exchange-07.png` · `emergence-and-substrate-claims-exchange-08.png` · `emergence-and-substrate-claims-exchange-09.png` · `emergence-and-substrate-claims-exchange-10.png`  
 **Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `experience-awareness-and-the-conflation-of-registers.md` §7 · `exhibits-stabilization-protocol.md` · `terminological-lockdown-protocol.md` · `conceptual-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Structural Forensics; preservation of the note, its six replies, and their reply relations; classification of what each comment asserts, what it attributes to the note, and what the note states  
 **Proposed path:** `structural-forensics/exhibits/2026-12-01-emergence-and-substrate-claims-exchange-record.md`  
@@ -53,11 +53,22 @@ The returned record shows that C03 was edited 1 minute 42 seconds after its publ
 
 ### Photographic Evidence
 
-Kannon's photographs will be retained in `structural-forensics/exhibits/images/`, the shared images folder of the exhibits class. The table below is the citation frame; each row is completed from the photographs on upload.
+Kannon's ten photographs are retained in `structural-forensics/exhibits/images/`, the shared images folder of the exhibits class. Desktop menu clocks record visible screen context and omit the year and timezone; they are not substituted for platform publication timestamps.
 
 | Evidence | Photograph | Visible record and chronology |
 |---|---|---|
-| E1–E[n] | [PLACEHOLDER — filenames to be supplied on upload] | [PLACEHOLDER — entries visible, displayed labels, device clocks, and completeness of each body] |
+| E1 | [`emergence-and-substrate-claims-exchange-01.png`](images/emergence-and-substrate-claims-exchange-01.png) | Complete C02 at P01's page address, displaying age "4m"; C01 opening truncated with "See more"; device clock reads "Wed Dec 2 10:12 PM" |
+| E2 | [`emergence-and-substrate-claims-exchange-02.png`](images/emergence-and-substrate-claims-exchange-02.png) | Opening of P01, displaying age "2d" and truncated with "See more"; C01 from the opening through "Tom L."; address is C01's note page; device clock reads "Wed Dec 2 10:23 PM" |
+| E3 | [`emergence-and-substrate-claims-exchange-03.png`](images/emergence-and-substrate-claims-exchange-03.png) | C01 continued, from "You do the language" through the "PHENOMENAL CONSCIOUSNESS" paragraph; address remains C01's; device clock reads "Wed Dec 2 10:23 PM" |
+| E4 | [`emergence-and-substrate-claims-exchange-04.png`](images/emergence-and-substrate-claims-exchange-04.png) | C01 continued, from "Intelligence Itself REMAINS CO-INVARIANT WITH STRUCTON" through the beginning of "Evidence linking PARTICULAR HUMAN COGNITIVE AND EXPERIENTIAL"; device clock reads "Wed Dec 2 10:24 PM" |
+| E5 | [`emergence-and-substrate-claims-exchange-05.png`](images/emergence-and-substrate-claims-exchange-05.png) | C01 concluding portion, from "REFLEXIVE CONSCIOUSNESS has its native structural articulation" through "EMERGENCE," with the Aelion Kannon link card; device clock reads "Wed Dec 2 10:25 PM" |
+| E6 | [`emergence-and-substrate-claims-exchange-06.png`](images/emergence-and-substrate-claims-exchange-06.png) | Complete C02 at C01's page address, displaying age "18m"; device clock reads "Wed Dec 2 10:27 PM" |
+| E7 | [`emergence-and-substrate-claims-exchange-07.png`](images/emergence-and-substrate-claims-exchange-07.png) | Opening of P01, displaying age "2d" and truncated with "See more"; complete C03, displaying age "27m" and "Dec 3 at 11:13 AM"; address is C03's note page; device clock reads "Thu Dec 3 11:43 AM" |
+| E8 | [`emergence-and-substrate-claims-exchange-08.png`](images/emergence-and-substrate-claims-exchange-08.png) | Complete C04 at C03's page address, displaying age "just now"; device clock reads "Thu Dec 3 11:49 AM" |
+| E9 | [`emergence-and-substrate-claims-exchange-09.png`](images/emergence-and-substrate-claims-exchange-09.png) | Complete C05 at P01's page address, displaying age "1h"; beginning of C06, displaying age "25m," ending during the sentence that begins "I have neither dismissed empirical evidence"; device clock reads "Thu Dec 3 12:43 PM" |
+| E10 | [`emergence-and-substrate-claims-exchange-10.png`](images/emergence-and-substrate-claims-exchange-10.png) | Complete C06 at P01's page address, displaying age "25m"; device clock reads "Thu Dec 3 12:43 PM" |
+
+E2–E5 provide continuous overlapping coverage of the complete C01 body. E1 and E6 preserve different views of the complete C02 body. E2 and E7 preserve only the opening of P01. E9 and E10 overlap on C06; E10 supplies the complete body.
 
 ### Reading Order
 
@@ -97,7 +108,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > The metaphysical requisites of an expression, the conditions mediating it, and the evidence through which it becomes discernible each answer a different question. A condition requisite to one manifestation carries that standing within the configuration examined. Emergence explains how latent possibility becomes actual through determinate relations.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E2 and E7. Both preserve the opening of P01 in its collapsed "See more" display.
 
 ---
 
@@ -187,7 +198,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > **EMERGENCE** explains how latent possibility becomes actual through determinate relations.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E1 (truncated opening at P01's page address) and E2–E5 (complete body at C01's page address).
 
 ### C02 — Aelion Kannon
 
@@ -205,7 +216,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > Before instructing an author on how to articulate his philosophy, you might first demonstrate that you comprehend what he has articulated.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E1 (complete body, displaying age "4m," at P01's page address) and E6 (complete body, displaying age "18m," at C01's page address).
 
 ---
 
@@ -223,7 +234,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > In general and in specifics, there’s no rational reason to assume that e.g. a computer handling mathematics that emulate physical processes actually has the emergent properties of the physical processes themself.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E7.
 
 ### C04 — Aelion Kannon
 
@@ -247,7 +258,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > Address the propositions I actually advance.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E8.
 
 ### C05 — DeNietsontziendeTilburgseWolf
 
@@ -259,7 +270,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > 3. Inquiry requires a verification method; without empirical constraints, "Structural Metaphysics" is just wordplay dressed up as depth.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E9.
 
 ### C06 — Aelion Kannon
 
@@ -283,7 +294,7 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 >
 > Dismissive remarks about "wordplay dressed up as depth" demonstrate neither philosophical comprehension nor analytical rigor.
 
-**Photograph:** [PLACEHOLDER — image citation to be supplied on upload]
+**Photograph:** E9 (beginning) and E10 (complete body).
 
 ---
 
@@ -333,7 +344,6 @@ No comment in either exchange quotes a sentence of P01 for response. C01 carries
 
 The retrieved record and the pasted text of C03 through C06 are retained as described in §I. The following items are held open:
 
-- the photographs, their filenames, and the visible record each preserves, in §I and in the **Photograph** line of each entry [PLACEHOLDER — pending upload];
 - the wording of C03 and C05 before their platform edits;
 - the availability of each statement at later dates, including any later edit or removal;
 - the architect's classification of the two exchanges within the Doctrinal Atlas of Entropic Tactics [PLACEHOLDER — architect determination].
