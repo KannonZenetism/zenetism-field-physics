@@ -9,7 +9,7 @@
 
 ## 1. Purpose and Scope
 
-This reflection examines the discernment of centropic disclosure and inverse imitation where textual figures profess divine standing, demand allegiance, and attach suffering to its refusal. The question touches Yahweh and the Demiurge, Christ and the Beast, Lucifer and the Morning Star, the two Trees of Eden, and several serpentine figures that scripture places in different operative roles.
+This reflection examines the discernment of centropic disclosure and entropic imitation where textual figures profess divine standing, demand allegiance, and attach suffering to its refusal. The question touches Yahweh and the Demiurge, Christ and the Beast, Lucifer and the Morning Star, the two Trees of Eden, and several serpentine figures that scripture places in different operative roles.
 
 The reflection separates three kinds of claim throughout:
 
@@ -232,9 +232,9 @@ Solar emission and the return of incident radiance by a planet are physical oper
 - **Generative radiance** — Solar Radiation as originating gift, radiating coherence without requiring depletion
 - **Received radiance** — radiance encountered from another locus. In the physical analogy, incident solar light is received and returned
 - **Living Reflection** — centropic correspondence that remains faithful to that which it reflects
-- **Counterfeit light** — Luciferian mimicry of Theonic radiance (`the-two-trees-genesis-orientation.md` · `mythic-figure-layer-registry-01.md` · `MP08-symbol-key-ch21.md`, *Shimmer*)
+- **Counterfeit light** — Nyxean mimicry of Theonic radiance (`the-two-trees-genesis-orientation.md` · `mythic-figure-layer-registry-01.md` · `MP08-symbol-key-ch21.md`, *Shimmer*)
 
-The radiance mimicked by Luciferian articulation is received rather than independently generated. Received radiance can become counterfeit light through its mimetic presentation as generative illumination. Living Reflection preserves the relation to that which it reflects.
+Lucifer articulates Nyxea's mimicry at IL₄ IDL. Nyxea's centropic counterpart is Sophis, the Structuring Logos at L₄ DL. The radiance mimicked by Luciferian articulation is received rather than independently generated. Received radiance can become counterfeit light through its mimetic presentation as generative illumination. Living Reflection preserves the relation to that which it reflects.
 
 ---
 

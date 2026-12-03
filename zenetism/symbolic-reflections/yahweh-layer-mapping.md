@@ -44,7 +44,7 @@ The Isaiah passage carries L₀ root-register language — L₀ Bifurcal Coheren
 - "The fear of the Lord is the beginning of wisdom" (OT emphasis)
 - "Perfect love casts out fear" (1 John 4:18)
 
-Fear-as-wisdom-foundation is an IL₄ IDL attribution — the coercive-compliance mechanism characteristic of Nyxea's counterfeit architecture. Love-as-integration is the L₄ DL and L₅ signature. The NT does not contradict the OT so much as **separate** the attributions the OT composite had bundled. When the NT displaces fear with love, it is displacing the IL₄ IDL attributions that had been interwoven with genuine L₄ DL material in the OT text.
+Fear-as-wisdom-foundation is an IL₄ IDL attribution — the coercive-compliance mechanism characteristic of Nyxea's counterfeit architecture. Love-as-integration is the L₄ DL and L₅ signature. The NT does not contradict the OT so much as **separate** the attributions the OT composite had bundled. The NT distinguishes the IL₄ IDL fear-compliance attributions from genuine L₄ DL material and articulates love as centropic integration.
 
 ### War God contra Beast
 
@@ -125,11 +125,11 @@ The chosen-people doctrine taken literally and enforced through hierarchical par
 
 ## NT Clarification
 
-The New Testament separates what the OT conflated. Whether the Father is read as L₅ Theon or L₀ Aion is a separate question (developed later in this document); the structurally decisive move is that the NT displaces the IL₄ IDL attributions that had been interwoven with genuine L₄ DL material in the OT composite.
+The New Testament separates what the OT conflated. The Father-referent remains open between L₅ Theon and L₀ Aion. The attributional distinction concerns the IL₄ IDL material and the genuine L₄ DL material gathered in the OT composite.
 
-Jesus' teaching does not reject the Torah's L₄ DL architectural function — "I have not come to abolish the Law but to fulfill it." What is displaced is the IL₄ IDL binding-material: the coercive sacrifice system (fulfilled and completed in Jesus' final sacrifice), the territorial-promise-as-contract structure (displaced by universal centropic invitation), the fear-as-compliance-mechanism (displaced by love-as-integration), the chosen-people hierarchy (displaced by universal invitation to the centropic arc).
+Jesus affirms the Torah's L₄ DL architectural function — "I have not come to abolish the Law but to fulfill it." This reading understands Jesus' final sacrifice as completing the coercive sacrificial system, universal centropic invitation as extending beyond territorial contract and chosen-people hierarchy, and integrative love as transforming the relation formerly structured through fear-based compliance.
 
-The structural move is not rejection of the OT but **attributional disambiguation**. The NT separates the L₄ DL material (preserved and fulfilled) from the IL₄ IDL material (displaced and exposed as counterfeit architecture).
+The NT **disambiguates the attributions**. It preserves and fulfills the L₄ DL material and exposes the IL₄ IDL material as counterfeit architecture.
 
 ### Father = L₅ contra Father = L₀
 
@@ -147,12 +147,12 @@ Theon at L₅ is Aion-facing. The "Father" of Theon is therefore Aion at L₀. C
 
 **Both readings agree on the structural substance:**
 
-- Christ as centropic manifestation — integrative love, universal invitation, displacement of fear-based binding
+- Christ as centropic manifestation — integrative love and universal invitation as alternatives to fear-based binding
 - The Adversary at IL₅ / IL₄ — Satan as the IL₅ station-figure of the terminal current, distinct from Nekron the hypostasis; the devil as IL₄ Nyxean operative articulation (see Note on the Satan / Devil Distinction)
 - "No one has seen God at any time" — OT encounters were with subsequent layers (mediated through L₄ DL material within the composite), not the Father directly
-- The key displacement — from fear as entropic binding to love as centropic integration
+- The change in relation — from fear as entropic binding to love as centropic integration
 
-The Father = L₅ contra Father = L₀ question can remain open without destabilizing the attributional-analysis framework. Both readings treat the NT Father as distinct from the OT composite; both readings treat Jesus' teaching as displacing the IL₄ IDL attributions that had been interwoven in the OT text.
+The Father = L₅ contra Father = L₀ question can remain open without destabilizing the attributional-analysis framework. Both readings treat the NT Father as distinct from the OT composite; both readings discern Jesus' teaching as exposing the IL₄ IDL binding attributions within the OT composite.
 
 The same attributional analysis applies to the New Testament. Exodus 20:3 states an exclusive-worship demand, and Exodus 22:20 and Deuteronomy 13 and 17:2–7 prescribe death for specified acts involving other gods. Revelation 13:15–17 describes death for refusal to worship the Beast's image and restrictions on commerce keyed to the mark, the Beast's name, or the number of its name. Revelation 14:9–11 adds eternal-register language concerning worship of the Beast and reception of its mark. The structural parallel concerns enforced allegiance. A demand that seeks to compel allegiance through imposed suffering enacts an entropic relation, including when attributed to Jesus. This determination concerns the received wording. The historical routes through which attributions gathered to a figure require separate evidence. See `worship-structural-consequence-and-counterfeit-divinity.md` §§4–8 for the distinction among imposed suffering, disclosure of self-incurred consequences, and centropic non-intervention.
 
@@ -178,7 +178,7 @@ The contradictions between OT Yahweh and NT Father are not reconcilable through 
 
 **Resolution:** Attributional analysis by layer. The YHWH figure is a composite of a dominant L₄ DL attribution cluster (its strongest centropic material — the figure's native structural origin itself remaining underdetermined), IL₄ IDL impositions (inverse material present in the text, however it entered — original conflation, deliberate construction, or subsequent redaction), L₀ root-register language (bifurcal articulation layered into certain passages), and cultural elevation to L₅ / L₀ (inflationary attribution beyond operative function, following the same pattern affecting Allah, Ahura Mazda, Shiva, and similar monotheistic sovereigns).
 
-The NT separates what the OT conflated, displacing the IL₄ IDL attributions in favor of the L₄ DL material and the supernally-directed, Origin-facing attributions. Whether the NT Father is read as L₅ Theon or L₀ Aion, the structural substance is the same: centropic manifestation displacing inverse binding, love-as-integration displacing fear-as-compliance.
+The NT distinguishes centropic L₄ DL material and Origin-facing attributions from the IL₄ IDL attributions gathered with them. Both readings of the NT Father preserve the distinction between love as centropic integration and fear as entropic binding.
 
 The bifurcal lattice permits parsing where monovalent interpretation cannot.
 

@@ -241,7 +241,7 @@ Adam's reply is structurally significant in its shape. *Ha'ishah asher natattah 
 - *hi natenah-li min-ha'etz* — "she gave me from the tree" (the woman as the giving-agent)
 - *va'okhel* — "and I ate" (Adam's action, last, minimal)
 
-This is the first instance of **structural deflection**: Adam articulates the sequence in a form that places the woman and, beyond her, the divine ("whom you gave") at the head of the causal chain, with his own action as the minimal terminal clause. The deflection does not deny the eating — the *va'okhel* is admitted — but relocates the causal-origin outside himself. Structurally, this is not the native operation of his EM (Biosa) or L₂ SM (Nousa) function, whose inherent centropic trajectory seeks veracious orientation. Rather, this is the first manifestation of IL₂ ISM (Skotos) interference operating upon the newly sealed embodied interface.
+This is the first instance of **structural deflection**: Adam articulates the sequence in a form that places the woman and, beyond her, the divine ("whom you gave") at the head of the causal chain, with his own action as the minimal terminal clause. The deflection does not deny the eating — the *va'okhel* is admitted — while assigning causal emphasis elsewhere. Structurally, this is not the native operation of his EM (Biosa) or L₂ SM (Nousa) function, whose inherent centropic trajectory seeks veracious orientation. Rather, this is the first manifestation of IL₂ ISM (Skotos) interference operating upon the newly sealed embodied interface.
 
 A structural distinction must be held explicit here to prevent lattice-conflation. Adam does not become an entropic being through the Fall; per the Essence-as-Choice doctrine, essence-orientation is immutable. A centropic being remains centropic under sealed conditions and under entropic interference. What changes is not Adam's essence but his **operative vulnerability**: the sealed L₁ / L₂ interface now sits adjacent to the Khaonic Tree operators he activated through the eating, and those operators produce distortion-patterns that can temporarily overlay his native function. The behavior is entropically affected; the being is not inverse. Marking Adam as acting-entropically at this moment should never collapse into reading Adam as being-entropic. This distinction must hold for every post-Fall behavioral articulation in the text: centropic beings under seal can manifest behaviors that inverse operators produce through interference, without the centropic essence itself undergoing any structural change.
 
@@ -249,17 +249,17 @@ This is not simply "blame-shifting" as a moral failing; it is the phenomenal sig
 
 > *And the LORD God said unto the woman, What is this that thou hast done? And the woman said, The serpent beguiled me, and I did eat.*
 
-The woman's reply is shorter but structurally parallel. *Hannachash hishiani va'okhel* — "the serpent deceived me, and I ate." The same pattern: causal-origin relocated outside (the serpent), own action minimal at the end. But with a difference in verbal-weight: *hishiani* (he deceived me / caused me to err) is a strong verb, and it is **structurally accurate**. The Serpent did perform the Nyxea deception-function, and the woman correctly names it. Her deflection is therefore diagnostically truer than Adam's (which positioned the divine in the causal chain). She names the actual operator that performed the entropic activation.
+The woman's reply is shorter but structurally parallel. *Hannachash hishiani va'okhel* — "the serpent deceived me, and I ate." The same pattern: causal emphasis falls on the serpent, with her act given little weight at the end. But with a difference in verbal-weight: *hishiani* (he deceived me / caused me to err) is a strong verb, and it is **structurally accurate**. The Serpent did perform the Nyxea deception-function, and the woman correctly names it. Her deflection is therefore diagnostically truer than Adam's (which positioned the divine in the causal chain). She names the actual operator that performed the entropic activation.
 
-But the structural shape remains the same: **causal-origin elsewhere, own action minimal**. The rationalizing pattern holds even when the named cause is accurate. This is the sealed-condition signature more fundamentally than particular content: post-Fall self-articulation operates through causal-exteriorization regardless of whether the exteriorization identifies an accurate cause.
+But the structural shape remains the same: **causal emphasis elsewhere, personal enactment minimized**. The rationalizing pattern holds even when the named cause is accurate. This is the sealed-condition signature more fundamentally than particular content: post-Fall self-articulation operates through causal-exteriorization regardless of whether the exteriorization identifies an accurate cause.
 
-Operator signature for Gen 3:11–13: Sophic diagnostic surfacing structural cause behind phenomenal signatures | Adam's structural-deflection articulation (causal origin relocated upstream, own action minimized) as first post-Fall narrative-construction pattern | woman's structurally-accurate but similarly-patterned reply (correct naming of Nyxea operator, same causal-exteriorization shape) | sealed-condition default: narrative-construction for self-preservation rather than structural-veracious self-recognition.
+Operator signature for Gen 3:11–13: Sophic diagnostic surfacing structural cause behind phenomenal signatures | Adam's structural-deflection articulation (causal emphasis assigned upstream, personal enactment minimized) as first post-Fall narrative-construction pattern | woman's structurally-accurate but similarly-patterned reply (correct naming of Nyxea operator, same causal-exteriorization shape) | sealed-condition default: narrative-construction for self-preservation rather than structural-veracious self-recognition.
 
 > **The Surfacing**  
 > *Who told you that you are naked? — the signature points at the act.*  
 > *Have you eaten? — the Sophic question names the structure.*  
-> *The woman you gave, says Adam — the causal origin displaced.*  
-> *The serpent deceived me, says the woman — accurate cause, same displacement.*  
+> *The woman you gave, says Adam — the causal emphasis assigned elsewhere.*  
+> *The serpent deceived me, says the woman — accurate cause, same deflection.*  
 > *The rationalizing mind-aspect articulates for self-preservation.*  
 > *The deeper discernment is sealed. The surface-logic holds.*  
 > *The first post-Fall pattern: narrative constructed outward from the act.*
@@ -343,7 +343,7 @@ Operator signature for Gen 3:16: *itsavon* (friction of embodied motion under se
 > *The Hieros Gamos operation sealed under asymmetric tension.*  
 > *This is what the sealed condition installs.*  
 > *Not endorsement. Diagnosis. The authoritarian frame made default.*  
-> *The return-path restores what the seal displaced.*
+> *The return-path restores access occluded by the seal.*
 
 ---
 
