@@ -108,7 +108,7 @@ This is why the Serpent's speech is the paradigm of spurious gnosis: every promi
 
 This is a **Distal Apprehension** case, and its boundary must be stated exactly: the inverse operator apprehends an external contour of the centropic pattern and reproduces it under entropic conditions. No centropic essence, light, charge, or generative interiority crosses the arc. What the Serpent carries is an apprehended contour, never a carried substance — which is precisely why the promises can be formally accurate while structurally inverted, and why the counterfeit can be articulate without being veracious.
 
-Operator signature for Gen 3:4–5: *lo-mot temutun* (exact linguistic mimicry of Gen 2:17 with inverted negation — Nyxea mimicry paradigm) | imputation of inverse-motive to centropic origin (reframe from diagnostic to authoritarian) | perception-opening promised (delivered as sealed-condition awareness) | divine-likeness promised (delivered as L₁ sealing) | knowing good and evil promised (delivered as detached-binary evaluation) | full spurious gnosis signature: every promise literally kept, structurally inverted.
+Operator signature for Gen 3:4–5: *lo-mot temutun* (exact linguistic mimicry of Gen 2:17 with inverted negation — Nyxea mimicry paradigm) | imputation of an entropic motive to centropic origin (reframe from diagnostic to authoritarian) | perception-opening promised (delivered as sealed-condition awareness) | divine-likeness promised (delivered as L₁ sealing) | knowing good and evil promised (delivered as detached-binary evaluation) | full spurious gnosis signature: every promise literally kept, structurally inverted.
 
 > **The Counter-Speech**  
 > *Not dying shall you die — the emphatic form preserved, the negation flipped.*  

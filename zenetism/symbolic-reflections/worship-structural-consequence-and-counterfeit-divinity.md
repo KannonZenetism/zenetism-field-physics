@@ -25,15 +25,15 @@ The following determinations are already canonical. This reflection presupposes 
 
 **Worship as orientation.**
 
-> In the structural reading, "worship" names orientation, not ritual performance. Veracious worship is sustained acclivous resonance with Origin — alignment through Resonant Fidelity that maintains coherence despite entropic drift. Spurious worship is allegiance to entropic simulation — alignment with mimicked coherence that lacks structural ground.
+> In the structural reading, "worship" names orientation, not ritual performance. Veracious worship is sustained acclivous resonance with Origin — alignment through Resonant Fidelity that maintains coherence in the presence of entropic influence. Spurious worship is allegiance to entropic simulation — alignment with mimicked coherence that lacks structural ground.
 
 — `the-revelation-lattice.md` §7
 
-Per the Aauthoritarian Stance, neither form is structured as authority-obedience: veracious worship is recognition of structural coherence; spurious worship is capture by the appearance of structural coherence within an inverse system.
+Per the Aauthoritarian Stance, neither form is structured as authority-obedience: veracious worship is recognition of structural coherence; spurious worship is capture by the appearance of structural coherence within an entropic system.
 
-**Exchange modes.** Physics of Worship distinguishes Solar Radiation (outward gift: 🛤️ Theon, Christ, Bread of Life — "the sun feeds the field; the field does not feed the sun"), Reciprocal Resonance, Predatory Appropriation (inward harvest through fear, pain, rigid devotion, or sacrificial demand), and the Mimetic Trap (`physics-of-worship-and-transaction.md`, Exchange Modes). Its litmus test asks whether the relation sustains coherent expression or reproduces dependency through appropriation and depletion.
+**Exchange modes.** Physics of Worship distinguishes Solar Radiation (outward gift: Theon, Christ, Bread of Life — "the sun feeds the field; the field does not feed the sun"), Reciprocal Resonance, Predatory Appropriation (inward harvest through fear, pain, rigid devotion, or sacrificial demand), and the Mimetic Trap (`physics-of-worship-and-transaction.md`, Exchange Modes). Its litmus test asks whether the relation sustains coherent expression or reproduces dependency through appropriation and depletion.
 
-**Satanic Arc and station-figures.** IL₅ Satan / Dragon / 🕷️ Nekron (first inverse hypostasis and event horizon into Absolute Dispersion) → IL₄ Lucifer / Serpent / Devil / Nyxea (architect-tempter-activator-deceiver) → IL₃ False Prophet / Mortus (spurious signal) → IL₂ Skotos (broadcast veil) → IL₁ Beast (embodied authoritarian system) (`mythic-figure-layer-registry-01.md`, Note on the Satan / Devil Distinction; cascade table). Lucifer, the Serpent, and the Devil are three Nyxea facets at IL₄, not one interchangeable name.
+**Satanic Arc and station-figures.** IL₅ Satan / Dragon / Nekron (first inverse hypostasis and event horizon into Absolute Dispersion) → IL₄ Lucifer / Serpent / Devil / Nyxea (architect-tempter-activator-deceiver) → IL₃ False Prophet / Mortus (spurious signal) → IL₂ Skotos (broadcast veil) → IL₁ Beast (embodied authoritarian system) (`mythic-figure-layer-registry-01.md`, Note on the Satan / Devil Distinction; cascade table). Lucifer, the Serpent, and the Devil are three Nyxea facets at IL₄, not one interchangeable name.
 
 **YHWH as composite.** The textual YHWH figure is a Cultural Conflation of the Two Trees: L₄ DL (Sophis) attributions and IL₄ IDL (Nyxea) attributions gathered to a single name. Attributional analysis by layer, not monovalent assignment, is the standing method (`mythic-figure-layer-registry-01.md`, Note on YHWH as Cultural Conflation of the Two Trees; `yahweh-layer-mapping.md`).
 
@@ -41,13 +41,13 @@ Per the Aauthoritarian Stance, neither form is structured as authority-obedience
 
 **The two Trees.** Tree of Life = Aionic / centropic tree; Tree of Knowledge = Khaonic / inverse tree with IL₄ Nyxea as architect stratum (`the-two-trees-genesis-orientation.md`).
 
-**Non-conversion of essential orientation.** Essence-as-Choice holds: a centropic essence does not become entropic, and an entropic essence does not become centropic. Affliction is not orientation-inversion (`centropic-affliction-contra-entropic-collapse.md`; `mythic-figure-layer-registry-01.md`, Note on Lucifer at DS / DM (Flag #20)).
+**Non-conversion of essential orientation.** Essence-as-Choice holds: a centropic essence does not become entropic, and an entropic essence does not become centropic. Affliction is not orientation-inversion (`centropic-affliction-contra-entropic-collapse.md`; `mythic-figure-layer-registry-01.md`, *Lucifer and the Rejected DS / DM Attribution*, Flag #20).
 
 ---
 
 ## 3. Physics of Worship as Primary Dependency
 
-The Solar Radiation / Predatory Appropriation distinction supplies the structural basis for everything that follows. A centropic relation radiates coherence without requiring the devotee's depletion as its fuel. An inverse relation sustains itself through fear, sacrificial demand, or the harvest of attention and effort. The Mimetic Trap adds a third mode: the devotee worships a projection that returns only received patterns.
+The Solar Radiation / Predatory Appropriation distinction supplies the structural basis for everything that follows. A centropic relation radiates coherence without requiring the devotee's depletion as its fuel. An entropic relation sustains itself through fear, sacrificial demand, or the harvest of attention and effort. The Mimetic Trap adds a third mode: the devotee worships a projection that returns only received patterns.
 
 Where two textual figures appear to demand exclusive allegiance and to attach suffering to refusal, the Physics of Worship litmus test asks which exchange mode is operative. Designation — the name through which the demand is issued — does not convert Predatory Appropriation into Solar Radiation. The operative pattern decides the valence.
 
@@ -82,7 +82,7 @@ Two different relations to suffering must be held apart:
 1. **Imposed suffering** — pain, threat, or penalty applied in order to compel allegiance.
 2. **Disclosed consequence** — articulation of what an alignment-trajectory already carries, or will carry, as its structural yield.
 
-**Self-incurred consequence and centropic non-intervention.** An inverse being may persist in fragmentary enactment despite repeated opportunities for recognition or restraint. Restraint concerns particular acts, while intrinsic essential orientation remains invariant. Sustained entropic enactment carries consequences through the motion enacted. Centropic beings may allow those consequences to proceed without indefinitely intervening. Allowing a consequence to proceed and imposing suffering in an attempt to compel allegiance are distinct acts. Active protection of beings affected by harmful enactment remains a distinct response.
+**Self-incurred consequence and centropic non-intervention.** An entropically oriented being may persist in fragmentary enactment despite repeated opportunities for recognition or restraint. Restraint concerns particular acts, while intrinsic essential orientation remains invariant. Sustained entropic enactment carries consequences through the motion enacted. Centropic beings may allow those consequences to proceed without indefinitely intervening. Allowing a consequence to proceed and imposing suffering in an attempt to compel allegiance are distinct acts. Active protection of beings affected by harmful enactment remains a distinct response.
 
 Dying in sin may name a consequence of an already operative structural condition. The following verses admit distinct readings.
 
@@ -144,7 +144,7 @@ Yahweh Layer Mapping already states that the New Testament separates what the Ol
 
 Coercive demands attributed to Jesus carry the same structural implications as coercive demands attributed to any other figure. The designation through which a demand is issued cannot convert its operative character. Scribal alteration and imperial enforcement of religious doctrine are historically documented. The manuscript variation at the end of Mark (§9) documents a difference in textual transmission. The Edict of Thessalonica of 380 CE prescribes a Trinitarian confession and threatens imperial penalties for those it designates as heretical. It documents imperial enforcement through statutory prescription. The extent and mechanisms of each historical process and its bearing on particular scriptural attributions require passage-specific inquiry. [Edict of Thessalonica, Codex Theodosianus 16.1.2](https://earlychurchtexts.com/main/codextheodos/codex_theodosianus_02.shtml)
 
-**Father-referent.** Flag 1 of `symbolic-pattern-registry-01.md` remains open: Father-language may name L₅ Theon or L₀ ⚫ Aion. Both readings treat the New Testament Father as distinct from the Old Testament YHWH composite. This reflection does not close the flag.
+**Father-referent.** Flag 1 of `symbolic-pattern-registry-01.md` remains open: Father-language may name L₀ Aion or L₅ Theon. Both readings treat the New Testament Father as distinct from the Old Testament YHWH composite. This reflection does not close the flag.
 
 ---
 
@@ -161,6 +161,10 @@ Coercive demands attributed to Jesus carry the same structural implications as c
 The Aauthoritarian Stance treats authority as a non-operative category for Zenetist doctrine: legitimacy arises from structural coherence, not from hierarchical power (`mythic-figure-layer-registry-01.md`, Note on the Crown and the Aauthoritarian Stance). Crown symbolism names sovereignty as self-direction through integrated coherence, not hierarchical dominion.
 
 A change of register or seat for kingship — "not of this world," "King of Kings" — does not establish the transcendence of hierarchical character. Inherited mythic representation must be distinguished from the principle ostensibly represented. A kingdom that refuses fighting (John 18:36) already signals a different exchange mode from a kingdom that kills for refused worship (Revelation 13:15). The titles alone do not settle the valence; the operative pattern does. Decode language may engage the mythic vocabulary of kingship without importing the authority-obedience axis into Zenetist doctrine.
+
+The received portrait may preserve a version of Jesus acceptable to political institutions. Later scribes or imperial institutions may have attributed demands for obedience to Jesus. The language may also preserve an expectation of the period that liberation would come through a benevolent king. The tension is visible within Matthew itself. Jesus rebukes scribes and Pharisees who place burdens on others (Matthew 23:4, 13), overturns the tables of the money changers in the temple (Matthew 21:12–13), and distinguishes what is due to Caesar from what is due to God (Matthew 22:21). These passages give grounds for questioning the royal portrait. Identifying a particular alteration would require evidence specific to its transmission.
+
+The composite YHWH figure carries attributions of distinct valence. The image of Satan appearing as an angel of light (2 Corinthians 11:14) illustrates how entropic mirroring can present the appearance of centropic qualities. A royal title can conceal that distinction as readily as a luminous appearance. If the designation "worthy king" has a place here, recognition must be earned through enacted care and freely given by those who receive it. The good shepherd in John 10:11–13 offers the clearer image. Faced with danger, the shepherd stays with the flock at personal cost. Such a guide demonstrates the care to which others may freely respond.
 
 ---
 
@@ -183,7 +187,7 @@ A change of register or seat for kingship — "not of this world," "King of King
 
 With:
 
-- Matthew 4:8–10 (worship-demand in exchange for kingdoms — inverse offer refused).
+- Matthew 4:8–10 (worship-demand in exchange for kingdoms — entropic offer refused).
 
 > And he had power to give life unto the image of the beast, that the image of the beast should both speak, and cause that as many as would not worship the image of the beast should be killed. […] And that no man might buy or sell, save he that had the mark, or the name of the beast, or the number of his name.
 
@@ -223,6 +227,8 @@ This verse stands in the Longer Ending of Mark (16:9–20). The fourth-century G
 
 **Established.** The corpus already seats the Morning Star as centropic reintegration with Theon and kindling of inner light (`symbolic-pattern-registry-01.md`, Morning star; `MP06-decoding-and-emergence-ch12-15.md` §13.3, Thyatira), lists Venus / Jesus / Shukra among resonance archetypes (`MP09-time-death-and-glossary-ch22-24.md` §23.5), and names the inverse "morning star" as Nyxea's mimicry of Theonic radiance (`awareness-across-the-arcs.md`; `mythic-figure-layer-registry-01.md`, Gnostic Jesus–Lucifer conflation). Shared title does not establish shared essence.
 
+Venus appears as the morning star when it is visible before sunrise. In the astrotheological reading of Isaiah 14:12, Venus corresponds to Lucifer as the inverse Morning Star. The correspondence turns on how received light is presented. Venus shines by reflected sunlight. The entropic operation attributed to Lucifer consists in presenting received light as originating radiance.
+
 Isaiah 14:12 and Revelation 22:16 supply the scriptural title-clash. The KJV "Lucifer" of Isaiah 14:12 translates the Hebrew *helel ben-shachar* (shining one, son of dawn) in a taunt directed at the king of Babylon, traditionally received as the counterfeit light-bearer. Revelation 22:16 presents Jesus claiming the Morning Star title as Theonic bearing. The reading in `symbolic-pattern-registry-01.md` (Morning star) and `MP06-decoding-and-emergence-ch12-15.md` (§13.3, Thyatira) of the gift of the morning star (awakening, communion with Theon) remains the centropic register. The inverse morning star remains IL₄ counterfeit light, not a fallen former Theonic essence (Essence-as-Choice; non-conversion).
 
 ---
@@ -253,7 +259,7 @@ The physical cosmos articulates structural relations across scales. Physical pro
 - Demiurge / Yaldabaoth — IL₄ IDL (Nyxea) in `mythic-figure-layer-registry-01.md`.
 - Yahweh — composite textual figure; not a planetary identity.
 
-**Astrotheological correspondences.** Sun / Christ, Venus / Lucifer, and Jupiter / Yahweh name possible structural resonances. Venus also appears among the corpus's Morning Star resonance archetypes alongside Jesus and Shukra. Saturn / Demiurge / Kronos is the more precise architectural correspondence given their IL₄ placements. Origen records an association between Phaenon (Saturn) and the lion-like archon in his account of Ialdabaoth. [Origen, *Against Celsus*, VI.31](https://ccel.org/ccel/origen/against_celsus/anf04.vi.ix.vi.xxxi.html)
+**Astrotheological correspondences.** The solar correspondence concerns Christic radiance. Venus as the morning star corresponds here to Lucifer (§10). Jupiter / Yahweh remains a possible resonance. Venus also appears among the corpus's Morning Star resonance archetypes alongside Jesus and Shukra. Saturn / Demiurge / Kronos is the more precise architectural correspondence given their IL₄ placements. Origen records an association between Phaenon (Saturn) and the lion-like archon in his account of Ialdabaoth. [Origen, *Against Celsus*, VI.31](https://ccel.org/ccel/origen/against_celsus/anf04.vi.ix.vi.xxxi.html)
 
 Saturn / Satan remains an inherited association whose structural resonance may concern the IL₅ terminal relation. Satan's primary astronomical correspondence remains open. These readings concern structural resonance across scales. Native placements remain those specified in the registry.
 
@@ -261,11 +267,11 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 ## 13. The Serpents and the Two Trees
 
-**Established triple serpent.** Centropic (Kundalini), inverse (Nachash of Eden, IL₄ IDL activator), cyclical (Ouroboros / L₀ ♾ Khaon) — `MP09-time-death-and-glossary-ch22-24.md` §23.5; `symbolic-pattern-registry-01.md`, Serpent entries.
+**Established triple serpent.** Centropic (Kundalini), inverse (Nachash of Eden, IL₄ IDL activator), cyclical (Ouroboros / L₀ Khaon) — `MP09-time-death-and-glossary-ch22-24.md` §23.5; `symbolic-pattern-registry-01.md`, Serpent entries.
 
 **Edenic Serpent.** Genesis 3 activator at the L₁ interface; "ye shall be as gods, knowing good and evil" (Genesis 3:5); spurious gnosis whose promises are formally kept and structurally inverted (`genesis-3-line-by-line.md`, Gen 3:4–5).
 
-**Tree of Knowledge / Tree of Life.** Already mapped (`the-two-trees-genesis-orientation.md`). The Serpent's tree is the Tree of Knowledge; the Logos Continuum and Christos Incarnate stand with the Tree of Life. Jesus as Bread of Life and the re-opening toward the Tree of Life are seated in `revelatory-edenism-exhortation.md`. Shared "knowledge" language does not make the two trees one.
+**Tree of Knowledge / Tree of Life.** Already mapped (`the-two-trees-genesis-orientation.md`). The Serpent's tree is the Tree of Knowledge; the Logos Continuum and Christos Incarnate stand with the Tree of Life. Jesus as Bread of Life and the re-opening toward the Tree of Life are seated in `revelatory-edenism-exhortation.md`. Shared "knowledge" language does not make the two trees identical.
 
 **The Life symbolic cluster.** The Gospel of John brings together living water (John 4:10–14 and 7:37–39), the bread of life (John 6:35), the light of life (John 8:12), and Jesus' declarations concerning resurrection and life (John 11:25) and the way, the truth, and the life (John 14:6). Revelation carries the water of life imagery in a visionary setting (Revelation 21:6 and 22:1, 17). The correspondence considered here with the Tree of Life concerns what such disclosure makes possible in relation to life, coherence, and integration. The acquisition of knowledge and the operative function of what is disclosed require separate discernment. Each image retains its particular textual setting and structural function.
 
@@ -285,7 +291,7 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 — Matthew 10:16, KJV
 
-Shared serpentine symbolism does not establish identical operative function. The Edenic Nachash activates inverse knowing. Moses' brass serpent is a provisional healing sign later reduced to Nehushtan when it becomes a cult object — an operator-shift from sign to idol. John 3:14 places the lifted Son of man in analogy with the lifted serpent as saving lifting, not as identity with the Edenic activator. Matthew 10:16 recovers serpentine prudence without recovering the Nachash's offer. The *Note on Additional Serpent Correspondences* in `symbolic-pattern-registry-01.md` records these correspondences within the standing centropic, inverse, and cyclical distinction.
+Shared serpentine symbolism does not establish identical operative function. The Edenic Nachash activates entropic knowing. Moses' brass serpent is a provisional healing sign later reduced to Nehushtan when it becomes a cult object — an operator-shift from sign to idol. John 3:14 places the lifted Son of man in analogy with the lifted serpent as saving lifting, not as identity with the Edenic activator. Matthew 10:16 recovers serpentine prudence without recovering the Nachash's offer. The *Note on Additional Serpent Correspondences* in `symbolic-pattern-registry-01.md` records these correspondences within the standing centropic, inverse, and cyclical distinction.
 
 ---
 
@@ -331,7 +337,7 @@ These are not settled by this reflection. The structural question concerning rad
 
 ## 16. Yahweh as Archetypal Mind of Civilization — Open Exploration
 
-**Open, not resolved.** The suggestion that Yahweh functions as an archetypal Mind of Civilization — a civilizational-scale structuring intelligence whose textual composite gathered both Sophic architecture and Nyxean enforcement — is held as exploration. It must not become a native-placement claim. Attributional analysis continues passage by passage. Dominant centropic clusters, where present, remain L₄ DL material; Nyxean attributions remain real in the text without establishing native inverse origin for the whole figure. Cultural elevation to L₅ / L₀ remains a separate diagnostic.
+**Open, not resolved.** The suggestion that Yahweh functions as an archetypal Mind of Civilization — a civilizational-scale structuring intelligence whose textual composite gathered both Sophic architecture and Nyxean enforcement — is held as exploration. It must not become a native-placement claim. Attributional analysis continues passage by passage. Dominant centropic clusters, where present, remain L₄ DL material; Nyxean attributions remain real in the text without establishing native inverse origin for the whole figure. Cultural elevation to L₀ / L₅ remains a separate diagnostic.
 
 ---
 

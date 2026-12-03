@@ -8,7 +8,7 @@
 
 The textual contradictions between Old Testament Yahweh and New Testament Father are not reconcilable as one single deity. They are structural signatures of **composite figure conflation** — the attribution of material from multiple hypostatic strata to a single textual figure.
 
-Resolution proceeds by **attributional analysis by layer**: parsing which specific attributions to the YHWH figure belong to L₄ DL (Sophis), which belong to IL₄ IDL (Nyxea), which carry L₀ root-register language, and which carry cultural elevation to L₅ or L₀ beyond the figure's operative function.
+Resolution proceeds by **attributional analysis by layer**: parsing which specific attributions to the YHWH figure belong to L₄ DL (Sophis), which belong to IL₄ IDL (Nyxea), which carry L₀ root-register language, and which carry cultural elevation to L₀ or L₅ beyond the figure's operative function.
 
 ## The Composite Textual Figure
 
@@ -37,7 +37,7 @@ The contradictions cited by generations of theologians are not noise to be harmo
 - Isaiah 45:7: "I form the light and create darkness, I bring prosperity and create disaster"
 - 1 John 1:5: "God is light; in him there is no darkness at all"
 
-The Isaiah passage carries L₀ root-register language — L₀ Bifurcal Coherence, Aion and Khaon as paired root-registers prior to oriented motion. The 1 John passage carries L₅ Theon language — pure centropic integration without inverse admixture. These passages are not contradictory about the same entity; they are describing different structural layers. The composite YHWH figure has L₀ attributions layered into its text; the NT Father figure is structurally anchored to L₅ or L₀ without the inverse attributions that entered the OT composite.
+The Isaiah passage carries L₀ root-register language — L₀ Bifurcal Coherence, Aion and Khaon as paired root-registers prior to oriented motion. The 1 John passage carries L₅ Theon language — pure centropic integration without inverse admixture. These passages are not contradictory about the same entity; they are describing different structural layers. The composite YHWH figure has L₀ attributions layered into its text; the NT Father figure is structurally anchored to L₀ or L₅ without the inverse attributions that entered the OT composite.
 
 ### Fear-Based contra Love-Based Attributions
 
@@ -176,7 +176,7 @@ The contradictions between OT Yahweh and NT Father are not reconcilable through 
 2. **Monovalent Sophic** — YHWH univocally L₄ DL; inverse attributions are misreadings. Insufficient: the inverse attributions are real material in the text, not interpretive errors.
 3. **Monovalent Demiurgic** — YHWH univocally IL₄ IDL; centropic attributions are obscuring overlay. Insufficient: the centropic attributions are real structural material, and the monovalent IL₄ reading makes the centropic ground parasitic.
 
-**Resolution:** Attributional analysis by layer. The YHWH figure is a composite of a dominant L₄ DL attribution cluster (its strongest centropic material — the figure's native structural origin itself remaining underdetermined), IL₄ IDL impositions (inverse material present in the text, however it entered — original conflation, deliberate construction, or subsequent redaction), L₀ root-register language (bifurcal articulation layered into certain passages), and cultural elevation to L₅ / L₀ (inflationary attribution beyond operative function, following the same pattern affecting Allah, Ahura Mazda, Shiva, and similar monotheistic sovereigns).
+**Resolution:** Attributional analysis by layer. The YHWH figure is a composite of a dominant L₄ DL attribution cluster (its strongest centropic material — the figure's native structural origin itself remaining underdetermined), IL₄ IDL impositions (inverse material present in the text, however it entered — original conflation, deliberate construction, or subsequent redaction), L₀ root-register language (bifurcal articulation layered into certain passages), and cultural elevation to L₀ / L₅ (inflationary attribution beyond operative function, following the same pattern affecting Allah, Ahura Mazda, Shiva, and similar monotheistic sovereigns).
 
 The NT distinguishes centropic L₄ DL material and Origin-facing attributions from the IL₄ IDL attributions gathered with them. Both readings of the NT Father preserve the distinction between love as centropic integration and fear as entropic binding.
 
