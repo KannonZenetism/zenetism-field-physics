@@ -164,7 +164,7 @@ A change of register or seat for kingship — "not of this world," "King of King
 
 The received portrait may preserve a version of Jesus acceptable to political institutions. Later scribes or imperial institutions may have attributed demands for obedience to Jesus. The language may also preserve an expectation of the period that liberation would come through a benevolent king. The tension is visible within Matthew itself. Jesus rebukes scribes and Pharisees who place burdens on others (Matthew 23:4, 13), overturns the tables of the money changers in the temple (Matthew 21:12–13), and distinguishes what is due to Caesar from what is due to God (Matthew 22:21). These passages give grounds for questioning the royal portrait. Identifying a particular alteration would require evidence specific to its transmission.
 
-The composite YHWH figure carries attributions of distinct valence. The image of Satan appearing as an angel of light (2 Corinthians 11:14) illustrates how entropic mirroring can present the appearance of centropic qualities. A royal title can conceal that distinction as readily as a luminous appearance. If the designation "worthy king" has a place here, recognition must be earned through enacted care and freely given by those who receive it. The good shepherd in John 10:11–13 offers the clearer image. Faced with danger, the shepherd stays with the flock at personal cost. Such a guide demonstrates the care to which others may freely respond.
+The composite YHWH figure carries attributions of distinct valence. The image of Satan appearing as an angel of light (2 Corinthians 11:14) illustrates how entropic mirroring can present the appearance of centropic qualities. A royal title can conceal that distinction as readily as a luminous appearance. If the designation "worthy king" has a place here, recognition must be earned through enacted care and freely given by those who receive it. The good shepherd in John 10:11–13 offers the clearer image. Faced with danger, the shepherd stays with the flock at personal cost. Such a guide demonstrates the care to which others may freely respond. Recognition earned through enacted care carries no entitlement to hierarchical dominion.
 
 ---
 
@@ -183,7 +183,7 @@ The composite YHWH figure carries attributions of distinct valence. The image of
 — Exodus 22:20, KJV
 
 - Deuteronomy 13: the prophet or intimate who entices toward other gods "shall be put to death"; "thou shalt surely kill him"; stoning (Deuteronomy 13:1–11).
-- Deuteronomy 17:2–7: the man or woman who has served other gods is brought forth and stoned.
+- Deuteronomy 17:2–7: the man or woman who has worshipped other gods is brought forth and stoned.
 
 With:
 
@@ -197,7 +197,7 @@ With:
 
 — Revelation 14:9–11, KJV
 
-The cited Old Testament statutes prescribe death for specified acts, including sacrificing to another god, serving other gods, and enticing others to do so. Revelation 13:15 attaches death to refusal to worship the Beast's image. Revelation 13:17 restricts commerce to those bearing the mark, the Beast's name, or the number of its name. Revelation 14 adds eternal-register language to Beast-worship itself. The structural parallel concerns the enforcement of allegiance through penalties in the present field. It does not settle the composite YHWH figure as natively inverse; it identifies Nyxean attributional material where that material appears, consistent with existing canon. The New Testament is not exempt from the same diagnostic when coercive demands appear in its received text.
+The cited Old Testament statutes prescribe death for specified acts, including sacrificing to another god, worshipping other gods, and enticing others to do so. Revelation 13:15 attaches death to refusal to worship the Beast's image. Revelation 13:17 restricts commerce to those bearing the mark, the Beast's name, or the number of its name. Revelation 14 adds eternal-register language to Beast-worship itself. The structural parallel concerns the enforcement of allegiance through penalties in the present field. It does not settle the composite YHWH figure as natively inverse; it identifies Nyxean attributional material where that material appears, consistent with existing canon. The New Testament is not exempt from the same diagnostic when coercive demands appear in its received text.
 
 ---
 
@@ -273,7 +273,7 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 **Tree of Knowledge / Tree of Life.** Already mapped (`the-two-trees-genesis-orientation.md`). The Serpent's tree is the Tree of Knowledge; the Logos Continuum and Christos Incarnate stand with the Tree of Life. Jesus as Bread of Life and the re-opening toward the Tree of Life are seated in `revelatory-edenism-exhortation.md`. Shared "knowledge" language does not make the two trees identical.
 
-**The Life symbolic cluster.** The Gospel of John brings together living water (John 4:10–14 and 7:37–39), the bread of life (John 6:35), the light of life (John 8:12), and Jesus' declarations concerning resurrection and life (John 11:25) and the way, the truth, and the life (John 14:6). Revelation carries the water of life imagery in a visionary setting (Revelation 21:6 and 22:1, 17). The correspondence considered here with the Tree of Life concerns what such disclosure makes possible in relation to life, coherence, and integration. The acquisition of knowledge and the operative function of what is disclosed require separate discernment. Each image retains its particular textual setting and structural function.
+**The Life symbolic cluster.** The Gospel of John brings together living water (John 4:10–14 and 7:37–39), the bread of life (John 6:35), the light of life (John 8:12), and Jesus' declarations concerning resurrection and life (John 11:25) and "the way, the truth, and the life" (John 14:6). Revelation carries the water of life imagery in a visionary setting (Revelation 21:6 and 22:1, 17). The correspondence considered here with the Tree of Life concerns what such disclosure makes possible in relation to life, coherence, and integration. The acquisition of knowledge and the operative function of what is disclosed require separate discernment. Each image retains its particular textual setting and structural function.
 
 > And the LORD said unto Moses, Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live. And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived.
 
