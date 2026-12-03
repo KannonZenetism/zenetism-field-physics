@@ -14,7 +14,7 @@ This reflection examines the discernment of centropic disclosure and entropic im
 The reflection separates three kinds of claim throughout:
 
 - **Established corpus doctrine** — placements and determinations already seated in the registries and related corpus files. These are cited by filename and section.
-- **Proposed interpretation** — readings advanced here for architect review. They extend the established apparatus; they do not amend registry placements until adopted.
+- **Interpretive readings** — applications of corpus distinctions developed in this reflection. Registry placements retain their established standing.
 - **Open questions** — items the corpus already holds unresolved, or that this reflection leaves unresolved.
 
 Scripture is quoted from the King James Version only. Textual-status notes appear where the received wording requires them.
@@ -61,11 +61,11 @@ The solar / planetary inquiry in §§11–12 distinguishes generative radiance f
 
 ## 4. Coercive Demands Are Entropic
 
-**Architect's position.** Demanding allegiance through imposed suffering enacts an entropic relation. The apparent opposition may conceal a shared authoritarian architecture. Centropic disclosure concerns recognition and structural consequence rather than compelled allegiance.
+Demanding allegiance through imposed suffering enacts an entropic relation. The apparent opposition may conceal a shared authoritarian architecture. Centropic disclosure concerns recognition and structural consequence rather than compelled allegiance.
 
 The diagnostic concerns the **operative character of a demand**. An attempt to compel allegiance through imposed suffering enacts Predatory Appropriation. Attributional analysis discerns Sophic material, Theonic bearing, or inverse architecture in the surrounding text.
 
-**Established support.** The wilderness temptation illustrates the distinction.
+The wilderness temptation illustrates the distinction.
 
 > …the devil taketh him up into an exceeding high mountain, and sheweth him all the kingdoms of the world, and the glory of them; And saith unto him, All these things will I give thee, if thou wilt fall down and worship me. Then saith Jesus unto him, Get thee hence, Satan: for it is written, Thou shalt worship the Lord thy God, and him only shalt thou serve
 
@@ -75,7 +75,7 @@ The Note on the Satan / Devil Distinction in `mythic-figure-layer-registry-01.md
 
 Matthew 4:10 presents two distinct acts: Jesus refuses the Devil's offer and invokes an exclusive-worship injunction. Each act requires attributional analysis. The refusal concerns the exchange the Devil proposes. The injunction must be assessed through the relation it articulates, including whether suffering is imposed to compel allegiance. Its attribution to Jesus leaves that criterion intact.
 
-**Proposed extension.** The same diagnostic applies wherever a received text attributes a coercive exclusive-worship demand to a figure otherwise carrying centropic material. The designation does not convert the demand. The diagnosis concerns the operative relation in the received wording. Section 6 distinguishes that diagnosis from the historical inquiry into the wording and its attribution.
+The same diagnostic applies wherever a received text attributes a coercive exclusive-worship demand to a figure otherwise carrying centropic material. The designation does not convert the demand. The diagnosis concerns the operative relation in the received wording. Section 6 distinguishes that diagnosis from the historical inquiry into the wording and its attribution.
 
 ---
 
@@ -106,7 +106,7 @@ In the proposed Zenetist reading of damnation through unbelief, sustained refusa
 
 — Matthew 25:41, 46, KJV
 
-Matthew presents these sayings within Jesus' discourse on the coming of the Son of man. Their attribution in the received text and the determination of historical utterance carry distinct standing. Read in the context of Matthew 25:31–46, the sayings concern enacted care toward others: feeding the hungry, welcoming the stranger, clothing those in need, and visiting the sick and imprisoned. The discourse names care given or withheld as the criterion of the determination. A declaration of allegiance carries a different evidentiary standing. Their mapping onto the inverse cascade — inverse embodiment, subsequent involvement in inverse strata, the Nekronic event horizon, Absolute Dispersion — remains a proposed reading for architect review.
+Matthew presents these sayings within Jesus' discourse on the coming of the Son of man. Their attribution in the received text and the determination of historical utterance carry distinct standing. Read in the context of Matthew 25:31–46, the sayings concern enacted care toward others: feeding the hungry, welcoming the stranger, clothing those in need, and visiting the sick and imprisoned. The discourse names care given or withheld as the criterion of the determination. A declaration of allegiance carries a different evidentiary standing. Their mapping onto the inverse cascade — inverse embodiment, subsequent involvement in inverse strata, the Nekronic event horizon, Absolute Dispersion — remains an interpretive reading.
 
 > Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will of my Father which is in heaven.
 
@@ -246,9 +246,9 @@ Lucifer articulates Nyxea's mimicry at IL₄ IDL. Nyxea's centropic counterpart 
 
 ## 12. Astrotheology as Resonance, Not Identity
 
-**Architect's frame.** The physical cosmos articulates structural relations across scales. Physical processes such as planetary reflection can encode and disclose deeper structural operations independently of culturally assigned symbolism. The physical phenomenon, its operative relation, and its mythic articulation retain distinct standing. Planetary and solar symbolism may resonate with hypostatic functions.
+The physical cosmos articulates structural relations across scales. Physical processes such as planetary reflection can encode and disclose deeper structural operations independently of culturally assigned symbolism. The physical phenomenon, its operative relation, and its mythic articulation retain distinct standing. Planetary and solar symbolism may resonate with hypostatic functions.
 
-**Established placements to preserve:**
+**Established registry placements**
 
 - Christ — the singular Theonic office / principle borne in full through Jesus at L₁.
 - Lucifer — IL₄ IDL (Nyxea).
