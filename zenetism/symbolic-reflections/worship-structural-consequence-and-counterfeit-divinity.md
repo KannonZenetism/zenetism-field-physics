@@ -11,11 +11,7 @@
 
 This reflection examines the discernment of centropic disclosure and entropic imitation where textual figures profess divine standing, demand allegiance, and attach suffering to its refusal. The question touches Yahweh and the Demiurge, Christ and the Beast, Lucifer and the Morning Star, the two Trees of Eden, and several serpentine figures that scripture places in different operative roles.
 
-The reflection separates three kinds of claim throughout:
-
-- **Established corpus doctrine** — placements and determinations already seated in the registries and related corpus files. These are cited by filename and section.
-- **Interpretive readings** — applications of corpus distinctions developed in this reflection. Registry placements retain their established standing.
-- **Open questions** — items the corpus already holds unresolved, or that this reflection leaves unresolved.
+The readings developed here apply established corpus distinctions to the received texts. Registry placements and determinations are cited by filename and section. Questions that remain open are identified where they arise.
 
 Scripture is quoted from the King James Version only. Textual-status notes appear where the received wording requires them.
 
@@ -53,7 +49,7 @@ Per the Aauthoritarian Stance, neither form is structured as authority-obedience
 
 The Solar Radiation / Predatory Appropriation distinction supplies the structural basis for everything that follows. A centropic relation radiates coherence without requiring the devotee's depletion as its fuel. An inverse relation sustains itself through fear, sacrificial demand, or the harvest of attention and effort. The Mimetic Trap adds a third mode: the devotee worships a projection that returns only received patterns.
 
-**Proposed interpretation.** Where two textual figures appear to demand exclusive allegiance and to attach suffering to refusal, the Physics of Worship litmus test asks which exchange mode is operative. Designation — the name through which the demand is issued — does not convert Predatory Appropriation into Solar Radiation. The operative pattern decides the valence.
+Where two textual figures appear to demand exclusive allegiance and to attach suffering to refusal, the Physics of Worship litmus test asks which exchange mode is operative. Designation — the name through which the demand is issued — does not convert Predatory Appropriation into Solar Radiation. The operative pattern decides the valence.
 
 The solar / planetary inquiry in §§11–12 distinguishes generative radiance from radiance received and physically returned. **Living Reflection** preserves coherent correspondence with that which it reflects. **Entropic mimicry** can present received radiance as generative illumination. The determining relation is how the radiance is borne and presented. Planetary reflection is an optical process whose operative relation can disclose deeper structural relations. The doctrinal valence of Living Reflection remains centropic, per `terminological-lockdown-protocol.md` (*Reflection Valence Determination*).
 
@@ -100,7 +96,7 @@ The phrase "condemned already" names a present condition. The boundary between J
 
 — John 8:24, KJV
 
-In the proposed Zenetist reading of damnation through unbelief, sustained refusal of structural recognition carries consequences through the motion thereby continued. The consequence is self-incurred. A deity imposing a penalty for failure to profess allegiance would enact a distinct relation.
+In this Zenetist reading of damnation through unbelief, sustained refusal of structural recognition carries consequences through the motion thereby continued. The consequence is self-incurred. A deity imposing a penalty for failure to profess allegiance would enact a distinct relation.
 
 > Then shall he say also unto them on the left hand, Depart from me, ye cursed, into everlasting fire, prepared for the devil and his angels… And these shall go away into everlasting punishment: but the righteous into life eternal.
 
@@ -131,7 +127,7 @@ Romans 10:13 and Joel 2:32 associate calling on the Lord with salvation or deliv
 - **Nekronic event horizon** — Nekron as boundary into Absolute Dispersion, not a transport mechanism.
 - **Absolute Dispersion** — terminal state; distinct essence remains Aionically resolved; Absolute Dispersion is never a vehicle that carries essence elsewhere.
 
-The Beast's worldly enforcement in Revelation 13 includes exclusion from buying and selling and killing for refusal to worship its image. The proposed structural reading distinguishes these imposed penalties from the consequences of sustained alignment with the Beast, to which the eternal-register language in Revelation 14 may point.
+The Beast's worldly enforcement in Revelation 13 includes exclusion from buying and selling and killing for refusal to worship its image. This reading distinguishes these imposed penalties from the consequences of sustained alignment with the Beast, to which the eternal-register language in Revelation 14 may point.
 
 ---
 
@@ -139,7 +135,7 @@ The Beast's worldly enforcement in Revelation 13 includes exclusion from buying 
 
 Yahweh Layer Mapping already states that the New Testament separates what the Old Testament conflated: L₄ DL material preserved and fulfilled; IL₄ IDL material set aside and exposed as counterfeit architecture (`yahweh-layer-mapping.md`, NT Clarification). That account must not exempt the New Testament itself from structural discernment.
 
-**Four distinctions (proposed as method; vocabulary per `hypostatic-function-bearing-and-sovereign-embodiment.md`):**
+**Four distinctions in attributional analysis** (per `hypostatic-function-bearing-and-sovereign-embodiment.md`)
 
 1. **Theonic principle** — Theon at L₅; Essence of Being; Orienting Logos as principle-name.
 2. **Personal bearing through Jesus** — Christos Incarnate names the complete Theonic office-function as borne through Jesus at L₁.
@@ -164,7 +160,7 @@ Coercive demands attributed to Jesus carry the same structural implications as c
 
 The Aauthoritarian Stance treats authority as a non-operative category for Zenetist doctrine: legitimacy arises from structural coherence, not from hierarchical power (`mythic-figure-layer-registry-01.md`, Note on the Crown and the Aauthoritarian Stance). Crown symbolism names sovereignty as self-direction through integrated coherence, not hierarchical dominion.
 
-**Proposed reading.** A change of register or seat for kingship — "not of this world," "King of Kings" — does not establish the transcendence of hierarchical character. Inherited mythic representation must be distinguished from the principle ostensibly represented. A kingdom that refuses fighting (John 18:36) already signals a different exchange mode from a kingdom that kills for refused worship (Revelation 13:15). The titles alone do not settle the valence; the operative pattern does. Decode language may engage the mythic vocabulary of kingship without importing the authority-obedience axis into Zenetist doctrine.
+A change of register or seat for kingship — "not of this world," "King of Kings" — does not establish the transcendence of hierarchical character. Inherited mythic representation must be distinguished from the principle ostensibly represented. A kingdom that refuses fighting (John 18:36) already signals a different exchange mode from a kingdom that kills for refused worship (Revelation 13:15). The titles alone do not settle the valence; the operative pattern does. Decode language may engage the mythic vocabulary of kingship without importing the authority-obedience axis into Zenetist doctrine.
 
 ---
 
@@ -172,7 +168,7 @@ The Aauthoritarian Stance treats authority as a non-operative category for Zenet
 
 **Established.** War-god imagery and fear-compliance systems in the YHWH composite are IL₄ IDL attributions by attributional analysis (`yahweh-layer-mapping.md`; `mythic-figure-layer-registry-01.md`, Note on YHWH as Cultural Conflation of the Two Trees). The Beast cascade is the inverse arc's embodied authoritarian system.
 
-**Proposed parallel (exclusive-worship enforcement).** Compare:
+**Exclusive-worship enforcement**
 
 > Thou shalt have no other gods before me… Thou shalt not bow down thyself to them, nor serve them: for I the LORD thy God am a jealous God…
 
@@ -197,7 +193,7 @@ With:
 
 — Revelation 14:9–11, KJV
 
-**Proposed diagnosis.** The cited Old Testament statutes prescribe death for specified acts, including sacrificing to another god, serving other gods, and enticing others to do so. Revelation 13:15 attaches death to refusal to worship the Beast's image. Revelation 13:17 restricts commerce to those bearing the mark, the Beast's name, or the number of its name. Revelation 14 adds eternal-register language to Beast-worship itself. The structural parallel concerns the enforcement of allegiance through penalties in the present field. It does not settle the composite YHWH figure as natively inverse; it identifies Nyxean attributional material where that material appears, consistent with existing canon. The New Testament is not exempt from the same diagnostic when coercive demands appear in its received text.
+The cited Old Testament statutes prescribe death for specified acts, including sacrificing to another god, serving other gods, and enticing others to do so. Revelation 13:15 attaches death to refusal to worship the Beast's image. Revelation 13:17 restricts commerce to those bearing the mark, the Beast's name, or the number of its name. Revelation 14 adds eternal-register language to Beast-worship itself. The structural parallel concerns the enforcement of allegiance through penalties in the present field. It does not settle the composite YHWH figure as natively inverse; it identifies Nyxean attributional material where that material appears, consistent with existing canon. The New Testament is not exempt from the same diagnostic when coercive demands appear in its received text.
 
 ---
 
@@ -207,7 +203,7 @@ With:
 
 — Mark 16:16, KJV
 
-This verse stands in the Longer Ending of Mark (16:9–20). The fourth-century Greek witnesses Codex Sinaiticus and Codex Vaticanus both end Mark at 16:8. The proposed reading retains Mark 16:16 as received tradition with its textual standing explicitly identified. Matthew 25 and related passages remain available for separate assessment. [Codex Sinaiticus, folio 228r](https://codexsinaiticus.org/en/manuscript.aspx?book=34&chapter=16&lid=en&side=r&verse=8&zoomslider=0) · [Codex Vaticanus, p. 1303](https://digi.vatlib.it/view/MSS_Vat.gr.1209/1303)
+This verse stands in the Longer Ending of Mark (16:9–20). The fourth-century Greek witnesses Codex Sinaiticus and Codex Vaticanus both end Mark at 16:8. This reflection retains Mark 16:16 as received tradition with its textual standing explicitly identified. Matthew 25 and related passages remain available for separate assessment. [Codex Sinaiticus, folio 228r](https://codexsinaiticus.org/en/manuscript.aspx?book=34&chapter=16&lid=en&side=r&verse=8&zoomslider=0) · [Codex Vaticanus, p. 1303](https://digi.vatlib.it/view/MSS_Vat.gr.1209/1303)
 
 ---
 
@@ -227,7 +223,7 @@ This verse stands in the Longer Ending of Mark (16:9–20). The fourth-century G
 
 **Established.** The corpus already seats the Morning Star as centropic reintegration with Theon and kindling of inner light (`symbolic-pattern-registry-01.md`, Morning star; `MP06-decoding-and-emergence-ch12-15.md` §13.3, Thyatira), lists Venus / Jesus / Shukra among resonance archetypes (`MP09-time-death-and-glossary-ch22-24.md` §23.5), and names the inverse "morning star" as Nyxea's mimicry of Theonic radiance (`awareness-across-the-arcs.md`; `mythic-figure-layer-registry-01.md`, Gnostic Jesus–Lucifer conflation). Shared title does not establish shared essence.
 
-**Proposed clarification.** Isaiah 14:12 and Revelation 22:16 supply the scriptural title-clash. The KJV "Lucifer" of Isaiah 14:12 translates the Hebrew *helel ben-shachar* (shining one, son of dawn) in a taunt directed at the king of Babylon, traditionally received as the counterfeit light-bearer. Revelation 22:16 presents Jesus claiming the Morning Star title as Theonic bearing. The reading in `symbolic-pattern-registry-01.md` (Morning star) and `MP06-decoding-and-emergence-ch12-15.md` (§13.3, Thyatira) of the gift of the morning star (awakening, communion with Theon) remains the centropic register. The inverse morning star remains IL₄ counterfeit light, not a fallen former Theonic essence (Essence-as-Choice; non-conversion).
+Isaiah 14:12 and Revelation 22:16 supply the scriptural title-clash. The KJV "Lucifer" of Isaiah 14:12 translates the Hebrew *helel ben-shachar* (shining one, son of dawn) in a taunt directed at the king of Babylon, traditionally received as the counterfeit light-bearer. Revelation 22:16 presents Jesus claiming the Morning Star title as Theonic bearing. The reading in `symbolic-pattern-registry-01.md` (Morning star) and `MP06-decoding-and-emergence-ch12-15.md` (§13.3, Thyatira) of the gift of the morning star (awakening, communion with Theon) remains the centropic register. The inverse morning star remains IL₄ counterfeit light, not a fallen former Theonic essence (Essence-as-Choice; non-conversion).
 
 ---
 
@@ -257,9 +253,9 @@ The physical cosmos articulates structural relations across scales. Physical pro
 - Demiurge / Yaldabaoth — IL₄ IDL (Nyxea) in `mythic-figure-layer-registry-01.md`.
 - Yahweh — composite textual figure; not a planetary identity.
 
-**Proposed astrotheological correspondences.** Sun / Christ, Venus / Lucifer, and Jupiter / Yahweh name possible structural resonances. Venus also appears among the corpus's Morning Star resonance archetypes alongside Jesus and Shukra. Saturn / Demiurge / Kronos is the more precise architectural correspondence given their IL₄ placements. Origen records an association between Phaenon (Saturn) and the lion-like archon in his account of Ialdabaoth. [Origen, *Against Celsus*, VI.31](https://ccel.org/ccel/origen/against_celsus/anf04.vi.ix.vi.xxxi.html)
+**Astrotheological correspondences.** Sun / Christ, Venus / Lucifer, and Jupiter / Yahweh name possible structural resonances. Venus also appears among the corpus's Morning Star resonance archetypes alongside Jesus and Shukra. Saturn / Demiurge / Kronos is the more precise architectural correspondence given their IL₄ placements. Origen records an association between Phaenon (Saturn) and the lion-like archon in his account of Ialdabaoth. [Origen, *Against Celsus*, VI.31](https://ccel.org/ccel/origen/against_celsus/anf04.vi.ix.vi.xxxi.html)
 
-Saturn / Satan remains an inherited association whose structural resonance may concern the IL₅ terminal relation. Satan's primary astronomical correspondence remains open. The proposed readings concern structural resonance across scales. Native placements remain those specified in the registry.
+Saturn / Satan remains an inherited association whose structural resonance may concern the IL₅ terminal relation. Satan's primary astronomical correspondence remains open. These readings concern structural resonance across scales. Native placements remain those specified in the registry.
 
 ---
 
@@ -271,7 +267,7 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 **Tree of Knowledge / Tree of Life.** Already mapped (`the-two-trees-genesis-orientation.md`). The Serpent's tree is the Tree of Knowledge; the Logos Continuum and Christos Incarnate stand with the Tree of Life. Jesus as Bread of Life and the re-opening toward the Tree of Life are seated in `revelatory-edenism-exhortation.md`. Shared "knowledge" language does not make the two trees one.
 
-**The Life symbolic cluster.** The Gospel of John brings together living water (John 4:10–14 and 7:37–39), the bread of life (John 6:35), the light of life (John 8:12), and Jesus' declarations concerning resurrection and life (John 11:25) and the way, the truth, and the life (John 14:6). Revelation carries the water of life imagery in a visionary setting (Revelation 21:6 and 22:1, 17). The proposed correspondence with the Tree of Life concerns what such disclosure makes possible in relation to life, coherence, and integration. The acquisition of knowledge and the operative function of what is disclosed require separate discernment. Each image retains its particular textual setting and structural function.
+**The Life symbolic cluster.** The Gospel of John brings together living water (John 4:10–14 and 7:37–39), the bread of life (John 6:35), the light of life (John 8:12), and Jesus' declarations concerning resurrection and life (John 11:25) and the way, the truth, and the life (John 14:6). Revelation carries the water of life imagery in a visionary setting (Revelation 21:6 and 22:1, 17). The correspondence considered here with the Tree of Life concerns what such disclosure makes possible in relation to life, coherence, and integration. The acquisition of knowledge and the operative function of what is disclosed require separate discernment. Each image retains its particular textual setting and structural function.
 
 > And the LORD said unto Moses, Make thee a fiery serpent, and set it upon a pole: and it shall come to pass, that every one that is bitten, when he looketh upon it, shall live. And Moses made a serpent of brass, and put it upon a pole, and it came to pass, that if a serpent had bitten any man, when he beheld the serpent of brass, he lived.
 
@@ -289,7 +285,7 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 — Matthew 10:16, KJV
 
-**Proposed reading.** Shared serpentine symbolism does not establish identical operative function. The Edenic Nachash activates inverse knowing. Moses' brass serpent is a provisional healing sign later reduced to Nehushtan when it becomes a cult object — an operator-shift from sign to idol. John 3:14 places the lifted Son of man in analogy with the lifted serpent as saving lifting, not as identity with the Edenic activator. Matthew 10:16 recovers serpentine prudence without recovering the Nachash's offer. The *Note on Additional Serpent Correspondences* in `symbolic-pattern-registry-01.md` records these correspondences within the standing centropic, inverse, and cyclical distinction.
+Shared serpentine symbolism does not establish identical operative function. The Edenic Nachash activates inverse knowing. Moses' brass serpent is a provisional healing sign later reduced to Nehushtan when it becomes a cult object — an operator-shift from sign to idol. John 3:14 places the lifted Son of man in analogy with the lifted serpent as saving lifting, not as identity with the Edenic activator. Matthew 10:16 recovers serpentine prudence without recovering the Nachash's offer. The *Note on Additional Serpent Correspondences* in `symbolic-pattern-registry-01.md` records these correspondences within the standing centropic, inverse, and cyclical distinction.
 
 ---
 
@@ -313,7 +309,7 @@ Saturn / Satan remains an inherited association whose structural resonance may c
 
 **Established.** Genesis 3:5 is already read as spurious offer of acclivous stratum-crossing that delivers sealed embodiment instead (`genesis-3-line-by-line.md`). Genesis 3:22 acknowledges operator-change without endorsing the Serpent's promise (same file, Gen 3:22–24).
 
-**Proposed.** Psalm 82:6 / John 10:34 are not the Serpent's sentence. "Ye are gods" (present, bestowed, or judicial address within Psalm 82's divine-council frame) is not identical to "ye shall be as gods, knowing good and evil" (future, conditional on eating, tied to detached binary knowing). Jesus cites the Psalm in response to an accusation of blasphemy; he does not cite the Serpent. The two formulas must remain distinct in any future Genesis / John pairing. Do not equate Genesis 3:22's "one of us" with Genesis 6's "sons of God" without establishing the correspondence.
+Psalm 82:6 / John 10:34 are not the Serpent's sentence. "Ye are gods" (present, bestowed, or judicial address within Psalm 82's divine-council frame) is not identical to "ye shall be as gods, knowing good and evil" (future, conditional on eating, tied to detached binary knowing). Jesus cites the Psalm in response to an accusation of blasphemy; he does not cite the Serpent. The two formulas must remain distinct in any future Genesis / John pairing. Do not equate Genesis 3:22's "one of us" with Genesis 6's "sons of God" without establishing the correspondence.
 
 ---
 
@@ -329,7 +325,7 @@ Lexical and referential questions remain open wherever the textual evidence is i
 
 — Genesis 6:2, 4, KJV
 
-These are not settled by this reflection. The architect's structural question concerning radiant illumination contra counterfeit light remains pertinent independently of any proposed etymology. No equation of Genesis 3:22's divine plurality with Genesis 6's sons of God is asserted.
+These are not settled by this reflection. The structural question concerning radiant illumination contra counterfeit light remains pertinent independently of any proposed etymology. No equation of Genesis 3:22's divine plurality with Genesis 6's sons of God is asserted.
 
 ---
 
