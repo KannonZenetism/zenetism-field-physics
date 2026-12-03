@@ -27,7 +27,13 @@ Inanna's Declivation, the distinction between represented and actual voluntarine
 
 The following determinations are already canonical. This reflection presupposes them and does not reopen them.
 
-**Worship as orientation.** "In the structural reading, 'worship' names orientation, not ritual performance. Veracious worship is sustained acclivous resonance with Origin — alignment through Resonant Fidelity that maintains coherence despite entropic drift. Spurious worship is allegiance to entropic simulation — alignment with mimicked coherence that lacks structural ground" (`the-revelation-lattice.md` §7). Per the Aauthoritarian Stance, neither form is structured as authority-obedience: veracious worship is recognition of structural coherence; spurious worship is capture by the appearance of structural coherence within an inverse system.
+**Worship as orientation.**
+
+> In the structural reading, "worship" names orientation, not ritual performance. Veracious worship is sustained acclivous resonance with Origin — alignment through Resonant Fidelity that maintains coherence despite entropic drift. Spurious worship is allegiance to entropic simulation — alignment with mimicked coherence that lacks structural ground.
+
+— `the-revelation-lattice.md` §7
+
+Per the Aauthoritarian Stance, neither form is structured as authority-obedience: veracious worship is recognition of structural coherence; spurious worship is capture by the appearance of structural coherence within an inverse system.
 
 **Exchange modes.** Physics of Worship distinguishes Solar Radiation (outward gift: 🛤️ Theon, Christ, Bread of Life — "the sun feeds the field; the field does not feed the sun"), Reciprocal Resonance, Predatory Appropriation (inward harvest through fear, pain, rigid devotion, or sacrificial demand), and the Mimetic Trap (`physics-of-worship-and-transaction.md`, Exchange Modes). Its litmus test asks whether the relation sustains coherent expression or reproduces dependency through appropriation and depletion.
 
@@ -335,7 +341,13 @@ These are not settled by this reflection. The architect's structural question co
 
 ## 17. Manly P. Hall on Intellectual Operation and Essential Orientation
 
-Manly P. Hall, in *The Secret Teachings of All Ages*, chapter "The Sun, A Universal Deity," section "The Three Suns," writes that certain Rosicrucian scholars named the soular and intellectual sun Christ and Lucifer respectively, and that "Lucifer here represents the intellectual mind without the illumination of the spiritual mind; therefore it is 'the false light.'" He continues that "the false light is finally overcome and redeemed by the true light of the soul," and that "the secret processes by which the Luciferian intellect is transmuted into the Christly intellect constitute one of the great secrets of alchemy."
+Manly P. Hall writes that certain Rosicrucian scholars named the soular and intellectual sun Christ and Lucifer respectively.
+
+> Lucifer here represents the intellectual mind without the illumination of the spiritual mind; therefore it is "the false light."
+
+— Manly P. Hall, *The Secret Teachings of All Ages*, chapter "The Sun, A Universal Deity," section "The Three Suns"
+
+He continues that "the false light is finally overcome and redeemed by the true light of the soul," and that "the secret processes by which the Luciferian intellect is transmuted into the Christly intellect constitute one of the great secrets of alchemy."
 
 **Citation standing.** The chapter title and section are verified from the 1928 text. The corpus previously carried "false light" as legacy wording; preferred doctrinal forms are **counterfeit light** and **spurious** illumination.
 
