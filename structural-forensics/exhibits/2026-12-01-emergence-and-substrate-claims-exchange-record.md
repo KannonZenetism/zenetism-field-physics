@@ -4,20 +4,20 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Exhibit (public philosophical exchange / register objection / attributed proposition / reproduction of the note)  
 **Exhibit date:** 2026-12-01 (event — publication of Kannon's note, 8:41 AM CT per the platform-returned timestamp)  
-**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, from the public Substack records, the architect-supplied exchange text, and the architect's twelve photographs  
+**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, from the public Substack records, the architect-supplied exchange text, and the architect's fifteen photographs  
 **Status:** Draft — architect review  
-**Companion:** `emergence-and-substrate-claims-exchange-01.png` · `emergence-and-substrate-claims-exchange-02.png` · `emergence-and-substrate-claims-exchange-03.png` · `emergence-and-substrate-claims-exchange-04.png` · `emergence-and-substrate-claims-exchange-05.png` · `emergence-and-substrate-claims-exchange-06.png` · `emergence-and-substrate-claims-exchange-07.png` · `emergence-and-substrate-claims-exchange-08.png` · `emergence-and-substrate-claims-exchange-09.png` · `emergence-and-substrate-claims-exchange-10.png` · `emergence-and-substrate-claims-exchange-11.png` · `emergence-and-substrate-claims-exchange-12.png`  
+**Companion:** `emergence-and-substrate-claims-exchange-01.png` · `emergence-and-substrate-claims-exchange-02.png` · `emergence-and-substrate-claims-exchange-03.png` · `emergence-and-substrate-claims-exchange-04.png` · `emergence-and-substrate-claims-exchange-05.png` · `emergence-and-substrate-claims-exchange-06.png` · `emergence-and-substrate-claims-exchange-07.png` · `emergence-and-substrate-claims-exchange-08.png` · `emergence-and-substrate-claims-exchange-09.png` · `emergence-and-substrate-claims-exchange-10.png` · `emergence-and-substrate-claims-exchange-11.png` · `emergence-and-substrate-claims-exchange-12.png` · `emergence-and-substrate-claims-exchange-13.png` · `emergence-and-substrate-claims-exchange-14.png` · `emergence-and-substrate-claims-exchange-15.png`  
 **Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `experience-awareness-and-the-conflation-of-registers.md` §7 · `exhibits-stabilization-protocol.md` · `terminological-lockdown-protocol.md` · `conceptual-lockdown-protocol.md` · `prose-formatting-reference.md`  
-**Discipline:** Structural Forensics; preservation of the note, its eight replies, and their reply relations; classification of what each comment asserts, what it attributes to the note, and what the note states  
+**Discipline:** Structural Forensics; preservation of the note, its ten replies, and their reply relations; classification of what each comment asserts, what it attributes to the note, and what the note states  
 **Proposed path:** `structural-forensics/exhibits/2026-12-01-emergence-and-substrate-claims-exchange-record.md`  
 
 ---
 
 ## Purpose and Finding
 
-This exhibit preserves Kannon's public Substack note "The Emergence of Consciousness and the Limits of Substrate Claims" (P01) and the eight replies beneath it. Two replies form one exchange between Tom Llewellyn and Kannon (C01 and C02). Six replies form a second exchange between DeNietsontziendeTilburgseWolf and Kannon (C03 through C08). The note, both exchanges, and their reply relations are reproduced in full in §§II–IV.
+This exhibit preserves Kannon's public Substack note "The Emergence of Consciousness and the Limits of Substrate Claims" (P01) and the ten replies beneath it. Two replies form one exchange between Tom Llewellyn and Kannon (C01 and C02). Eight replies form a second exchange between DeNietsontziendeTilburgseWolf and Kannon (C03 through C10). The note, both exchanges, and their reply relations are reproduced in full in §§II–IV.
 
-The record establishes the following. P01 makes claims about the metaphysical requisites of an expression, the conditions that mediate it, and the evidence through which it becomes discernible. The words "AI," "computer," "emulation," "physicalism," "thinking," and "empirical" do not appear in P01. C01 restates P01 as a proposition about "THINKING," heads a reproduction of P01 with the title "A Professorial Understanding of AI Consciousness," and states that few would call the note "communication." C03 states that metaphysics presumes the natural sciences as fundamental and introduces a proposition about a computer emulating physical processes. C05 introduces "logically conceivable" and "cosmic substance" and asserts that inquiry requires empirical constraint. C07 restates that metaphysics literally means "next to the physics section," addresses to Kannon the remark that he has "not learned this one essential lesson," states that non-physical emergent properties must be "evident" and have "clear physical mechanisms," and states that logic "only guarantees that your statements do not contradict each other." Each of these propositions enters the exchange in the commenter's wording. Kannon's replies (C02, C04, C06, and C08) identify the propositions he did and did not advance and restate the distinctions of the note.
+The record establishes the following. P01 makes claims about the metaphysical requisites of an expression, the conditions that mediate it, and the evidence through which it becomes discernible. The words "AI," "computer," "emulation," "physicalism," "thinking," and "empirical" do not appear in P01. C01 restates P01 as a proposition about "THINKING," heads a reproduction of P01 with the title "A Professorial Understanding of AI Consciousness," and states that few would call the note "communication." C03 states that metaphysics presumes the natural sciences as fundamental and introduces a proposition about a computer emulating physical processes. C05 introduces "logically conceivable" and "cosmic substance" and asserts that inquiry requires empirical constraint. C07 restates that metaphysics literally means "next to the physics section," addresses to Kannon the remark that he has "not learned this one essential lesson," states that non-physical emergent properties must be "evident" and have "clear physical mechanisms," and states that logic "only guarantees that your statements do not contradict each other." C09 addresses Kannon as "tone police," quotes two passages from C08, states that the first confuses individual sensory illusions with empirical evidence, states that incomplete knowledge of how the brain generates consciousness or of how quantum gravity works is "an argument for more science," not a "free pass to invent" deeper structural registers "without evidence," describes the second quoted passage as "utter nonsense," and states that Kannon is "evidently totally ignorant on how science works." Each of these propositions enters the exchange in the commenter's wording. Kannon's replies (C02, C04, C06, C08, and C10) identify the propositions he did and did not advance and restate the distinctions of the note.
 
 ---
 
@@ -25,17 +25,17 @@ The record establishes the following. P01 makes claims about the metaphysical re
 
 ### Custody and Textual Standing
 
-The primary record is the public Substack record of P01 and its eight replies, retrieved on December 3, 2026 through Substack's public reader interface. The interface returns each statement's body text, emphasis, links, author, reply relation, and publication and edit timestamps. Kannon also supplied the six statements C03 through C08 as pasted text; the pasted text and the retrieved text agree paragraph for paragraph.
+The primary record is the public Substack record of P01 and its ten replies, retrieved on December 3, 2026 through Substack's public reader interface. The interface returns each statement's body text, emphasis, links, author, reply relation, and publication and edit timestamps. Kannon also supplied the eight statements C03 through C10 as pasted text; the pasted text and the retrieved text agree paragraph for paragraph. Both preserve C09's typographic apostrophes, typographic ellipsis, and mixed quotation marks.
 
-Statement wording, paragraph breaks, punctuation, spelling, capitalization, emphasis, and links remain as returned, including the typographic quotation marks, the spelling, and the spacing in C01, C03, and C05. Bold and italic emphasis follows the platform's formatting data. Line-end spacing is trimmed. Reply counts, reaction counts, and interface labels are omitted from the speech record. C01 carries a link card for Kannon's Substack profile; the card is recorded in the C01 entry and its text is not reproduced.
+Statement wording, paragraph breaks, punctuation, spelling, capitalization, emphasis, and links remain as returned, including the typographic quotation marks, the spelling, and the spacing in C01, C03, C05, and C09, and the typographic apostrophes and typographic ellipsis in C09. Bold and italic emphasis follows the platform's formatting data. Line-end spacing is trimmed. Reply counts, reaction counts, and interface labels are omitted from the speech record. C01 carries a link card for Kannon's Substack profile; the card is recorded in the C01 entry and its text is not reproduced.
 
-Kannon's statements (P01, C02, C04, C06, and C08) carry straight double quotation marks with periods and commas inside the closing mark, in agreement with `prose-formatting-reference.md`; no normalization was required.
+Kannon's statements (P01, C02, C04, C06, C08, and C10) carry straight double quotation marks with periods and commas inside the closing mark, in agreement with `prose-formatting-reference.md`; no normalization was required.
 
-The local labels P01 and C01–C08 are editorial locators, distinct from platform identifiers. Names are the accounts' displayed designations.
+The local labels P01 and C01–C10 are editorial locators, distinct from platform identifiers. Names are the accounts' displayed designations.
 
 ### Public Locators and Timestamps
 
-Each timestamp is the publication time returned by the platform, shown in America/Chicago time with its UTC value. The displayed labels in the fourth column are the relative ages shown in the text Kannon pasted. The fifth column carries the approximate time each label implies from the pasted text's base time. The labels for C03 through C06 were supplied against a base time of 12:20 PM CT on December 3, 2026. The labels for C07 and C08 were supplied against a later base time of 1:49 PM CT on December 3, 2026. The approximations are labeled as such and are superseded by the returned timestamps in the third column. The returned timestamps agree with the approximations to within the granularity of the labels.
+Each timestamp is the publication time returned by the platform, shown in America/Chicago time with its UTC value. The displayed labels in the fourth column are the relative ages shown in the text Kannon pasted. The fifth column carries the approximate time each label implies from the pasted text's base time. The labels for C03 through C06 were supplied against a base time of 12:20 PM CT on December 3, 2026. The labels for C07 and C08 were supplied against a later base time of 1:49 PM CT on December 3, 2026. The C09 label is the absolute time shown in the supplied text. No relative-age label was supplied for C10; the pasted text's base time for that addition is about 6:52 PM CT on December 3, 2026. The approximations are labeled as such and are superseded by the returned timestamps in the third column. The returned timestamps agree with the approximations to within the granularity of the labels.
 
 | Entry | Account and locator | Platform-returned timestamp | Displayed label | Approximate time from the pasted-text base |
 |---|---|---|---|---|
@@ -48,14 +48,16 @@ Each timestamp is the publication time returned by the platform, shown in Americ
 | C06 | Aelion Kannon — `https://substack.com/profile/365112429-aelion-kannon/note/c-403334312` | December 3, 2026, 12:17:22 PM CT (UTC-06:00) | "3m" | About 12:17 PM CT (approximate) |
 | C07 | DeNietsontziendeTilburgseWolf — `https://substack.com/profile/568665071-denietsontziendetilburgsewolf/note/c-403388392` | December 3, 2026, 1:22:00 PM CT (UTC-06:00) | "27m" | About 1:22 PM CT (approximate) |
 | C08 | Aelion Kannon — `https://substack.com/profile/365112429-aelion-kannon/note/c-403410207` | December 3, 2026, 1:49:14 PM CT (UTC-06:00) | "just now" | About 1:49 PM CT (approximate) |
+| C09 | DeNietsontziendeTilburgseWolf — `https://substack.com/profile/568665071-denietsontziendetilburgsewolf/note/c-403418805` | December 3, 2026, 2:00:19 PM CT (UTC-06:00) | "Dec 3 at 2:00 PM" | Not applicable |
+| C10 | Aelion Kannon — `https://substack.com/profile/365112429-aelion-kannon/note/c-403610593` | December 3, 2026, 6:50:30 PM CT (UTC-06:00) | Not supplied | Not applicable |
 
-The UTC values are `2026-12-01T14:41:01Z` (P01), `2026-12-03T02:22:49Z` (C01), `2026-12-03T04:05:46Z` (C02), `2026-12-03T17:13:27Z` (C03), `2026-12-03T17:48:41Z` (C04), `2026-12-03T17:57:30Z` (C05), `2026-12-03T18:17:22Z` (C06), `2026-12-03T19:22:00Z` (C07), and `2026-12-03T19:49:14Z` (C08). C01 and C02 carry a UTC calendar date of December 3, 2026 and a Chicago calendar date of December 2, 2026. The C01 locator is the form recorded in the supplied text. The C02 locator follows the profile-and-comment-identifier form of the other locators.
+The UTC values are `2026-12-01T14:41:01Z` (P01), `2026-12-03T02:22:49Z` (C01), `2026-12-03T04:05:46Z` (C02), `2026-12-03T17:13:27Z` (C03), `2026-12-03T17:48:41Z` (C04), `2026-12-03T17:57:30Z` (C05), `2026-12-03T18:17:22Z` (C06), `2026-12-03T19:22:00Z` (C07), `2026-12-03T19:49:14Z` (C08), `2026-12-03T20:00:19Z` (C09), and `2026-12-04T00:50:30Z` (C10). C01 and C02 carry a UTC calendar date of December 3, 2026 and a Chicago calendar date of December 2, 2026. C10 carries a UTC calendar date of December 4, 2026 and a Chicago calendar date of December 3, 2026. The C01 locator is the form recorded in the supplied text. The C02 locator follows the profile-and-comment-identifier form of the other locators.
 
 The returned record shows that C03 was edited 1 minute 42 seconds after its publication (`2026-12-03T17:15:09Z`) and that C05 was edited 52 seconds after its publication (`2026-12-03T17:58:22Z`). The wording recorded here is the latest returned wording. The wording before each edit is held open.
 
 ### Photographic Evidence
 
-Kannon's twelve photographs are retained in `structural-forensics/exhibits/images/`, the shared images folder of the exhibits class. Desktop menu clocks record visible screen context and omit the year and timezone; they are not substituted for platform publication timestamps.
+Kannon's fifteen photographs are retained in `structural-forensics/exhibits/images/`, the shared images folder of the exhibits class. Desktop menu clocks record visible screen context and omit the year and timezone; they are not substituted for platform publication timestamps.
 
 | Evidence | Photograph | Visible record and chronology |
 |---|---|---|
@@ -71,12 +73,15 @@ Kannon's twelve photographs are retained in `structural-forensics/exhibits/image
 | E10 | [`emergence-and-substrate-claims-exchange-10.png`](images/emergence-and-substrate-claims-exchange-10.png) | Complete C06 at P01's page address, displaying age "25m"; device clock reads "Thu Dec 3 12:43 PM" |
 | E11 | [`emergence-and-substrate-claims-exchange-11.png`](images/emergence-and-substrate-claims-exchange-11.png) | Complete C07 at C07's page address, displaying age "11m" and "Dec 3 at 1:22 PM"; the page shows "No replies yet"; device clock reads "Thu Dec 3 1:33 PM" |
 | E12 | [`emergence-and-substrate-claims-exchange-12.png`](images/emergence-and-substrate-claims-exchange-12.png) | Complete C08 at C07's page address, displaying age "1m"; device clock reads "Thu Dec 3 1:51 PM" |
+| E13 | [`emergence-and-substrate-claims-exchange-13.png`](images/emergence-and-substrate-claims-exchange-13.png) | Complete C09 at C09's page address, displaying age "4h" and "Dec 3 at 2:00 PM"; the page shows "No replies yet"; device clock reads "Thu Dec 3 6:26 PM" |
+| E14 | [`emergence-and-substrate-claims-exchange-14.png`](images/emergence-and-substrate-claims-exchange-14.png) | Beginning of C10 at C09's page address, displaying age "3m," ending with the sentence that closes "ontological fundamentality in the Aristotelian tradition"; device clock reads "Thu Dec 3 6:53 PM" |
+| E15 | [`emergence-and-substrate-claims-exchange-15.png`](images/emergence-and-substrate-claims-exchange-15.png) | C10 continued at C09's page address, from "explaining the manifestation of consciousness at one register of reality" through the end of the comment; device clock reads "Thu Dec 3 6:54 PM" |
 
-E2–E5 provide continuous overlapping coverage of the complete C01 body. E1 and E6 preserve different views of the complete C02 body. E2 and E7 preserve only the opening of P01. E9 and E10 overlap on C06; E10 supplies the complete body. E11 preserves the complete C07 body. E12 preserves the complete C08 body.
+E2–E5 provide continuous overlapping coverage of the complete C01 body. E1 and E6 preserve different views of the complete C02 body. E2 and E7 preserve only the opening of P01. E9 and E10 overlap on C06; E10 supplies the complete body. E11 preserves the complete C07 body. E12 preserves the complete C08 body. E13 preserves the complete C09 body. E14 and E15 overlap on C10; together they preserve the complete body.
 
 ### Reading Order
 
-The reply relations are those returned by the platform: C01 and C03 reply to P01; C02 replies to C01; C04 replies to C03; C05 replies to C04; C06 replies to C05; C07 replies to C06; and C08 replies to C07. The reading sequence is P01 → C01 → C02 and P01 → C03 → C04 → C05 → C06 → C07 → C08. By returned timestamp, P01 precedes C01, C01 precedes C02, C02 precedes C03, and C03 through C08 follow in order on December 3, 2026, with C03 through C06 within about one hour and five minutes, C07 about one hour and five minutes after C06, and C08 about twenty-seven minutes after C07.
+The reply relations are those returned by the platform: C01 and C03 reply to P01; C02 replies to C01; C04 replies to C03; C05 replies to C04; C06 replies to C05; C07 replies to C06; C08 replies to C07; C09 replies to C08; and C10 replies to C09. The reading sequence is P01 → C01 → C02 and P01 → C03 → C04 → C05 → C06 → C07 → C08 → C09 → C10. By returned timestamp, P01 precedes C01, C01 precedes C02, C02 precedes C03, and C03 through C10 follow in order on December 3, 2026, with C03 through C06 within about one hour and five minutes, C07 about one hour and five minutes after C06, C08 about twenty-seven minutes after C07, C09 about eleven minutes after C08, and C10 about four hours and fifty minutes after C09.
 
 ---
 
@@ -338,6 +343,56 @@ The reply relations are those returned by the platform: C01 and C03 reply to P01
 
 **Photograph:** E12.
 
+### C09 — DeNietsontziendeTilburgseWolf
+
+**Record:** reply to C08; displayed label "Dec 3 at 2:00 PM"; platform-returned timestamp December 3, 2026, 2:00:19 PM CT (UTC-06:00); `2026-12-03T20:00:19Z`.
+
+> Excuse me, tone police. But maybe if your stance wasn’t so silly…
+>
+> "Sensory perception and its interpretation are subject to error... The evident possesses no inherent ontological primacy over the logically discernible."
+>
+> Confuses individual sensory illusions (which the scientific method is specifically designed to correct through instrumentation, peer review, and repeatability) with empirical evidence.
+>
+> Not knowing everything about how the brain generates consciousness or how quantum gravity works is an argument for more science, not a free pass to invent "deeper structural registers" without evidence.
+>
+> “Your insistence that nonphysical emergent properties require physical mechanisms reveals the metaphysical presupposition underlying your argument."
+>
+> Is utter nonsense: requiring a mechanism is not a blind religious dogma; it is a practical filter against hallucination, superstition and wishful thinking.
+>
+> You’re evidently totally ignorant on how science works to begin with, but still insist on applying metaphysics that rely on it.
+
+**Photograph:** E13.
+
+### C10 — Aelion Kannon
+
+**Record:** reply to C09; platform-returned timestamp December 3, 2026, 6:50:30 PM CT (UTC-06:00); `2026-12-04T00:50:30Z`.
+
+> You have again mistaken the scope of my argument.
+>
+> My positions of Radical Skepticism and Radical Agnosis concern the epistemological standing of sensory information generally, not merely individual sensory illusions. Instrumentation, peer review, and repeatability operate within an empirical framework. They cannot establish the ultimate reliability of the perceptual faculties through which that framework becomes intelligible.
+>
+> I recognize the significance of empirical investigation. I reject the presumed primacy of empirical observation over every other mode of philosophical discernment.
+>
+> There is nothing objectionable about further scientific inquiry. However, explaining the manifestation of consciousness at one register of reality establishes neither the exhaustiveness of that explanation across all registers nor the fundamental standing of consciousness itself.
+>
+> The question of why reality possesses the structural capacities that permit such manifestations remains pertinent, regardless of how extensively their physical mechanisms are described.
+>
+> I have not "invented" deeper structural registers. I have discerned them through philosophical inquiry, as metaphysicians have undertaken throughout the history of philosophy. You are welcome to examine the reasoning through which those distinctions are articulated. Dismissing them in advance because they extend beyond the confines of your preferred metaphysical position constitutes no such examination.
+>
+> Furthermore, my objection was never to the requirement of a mechanism. It was to your insistence upon a specifically physical mechanism for what you conceded might be nonphysical. You have now omitted the very qualifier to which I objected.
+>
+> Requiring an explanatory account and requiring that every explanation terminate in physicality are distinct propositions. The latter presupposes the metaphysical primacy of physicality rather than establishing it.
+>
+> Nor does Structural Metaphysics depend upon empirical science for its fundamental determinations. It accommodates empirical findings within a broader philosophical architecture. Your insistence to the contrary returns us to your original conflation of textual sequence, pedagogical sequence, and ontological fundamentality in the Aristotelian tradition.
+>
+> I have never professed to be a natural scientist, nor is that a requisite for metaphysical inquiry.
+>
+> As for "tone police," objecting to repeated personal insults is entirely legitimate. You have now characterized my position as silly, my reasoning as utter nonsense, and me as ignorant, while repeatedly addressing propositions I have not advanced.
+>
+> Further philosophical engagement requires that you address the positions I have actually articulated.
+
+**Photograph:** E14 (beginning) and E15 (concluding portion).
+
 ---
 
 ## V. Structural Analysis
@@ -381,17 +436,24 @@ C07 returns to the etymology of "metaphysics." It states that the term literally
 
 C08 answers the claims in C07. It identifies the traditional rendering as "what comes after the physics" and states that the historical designation is neither an exhaustive definition of metaphysics nor a prescription for the permissible scope of metaphysical inquiry. It states that the exchange is now "quibbling over etymology" while the commenter continues to disregard the positions Kannon has articulated. It identifies the insistence that nonphysical emergent properties require physical mechanisms as revealing "the metaphysical presupposition underlying your argument," and states that the commenter has already established physicality as "the limit of your explanatory framework." It states that what appears evident is not necessarily what obtains structurally, that sensory perception and its interpretation are subject to error, and that the empiricism being advanced appears to exempt its foundational presumptions from the scrutiny demanded of other modes of inquiry. It identifies logical inquiry as examining relations, implications, connections, contradictions, and resolutions, and states that non-contradiction is "one component of logical analysis, not its exhaustive function." It states that neither empirical observation nor logical reasoning guarantees the infallibility of every conclusion drawn through it, and that the evident "possesses no inherent ontological primacy over the logically discernible." It states that the absence of an established physical explanation "does not establish a nonphysical one, but neither does it justify presuming physical explanatory completeness." It restates that Structural Metaphysics "neither excludes physicality nor dismisses empirical inquiry." It names the repeated remarks about Kannon's education as "condescending" and as contributing nothing to the philosophical discussion, and closes with the request that the commenter address Kannon's actual positions rather than reiterating the commenter's own presuppositions.
 
+
+### C09 and C10 — Quoted Passages, the Mechanism Requirement, and Kannon's Reply
+
+C09 opens by addressing Kannon as "tone police" and remarking that his stance is "silly." It then quotes two passages from C08. The first quotation combines portions of two sentences from C08: "Sensory perception and its interpretation are subject to error" and "The evident possesses no inherent ontological primacy over the logically discernible." C09 states that this confuses "individual sensory illusions," which it says the scientific method is "specifically designed to correct through instrumentation, peer review, and repeatability," with "empirical evidence." It states that not knowing everything about how the brain generates consciousness or how quantum gravity works is "an argument for more science," not a "free pass to invent" deeper structural registers "without evidence." The second quotation is C08's sentence on the insistence that nonphysical emergent properties require physical mechanisms. C09 describes that sentence as "utter nonsense" and states that requiring a mechanism "is not a blind religious dogma; it is a practical filter against hallucination, superstition and wishful thinking." It closes by stating that Kannon is "evidently totally ignorant on how science works to begin with," and that he still insists on applying metaphysics that rely on it.
+
+C10 answers the claims in C09. It states that C09 has again mistaken the scope of the argument, and that Kannon's positions of Radical Skepticism and Radical Agnosis concern "the epistemological standing of sensory information generally, not merely individual sensory illusions." It states that instrumentation, peer review, and repeatability "operate within an empirical framework" and "cannot establish the ultimate reliability of the perceptual faculties through which that framework becomes intelligible." It recognizes the significance of empirical investigation and rejects "the presumed primacy of empirical observation over every other mode of philosophical discernment." It states that further scientific inquiry is not objectionable, and that explaining the manifestation of consciousness at one register "establishes neither the exhaustiveness of that explanation across all registers nor the fundamental standing of consciousness itself." It states that Kannon has not "invented" deeper structural registers, and that he has discerned them through philosophical inquiry. It states that the objection "was never to the requirement of a mechanism" but to the insistence upon "a specifically physical mechanism for what you conceded might be nonphysical," and that C09 has "now omitted the very qualifier to which I objected." It distinguishes requiring an explanatory account from requiring that every explanation "terminate in physicality," and states that the latter "presupposes the metaphysical primacy of physicality rather than establishing it." It states that Structural Metaphysics does not depend upon empirical science for its fundamental determinations, and that it "accommodates empirical findings within a broader philosophical architecture." It states that Kannon has never professed to be a natural scientist, and that such a profession is not a requisite for metaphysical inquiry. It identifies the phrase "tone police" and states that objecting to repeated personal insults is "entirely legitimate." It records that C09 has characterized Kannon's position as silly, his reasoning as utter nonsense, and him as ignorant, "while repeatedly addressing propositions I have not advanced." It closes by stating that further philosophical engagement requires that C09 address the positions Kannon has actually articulated.
+
 ### The Documented Sequence
 
-The two exchanges follow one sequence. Each opening comment attributes to the note or to its author a proposition that P01 does not carry: thinking and AI consciousness in C01, and computer emulation in C03. Each is addressed to the author's understanding: C01 through its closing prediction about Kannon's comprehension, and C03 through "some of us have never learned this essential lesson." Each of Kannon's replies names the proposition he did not advance and restates the subject of the note. C05 adds the propositions "logically conceivable" and "cosmic substance," and attaches to Kannon's term "Structural Metaphysics" the description "wordplay dressed up as depth." C07 returns to the etymology claim, addresses to Kannon the remark that he has "not learned this one essential lesson," states that non-physical emergent properties must be "evident" and have "clear physical mechanisms," and states that logic "only guarantees that your statements do not contradict each other." C08 identifies the physical-mechanism requirement as a metaphysical presupposition, distinguishes what appears evident from what obtains structurally, states that non-contradiction is one component of logical analysis, and restates that Structural Metaphysics neither excludes physicality nor dismisses empirical inquiry.
+The two exchanges follow one sequence. Each opening comment attributes to the note or to its author a proposition that P01 does not carry: thinking and AI consciousness in C01, and computer emulation in C03. Each is addressed to the author's understanding: C01 through its closing prediction about Kannon's comprehension, and C03 through "some of us have never learned this essential lesson." Each of Kannon's replies names the proposition he did not advance and restates the subject of the note. C05 adds the propositions "logically conceivable" and "cosmic substance," and attaches to Kannon's term "Structural Metaphysics" the description "wordplay dressed up as depth." C07 returns to the etymology claim, addresses to Kannon the remark that he has "not learned this one essential lesson," states that non-physical emergent properties must be "evident" and have "clear physical mechanisms," and states that logic "only guarantees that your statements do not contradict each other." C08 identifies the physical-mechanism requirement as a metaphysical presupposition, distinguishes what appears evident from what obtains structurally, states that non-contradiction is one component of logical analysis, and restates that Structural Metaphysics neither excludes physicality nor dismisses empirical inquiry. C09 quotes two passages from C08, addresses Kannon as "tone police," describes his stance as "silly" and the physical-mechanism objection as "utter nonsense," and states that incomplete scientific knowledge is an argument for more science rather than a "free pass to invent" deeper structural registers. C10 identifies the scope of the argument as the epistemological standing of sensory information generally, distinguishes requiring an explanatory account from requiring that every explanation terminate in physicality, states that the objection was to a specifically physical mechanism, and names the personal characterizations in C09.
 
-No comment in either exchange quotes a sentence of P01 for response. C01 carries the sentences of P01 as reproduced text. The distinctions P01 states among requisites, mediating conditions, and discernible evidence recur in C02, C04, and C06. C08 distinguishes what appears evident from what obtains structurally.
+No comment in either exchange quotes a sentence of P01 for response. C01 carries the sentences of P01 as reproduced text. C09 quotes two passages from C08. The distinctions P01 states among requisites, mediating conditions, and discernible evidence recur in C02, C04, and C06. C08 distinguishes what appears evident from what obtains structurally.
 
 ---
 
 ## VI. Preservation and Held-Open Items
 
-The retrieved record and the pasted text of C03 through C08 are retained as described in §I. The following items are held open:
+The retrieved record and the pasted text of C03 through C10 are retained as described in §I. The following items are held open:
 
 - the wording of C03 and C05 before their platform edits;
 - the availability of each statement at later dates, including any later edit or removal;
