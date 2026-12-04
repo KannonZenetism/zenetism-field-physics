@@ -47,6 +47,10 @@ When the decode speaks of "lawful sovereignty," "enthronement," or "monarch," th
 
 * **Function:** Christ's "crown" inverts worldly expectation — veracious sovereignty is disclosed not through domination, but through absolute Resonant Fidelity through entropic trial. The thorns are not the lawful instrument of sovereignty, but the entropic mock-coronation through which genuine coherence is paradoxically revealed.
 
+Knowledge can bring pain through recognition of suffering, deception, and fragmentation. Institutional power may also impose pain and humiliation upon a being whose discernment exposes its operations. In this reading, the Crown of Thorns is an entropic object devised to ridicule and delegitimize centropic clarity. The violence belongs to the imposed mock-coronation. The knowing being's coherence persists through Resonant Fidelity.
+
+The Crown of Life signifies fulfilled centropic integration, including the realization of the capacity for coherent knowing. The distinction concerns both the knowing expressed and the relation enacted toward the being who knows. Humiliation imposed upon centropic clarity cannot convert that clarity into entropic knowing.
+
 ### 2. The Pharaoh's Double Crown (Egyptian)
 
 * **Focus:** The Integration of Upper and Lower Kingdoms.
