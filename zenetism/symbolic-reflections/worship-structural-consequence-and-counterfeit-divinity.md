@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Symbolic Reflection — Structural Mythophysics  
-**Status:** Draft — architect review  
+**Status:** Active  
 **Dependency:** `physics-of-worship-and-transaction.md` · `the-revelation-lattice.md` · `yahweh-layer-mapping.md` · `the-two-trees-genesis-orientation.md` · `mythic-figure-layer-registry-01.md` · `symbolic-pattern-registry-01.md` · `awareness-across-the-arcs.md` · `MP06-decoding-and-emergence-ch12-15.md` · `MP08-symbol-key-ch21.md` · `genesis-3-line-by-line.md` · `the-mesopotamian-lattice.md` · `hypostatic-function-bearing-and-sovereign-embodiment.md` · `centropic-affliction-contra-entropic-collapse.md` · `terminological-lockdown-protocol.md` · `MP09-time-death-and-glossary-ch22-24.md` · `the-greek-lattice.md` · `revelatory-edenism-exhortation.md`  
 
 ---
