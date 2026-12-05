@@ -55,6 +55,22 @@ An empirical methodology that restricts itself to immediately perceptible phenom
 
 The recognition of presently unquantified relations is therefore not peculiar to metaphysics. The distinction concerns the scope of the inquiry, the character of the proposed relations, and the criteria appropriate to their assessment.
 
+### 3.1 Criteria of Philosophical Assessment
+
+Logical reasoning concerns implication, necessity, consistency, and the relations through which determinations become intelligible. Non-contradiction constitutes one criterion of logical coherence rather than the entirety of logical inquiry.
+
+Structural coherence concerns the intelligibility of the relations among the constituents of an architecture, including the requisite conditions, distinctions, and consequences of their operation.
+
+Logical contradiction and structural incoherence provide grounds for identifying determinations requiring examination or revision. Where determinations carry observable implications, their correspondence with manifest phenomena provides a further criterion of assessment.
+
+Intuitive discernment participates in the recognition of patterns, relations, and structural possibilities. Reasoning can subsequently articulate the relations through which an intuitively discerned pattern becomes intelligible.
+
+Empirical falsifiability concerns the conditions through which a proposition may be found incompatible with observable phenomena. Its significance within empirical inquiry establishes neither the exhaustiveness of empirical methodology nor the ultimate reliability of perceptual faculties.
+
+Instrumentation, repeatability, and inter-observer corroboration can refine empirical determinations. Radical Skepticism extends to the perceptual and interpretive conditions through which these determinations become intelligible.
+
+Logical reasoning, structural coherence, intuitive discernment, explanatory adequacy, and correspondence with observable phenomena each contribute to philosophical assessment. Their significance does not require epistemological finality.
+
 ---
 
 ## 4. Quantification and Qualitative Discernment
