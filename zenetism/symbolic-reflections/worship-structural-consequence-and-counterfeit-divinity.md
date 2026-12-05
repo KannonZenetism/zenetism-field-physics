@@ -335,7 +335,7 @@ These are not settled by this reflection. The structural question concerning rad
 
 ---
 
-## 16. Yahweh as Archetypal Mind of Civilization — Open Exploration
+## 16. Yahweh as Archetypal Mind and Satan / Devil as Structural Pathology of Civilization — Open Exploration
 
 **Open, not resolved.** The suggestion that Yahweh functions as an archetypal Mind of Civilization — a civilizational-scale structuring intelligence whose textual composite gathered both Sophic architecture and Nyxean enforcement — is held as exploration. It must not become a native-placement claim. Attributional analysis continues passage by passage. Dominant centropic clusters, where present, remain L₄ DL material; Nyxean attributions remain real in the text without establishing native inverse origin for the whole figure. Cultural elevation to L₀ / L₅ remains a separate diagnostic.
 
