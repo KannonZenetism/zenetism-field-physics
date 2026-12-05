@@ -3,7 +3,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Epistemological Scope and Structural Explanation  
 **Status:** Draft — architect review  
-**Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `SN04-awareness-stratification-and-the-philosophy-of-mind.md` · `experience-awareness-and-the-conflation-of-registers.md` · `radical-skepticism.md`  
+**Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `SN04-awareness-stratification-and-the-philosophy-of-mind.md` · `experience-awareness-and-the-conflation-of-registers.md` · `radical-skepticism.md` · `zenetist-analytic-vocabulary-and-accessibility-framework.md`  
 
 ---
 
@@ -70,6 +70,70 @@ Empirical falsifiability concerns the conditions through which a proposition may
 Instrumentation, repeatability, and inter-observer corroboration can refine empirical determinations. Radical Skepticism extends to the perceptual and interpretive conditions through which these determinations become intelligible.
 
 Logical reasoning, structural coherence, intuitive discernment, explanatory adequacy, and correspondence with observable phenomena each contribute to philosophical assessment. Their significance does not require epistemological finality.
+
+### 3.2 Physicalism and the Limits of Epistemic Finality
+
+Physicalism constitutes a metaphysical position concerning the nature and scope of reality. Its central determination is that everything that exists is physical or bears the requisite relation to physical reality.
+
+This determination remains distinct from the methodological practice of empirical science. Empirical inquiry establishes relations among phenomena within its investigative scope. Physicalism articulates a further proposition concerning the exhaustiveness of physicality.
+
+Empirical findings may inform that proposition, but the proposition concerns reality in its entirety, including phenomena that have yet to become discernible. Its scope is metaphysical.
+
+The explanatory adequacy of physical inquiry within its domain establishes neither that physicality exhausts reality nor that every explanatory relation must be physical.
+
+The assertion that knowledge is fundamentally grounded in experience also carries a metaphysical determination concerning the nature and function of experience.
+
+Sensory reception and transmission constitute physiological processes. Sensory organs receive stimuli, and the nervous system transmits signals through electrochemical processes. These operations admit empirical examination and quantitative determination.
+
+Experience remains distinct from the physiological operations associated with its embodied expression. The quantification of stimulus intensity, neural activity, and physiological response is not the quantification of interior experience.
+
+The metaphysical inquiry concerns what constitutes experience, what makes experience possible, and how discernment becomes operative through it. The epistemological inquiry concerns the standing of the knowledge attained.
+
+Experiential discernment is not exhausted by sensory reception. Intuitive apprehension, reflexive recognition, and mystical participation also constitute experiential phenomena. Restricting experience to its sensory conditions introduces a metaphysical determination concerning its scope.
+
+The assertion that every explanation is ultimately reducible to a physical explanation likewise constitutes a metaphysical proposition. The eventual reduction of every explanatory relation to physicality has not been established through empirical inquiry.
+
+The proposition that scientific inquiry will eventually attain a comprehensive explanation of reality remains a hypothesis concerning its future explanatory capacity. An anticipated accomplishment is distinct from an established determination.
+
+A comparable epistemic pattern occurs in affirmative and negative articulations of religious belief.
+
+The assertion that God does not exist expresses a metaphysical belief concerning nonexistence. Its negative formulation confers no epistemological exemption. Where the declaration "I do not believe that God exists" expresses the denial of divine existence, its determination is "I believe that God does not exist."
+
+Within the Zenetist articulation, the negative condition of belief remains within the spectrum of belief. Inaction remains intelligible within the category of action, just as Non-awareness retains its designation within the awareness spectrum.
+
+Negation changes the condition expressed within a category. It does not establish categorical independence.
+
+An assertion of knowledge concerning divine nonexistence remains a belief where the claimed knowledge has not been established. The empirical absence of a particular manifestation supplies no universal determination of divine nonexistence.
+
+The same structural distinction applies to assertions concerning the nonexistence of nonphysical reality. Withholding affirmation and asserting nonexistence remain conditions within the field of belief and discernment. Negative determinations remain subject to philosophical examination.
+
+The assertion that only quantifiable phenomena are real introduces a further epistemological difficulty. The universal exclusivity of quantifiable phenomena must itself satisfy the criterion it establishes. What quantity establishes that only quantifiable reality exists?
+
+**Quantification presupposes structure. Structure does not presuppose quantification.**
+
+An explanatory mechanism and a specifically physical mechanism likewise constitute distinct propositions. Requiring an account of the relations through which a phenomenon becomes operative is compatible with metaphysical inquiry. Requiring that every such relation be physical introduces a prior metaphysical determination concerning causal possibility.
+
+Physical inquiry may identify the mechanisms through which a phenomenon becomes expressed within embodiment. The universal necessity of physical mechanisms remains a further claim concerning the structural requisites of manifestation.
+
+These distinctions disclose a recurring epistemological pattern across scientific, philosophical, religious, and metaphysical frameworks: the conversion of a relative determination into a claim of absolute standing.
+
+Within Zenetism, Radical Dogmatism names the stance that treats an interpretive framework or epistemic primitive as establishing absolute certainty while excluding its claimed finality from examination.
+
+Its diagnostic scope includes affirmative and negative determinations. A religious doctrine and a doctrine concerning the exhaustiveness of physicality are subject to the same epistemological examination.
+
+Certainty-Uncertainty names distinct modes within the same epistemic spectrum of knowability. Certainty concerns the apparent determination of what is known. Uncertainty concerns the unresolved or non-final standing of that determination.
+
+Uncertainty tempers certainty through recognition of the conditions and limitations of knowing. This recognition remains compatible with conviction, relative warrant, explanatory adequacy, and meaningful philosophical determination.
+
+When certainty and uncertainty are asserted at the same register as ultimate determinations, their claims to finality cancel without abolishing their operative distinction. Neither mode is intrinsically centropic or entropic.
+
+Radical Skepticism examines the conditionality of interpretive frameworks. Radical Agnosis extends that examination to the epistemic primitives through which knowing, unknowing, certainty, and uncertainty become intelligible. Both retain their self-application.
+
+Gnostic-Agnosticism preserves experiential participation alongside the suspension of finalized interpretation.
+
+The bifurcal epistemic limit remains within the discernible manifold. Zenon (Trans-structural Unknown Principle) is neither certainty nor uncertainty. Even "Unknown" is an observer-side designation of the discernibility limit rather than an intrinsic property established concerning Zenon.
+
+The recognition of epistemological limitation applies equally to Zenetism. Its determinations remain available for continued examination without requiring the suspension of all conviction or the abandonment of meaningful structural discernment.
 
 ---
 
@@ -161,7 +225,7 @@ Structon (Structure Itself) is the invariant requisite of the structural relatio
 
 The same recognition extends to the Zenetist lattice. The architecture does not require that the lattice be demonstrated as a quantifiable object, though such demonstration is not excluded. The lattice articulates how reality is structured and how that structure functions. Its ontological status may remain open without diminishing the clarity it provides. An assertion that the lattice is not real, advanced from an empirical standpoint, would likewise not constitute an empirical conclusion.
 
-Zenon (Trans-structural Unknown Principle) signifies that which exceeds structural determination. The acknowledgment of the unknowable remains compatible with continued inquiry concerning discernible reality.
+Zenon signifies that which exceeds structural determination. The acknowledgment of the unknowable remains compatible with continued inquiry concerning discernible reality.
 
 ---
 
