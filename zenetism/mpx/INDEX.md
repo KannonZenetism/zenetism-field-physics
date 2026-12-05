@@ -136,6 +136,7 @@ These entries represent non-sequential clarifications, expansions, and doctrinal
 ### December 2026
 
 - `experience-awareness-and-the-conflation-of-registers.md` — Dec 1, 2026
+- `structural-discernment-and-the-complementarity-of-inquiry.md` — Dec 5, 2026
 
 ---
 
