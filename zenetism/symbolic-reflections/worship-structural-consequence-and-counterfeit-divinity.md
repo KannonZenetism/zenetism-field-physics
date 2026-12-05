@@ -339,6 +339,13 @@ These are not settled by this reflection. The structural question concerning rad
 
 **Open, not resolved.** The suggestion that Yahweh functions as an archetypal Mind of Civilization — a civilizational-scale structuring intelligence whose textual composite gathered both Sophic architecture and Nyxean enforcement — is held as exploration. It must not become a native-placement claim. Attributional analysis continues passage by passage. Dominant centropic clusters, where present, remain L₄ DL material; Nyxean attributions remain real in the text without establishing native inverse origin for the whole figure. Cultural elevation to L₀ / L₅ remains a separate diagnostic.
 
+**Satan and Devil as Structural Pathology of Civilization — Open exploration.** The suggestion that Satan and Devil name the two stations of a foremost structural pathology on the inverse arc, standing beside the Yahweh suggestion as a civilizational-scale reading, is held as exploration. The placements are established in `mythic-figure-layer-registry-01.md` (Note on the Satan / Devil Distinction). The structural-pathology reading is the exploration, and it leaves every placement as the registry states it. This reading articulates the structural principles that observable mental illness and civilizational degradation refract. It does not diagnose the metaphysical principles as mental illness.
+
+- **IL₅ VOS (Nekron) — Satan (Void of Self).** Satan, in the application of the name to the terminal adversary, stands at IL₅ as the First Inverse Hypostasis: Entropy Itself, blind fragmentary drive, and the event horizon into Absolute Dispersion (`compact-architecture-revision-audit-guide.md`, Nekron). The foremost degradation and structural pathology apply here in their plainest form, as fragmentary drive without ordering. IL₅ is essence-register, where Soul and Mind are not yet bifurcated. Essence is the seed of both, not an absence of either (`terminological-lockdown-protocol.md`, Soul / Essence Terminology Protocol; Aion / Theon / Nekron Restriction). Nekron is the root of the structural pathology at the essence-register.
+- **IL₄ IDL (Nyxea) — Lucifer / Devil (Inverse Deep Logos).** Lucifer stands at IL₄ as architect of entropic cohesion and progenitor of fragmentation and mimicry. The Devil is the tempter-deceiver facet of the same layer: same layer, same essence, different operative manifestation (`mythic-figure-layer-registry-01.md`). Nyxea organizes the fragmentary drive of Nekron into formation. This corresponds to **managed fragmentation**, in which dissonant parts are held in operative formation by management, pressure, incentive, coercion, or dependency, and to **predatory cohesion**, in which dissonant participants are joined through a shared entropic aim (`managed-fragmentation-predatory-cohesion.md`). The two remain analytically distinct, and an arrangement showing both requires a record establishing each relation. The Soul / Mind dyad is bifurcated at IL₄, and the structural principle is therefore traced to observable disturbance of mind at this layer.
+
+Satan and Devil therefore stand at different layers of one current: IL₅ and IL₄, root and architect. Job's Accuser is an L₄ DL (Sophis) diagnostic operator and is not placed here (`mythic-figure-layer-registry-01.md`).
+
 ---
 
 ## 17. Manly P. Hall on Intellectual Operation and Essential Orientation
@@ -374,6 +381,7 @@ He continues that "the false light is finally overcome and redeemed by the true 
 | "Ye are gods" | Distinct from "ye shall be as gods" |
 | Elohim / sons of God / El–Ilu | Unresolved |
 | Yahweh as Mind of Civilization | Open exploration |
+| Satan / Devil as Structural Pathology of Civilization | Open exploration; placements IL₅ VOS (Nekron) and IL₄ IDL (Nyxea) per registry |
 | Hall | Intellectual transformation distinguished from essential conversion |
 
 Orientation determines trajectory. Trajectory yields consequence. Compelled allegiance is not recognition. A shared designation does not establish a shared radiance.
