@@ -861,7 +861,6 @@ The retrieved record and the pasted text of C03 through C24 are retained as desc
 
 - the wording of C03, C05, C11, and C13 before their platform edits;
 - the availability of each statement at later dates, including any later edit or removal;
-- the architect's classification of the two exchanges within the Doctrinal Atlas of Entropic Tactics [PLACEHOLDER — architect determination].
 
 ---
 
