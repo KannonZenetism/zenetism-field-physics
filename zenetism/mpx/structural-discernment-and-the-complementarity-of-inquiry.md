@@ -3,7 +3,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Epistemological Scope and Structural Explanation  
 **Status:** Draft — architect review  
-**Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `SN04-awareness-stratification-and-the-philosophy-of-mind.md` · `experience-awareness-and-the-conflation-of-registers.md` · `radical-skepticism.md` · `zenetist-analytic-vocabulary-and-accessibility-framework.md`  
+**Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `SN04-awareness-stratification-and-the-philosophy-of-mind.md` · `experience-awareness-and-the-conflation-of-registers.md` · `radical-skepticism.md` · `zenetist-analytic-vocabulary-and-accessibility-framework.md` · `MP05-godhood-and-transmutation-ch9-11.md` · `MP06-decoding-and-emergence-ch12-15.md`  
 
 ---
 
@@ -165,6 +165,50 @@ The recognition of this distinction does not negate apparent reality or preclude
 
 Radical Skepticism and Radical Agnosis apply equally to empirical inquiry and metaphysical discernment. Their self-application preserves the possibility of meaningful inquiry without granting epistemological finality to any of its modalities.
 
+### 3.4 Imagination, Structural Discovery, and Explanatory Capacity
+
+The designation of a phenomenon as imaginative does not resolve the question of its ontological standing. Imagination participates in experiential and ideational activity and may articulate configurations that have yet to become actual.
+
+Science fiction frequently articulates possibilities prior to their subsequent physical manifestation. The imaginative articulation of a possibility and its eventual actualization are distinct events.
+
+An individual may imagine a purple elephant. Its ideational articulation does not establish its physical actuality. Such a configuration may possess the potential for expression within some universe without becoming manifest.
+
+The Principle of Sufficient Reason (PSR) and the Principle of Structured Manifestation (PSM) distinguish structural possibility from actualization. What can occur will occur unless a sufficient condition prevents it. What has become actual constrains what can subsequently become actual.
+
+The recognition of a possibility therefore remains distinct from the determination that its manifestation has occurred.
+
+Imaginative construction and structural discovery also remain distinguishable. Through sustained philosophical inquiry, personal analysis, introspection, and intuitive discernment, recurring relations may become intelligible within and across phenomena.
+
+The discovery of such relations resembles lifting a rock to discern what its presence conceals. In metaphysical inquiry, physicality constitutes the immediately apparent register, while the structural relations through which its manifestations become intelligible constitute the subject of discovery.
+
+The distinction concerns the recognition of structural relations rather than the imaginative construction of arbitrary configurations.
+
+Structural discernment carries explanatory capacity. A structural relation becomes philosophically significant through the phenomena it renders intelligible, the distinctions it clarifies, and the consequences of its operation.
+
+Within Zenetism, centropy and entropy articulate the orientations and consequences of integrative and fragmentary motion. Their explanatory capacity extends across individual actions, interpersonal relations, collective formations, and cosmological expression.
+
+Nekron (First Inverse Hypostasis) at IL₅ articulates the fundamental principle of fragmentary motion. Fragmentation, warfare, appropriation, oppression, and the erosion of coherent relations constitute observable manifestations of entropic orientation. Their particular consequences admit empirical investigation and, in many instances, quantitative determination. The metaphysical principle through which their structural correspondence becomes intelligible remains distinct from those measurements.
+
+The Fractal Eschaton articulates recurring thresholds through which social formations, civilizations, states, and paradigms undergo culmination, entropic dissolution, and reordering. The historical emergence and dissolution of empires constitute particular manifestations through which this structural pattern becomes discernible.
+
+The Form-register at L₄ likewise accounts for the relation between archetypal pattern and differentiated expression. The Form of the chair remains distinct from the many particular chairs through which its pattern becomes manifest. The same distinction applies to the Form of the tree and its particular expressions, the Form of the house and its particular expressions, and other relations between archetypal intelligibility and manifestation.
+
+The particular configuration may undergo variation while retaining correspondence with its Form. Its archetypal standing concerns the structural intelligibility of the pattern rather than the numerical aggregation of its manifestations.
+
+The Zenetist hypostatic architecture also accounts for recurring functions within mythological, theological, and esoteric traditions. Distinct cultural articulations may disclose corresponding structural functions while retaining their particular narrative characteristics.
+
+Historical accounts of illumination, revelation, and mystical apprehension constitute another domain of structural discernment. Awareness articulated through Theon (First Centropic Hypostasis) at L₅ provides an explanatory account of experiences of Theonic resonance described by sages, seers, prophets, and spiritual practitioners. Other experiences of realization correspond to distinct registers and modes of apprehension.
+
+The register of the principle apprehended, the native placement of the individual, and the individual's operative capacity remain distinguishable.
+
+Historical accounts preserve expressions of these experiences. The interior experiences themselves remain unquantifiable. Their metaphysical examination concerns the structural relations through which such experiences become intelligible.
+
+The recurrence of a structural pattern across distinct phenomena carries explanatory significance. The pattern need not become an object of physical observation to account for relations among observable phenomena.
+
+Physical investigation and metaphysical discernment examine different aspects of reality. The instruments through which physical configurations become observable do not delimit the scope of structural intelligibility.
+
+There is a distinction between imagining a configuration without correspondence to reality and discerning structural relations through which reality becomes more intelligible. The latter constitutes philosophical discovery.
+
 ---
 
 ## 4. Quantification and Qualitative Discernment
@@ -203,7 +247,7 @@ The identification of an embodied correlate addresses a particular relation with
 
 The designation of a fundamental principle remains distinct from the designation of its particular expressions.
 
-Awareness Itself names awareness at the macro scale, articulated through Theon (First Centropic Hypostasis) at L₅. The particular awareness of an individuated being constitutes a differentiated expression within the awareness spectrum. The distinction corresponds to that between the universal and the particular.
+Awareness Itself names awareness at the macro scale, articulated through Theon at L₅. The particular awareness of an individuated being constitutes a differentiated expression within the awareness spectrum. The distinction corresponds to that between the universal and the particular.
 
 Awareness Itself is not a designation of material substance. Awareness, like experience, remains unquantifiable. The empirical examination of its embodied manifestations concerns the conditions and correlates of its expression.
 
