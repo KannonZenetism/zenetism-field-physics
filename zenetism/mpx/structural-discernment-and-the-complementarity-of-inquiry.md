@@ -9,7 +9,7 @@
 
 ## 1. Distinct Modes of Inquiry
 
-Physical inquiry and metaphysical inquiry possess distinct and complementary explanatory functions.
+Physical inquiry and metaphysical inquiry have distinct and complementary explanatory functions.
 
 An empirical investigation can disclose physical relations that inform metaphysical discernment. Metaphysical discernment can disclose structural relations that inform subsequent empirical investigation. The sequence through which a relation becomes discernible is distinct from the sequence through which that relation becomes actual.
 
@@ -155,7 +155,7 @@ Radical Skepticism extends beyond the recognition of particular perceptual error
 
 Radical Agnosis extends this examination further. The assertion "I may be mistaken about what I perceive" already presupposes the standing of an "I," the operation of perception, something perceived, and the relations among them.
 
-The uncertainty concerns not merely what appears to be perceived, but what perception is, whether perception is occurring, and whether the apparent perceiver possesses the ontological standing attributed to it.
+The uncertainty concerns not merely what appears to be perceived, but what perception is, whether perception is occurring, and whether the apparent perceiver has the ontological standing attributed to it.
 
 Even the recognition of uncertainty remains subject to examination concerning its apparent requisites.
 
@@ -171,7 +171,7 @@ The designation of a phenomenon as imaginative does not resolve the question of 
 
 Science fiction frequently articulates possibilities prior to their subsequent physical manifestation. The imaginative articulation of a possibility and its eventual actualization are distinct events.
 
-An individual may imagine a purple elephant. Its ideational articulation does not establish its physical actuality. Such a configuration may possess the potential for expression within some universe without becoming manifest.
+An individual may imagine a purple elephant. Its ideational articulation does not establish its physical actuality. Such a configuration may carry the potential for expression within some universe without becoming manifest.
 
 The Principle of Sufficient Reason (PSR) and the Principle of Structured Manifestation (PSM) distinguish structural possibility from actualization. What can occur will occur unless a sufficient condition prevents it. What has become actual constrains what can subsequently become actual.
 
@@ -253,11 +253,11 @@ Awareness Itself is not a designation of material substance. Awareness, like exp
 
 Capitalization distinguishes the fundamental principle from its particular expressions. The grammatical convention communicates an existing metaphysical distinction; it is not the basis upon which that distinction rests.
 
-Structure Itself names Structon, the invariant condition of lawful structural relation. Relative structures may emerge, undergo change, and cease to retain their configurations. Structure Itself remains invariant throughout these changes.
+Structon (Structure Itself) names the invariant condition of lawful structural relation. Relative structures may emerge, undergo change, and cease to retain their configurations. Structure Itself remains invariant throughout these changes.
 
 The capacity of a relative structure to undergo change already presupposes structure. Structure Itself is therefore requisite to relative structure rather than a descriptive generalization arising from the observation of particular configurations.
 
-Intelligence Itself likewise retains its principial distinction from manifest intelligence. Structon and Intelligence Itself are distinct co-invariant principles. Awareness Itself possesses its native articulation at L₅ within the hypostatic architecture.
+Intelligence Itself likewise retains its principial distinction from manifest intelligence. Structon and Intelligence Itself are distinct co-invariant principles. Awareness Itself is natively articulated at L₅ within the hypostatic architecture.
 
 The distinction between a structural requisite and a manifest expression becomes intelligible through the relation between potentiality and actuality.
 
@@ -291,7 +291,7 @@ The structural distinction between registers and the possibility of lawful relat
 
 ## 7. Accommodation Without Epistemological Finality
 
-Science, philosophy, theology, and mystical discernment each possess explanatory significance.
+Science, philosophy, theology, and mystical discernment each carry explanatory significance.
 
 Their distinctions need not become occasions for antagonism. A philosophical architecture can articulate their correspondences, identify their distinct contributions, and examine the conditions through which apparently incompatible interpretations arise.
 
