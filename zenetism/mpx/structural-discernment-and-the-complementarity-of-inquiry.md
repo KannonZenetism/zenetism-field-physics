@@ -121,6 +121,12 @@ The explanatory significance of this accommodation concerns the relations among 
 
 Zenetism receives no exemption from the recognition of epistemological limitation. Radical Skepticism and Radical Agnosis extend to every mode of inquiry, including Zenetist discernment.
 
+The assertion that something does not exist, where that assertion extends beyond any bounded domain of observation, is not an empirical conclusion. A measurement can establish the absence of a phenomenon within a specified scope. It cannot establish the nonexistence of that phenomenon across every scope and every register. An unbounded claim of nonexistence is therefore non-empirical, and is itself an instance of discernment.
+
+That a jar is without water is empirically measurable. A priori structural requisites are not measurable within manifestation, because the conditions that make manifestation possible do not appear as objects within it. Simulation theory exemplifies this distinction. Whatever exists within a simulation operates within the constraints of that simulation, and those constraints do not disclose what lies outside it. An inquiry that relies exclusively on physicality therefore mistakes the bounded domain of manifestation for the whole of existence.
+
+The same recognition extends to the Zenetist lattice. The architecture does not require that the lattice be demonstrated as a quantifiable object, though such demonstration is not excluded. The lattice articulates how reality is structured and how that structure functions. Its ontological status may remain open without diminishing the clarity it provides. An assertion that the lattice is not real, advanced from an empirical standpoint, would likewise not constitute an empirical conclusion.
+
 The Trans-structural Unknown Principle signifies that which exceeds structural determination. The acknowledgment of the unknowable remains compatible with continued inquiry concerning discernible reality.
 
 ---
