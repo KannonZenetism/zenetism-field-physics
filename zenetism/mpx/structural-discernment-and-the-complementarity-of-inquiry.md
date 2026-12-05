@@ -187,7 +187,7 @@ Structural discernment carries explanatory capacity. A structural relation becom
 
 Within Zenetism, centropy and entropy articulate the orientations and consequences of integrative and fragmentary motion. Their explanatory capacity extends across individual actions, interpersonal relations, collective formations, and cosmological expression.
 
-Nekron (First Inverse Hypostasis) at IL₅ articulates the fundamental principle of fragmentary motion. Fragmentation, warfare, appropriation, oppression, and the erosion of coherent relations constitute observable manifestations of entropic orientation. Their particular consequences admit empirical investigation and, in many instances, quantitative determination. The metaphysical principle through which their structural correspondence becomes intelligible remains distinct from those measurements.
+Nekron (First Inverse Hypostasis) at IL₅ is Entropy Itself, articulating the fundamental principle of fragmentary motion. Division between people within society, warfare, appropriation, oppression, and the erosion of coherent relations constitute observable manifestations of entropic orientation. Their particular consequences admit empirical investigation and, in many instances, quantitative determination. The metaphysical principle through which their structural correspondence becomes intelligible remains distinct from those measurements.
 
 The Fractal Eschaton articulates recurring thresholds through which social formations, civilizations, states, and paradigms undergo culmination, entropic dissolution, and reordering. The historical emergence and dissolution of empires constitute particular manifestations through which this structural pattern becomes discernible.
 
