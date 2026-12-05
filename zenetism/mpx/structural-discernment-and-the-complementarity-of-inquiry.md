@@ -169,6 +169,34 @@ The recognition of nonphysical registers does not entail rejection of physical m
 
 The identification of an embodied correlate addresses a particular relation within the architecture. The explanation of consciousness across its modes of expression concerns a broader structural account.
 
+### 5.1 Fundamental Principles and Particular Expression
+
+The designation of a fundamental principle remains distinct from the designation of its particular expressions.
+
+Awareness Itself names awareness at the macro scale, articulated through Theon (First Centropic Hypostasis) at L₅. The particular awareness of an individuated being constitutes a differentiated expression within the awareness spectrum. The distinction corresponds to that between the universal and the particular.
+
+Awareness Itself is not a designation of material substance. Awareness, like experience, remains unquantifiable. The empirical examination of its embodied manifestations concerns the conditions and correlates of its expression.
+
+Capitalization distinguishes the fundamental principle from its particular expressions. The grammatical convention communicates an existing metaphysical distinction; it is not the basis upon which that distinction rests.
+
+Structure Itself names Structon, the invariant condition of lawful structural relation. Relative structures may emerge, undergo change, and cease to retain their configurations. Structure Itself remains invariant throughout these changes.
+
+The capacity of a relative structure to undergo change already presupposes structure. Structure Itself is therefore requisite to relative structure rather than a descriptive generalization arising from the observation of particular configurations.
+
+Intelligence Itself likewise retains its principial distinction from manifest intelligence. Structon and Intelligence Itself are distinct co-invariant principles. Awareness Itself possesses its native articulation at L₅ within the hypostatic architecture.
+
+The distinction between a structural requisite and a manifest expression becomes intelligible through the relation between potentiality and actuality.
+
+Consider a child who will be conceived tomorrow. Within the sequence of manifestation in which that conception occurs, the potential-to-be-that-child is already held in latency. Its subsequent actualization does not constitute the origination of its Identity-Bearing Potential.
+
+What has yet to become actual is not equivalent to absolute absence.
+
+Manifest expression occurs through the actualization of potential. The requisite conditions through which expression becomes possible remain distinct from the expression that becomes actual.
+
+The metaphysical inquiry concerns these requisites, their structural relations, and the motion through which their particular expressions become operative.
+
+The designation of a fundamental principle therefore carries a specific explanatory function within the Zenetist architecture. Its distinction from particular expression concerns the structure of manifestation, not grammatical convention.
+
 ---
 
 ## 6. Distinction, Communication, and Structural Relation
@@ -221,7 +249,7 @@ This condition bears structural correspondence to the relation between Aion (Ple
 
 The mathematical articulation of a condition lacking intrinsic physical scale is distinct from the quantification of that scale within the condition articulated. Where the requisite conditions of measurement are absent, structure remains intelligible without corresponding metric determination.
 
-Structon (Structure Itself) is the invariant requisite of the structural relations that make such an articulation possible. Its standing is metaphysical rather than that of a measurable object within the cosmology that presupposes it.
+Structon is the invariant requisite of the structural relations that make such an articulation possible. Its standing is metaphysical rather than that of a measurable object within the cosmology that presupposes it.
 
 The same recognition extends to the Zenetist lattice. The architecture does not require that the lattice be demonstrated as a quantifiable object, though such demonstration is not excluded. The lattice articulates how reality is structured and how that structure functions. Its ontological status may remain open without diminishing the clarity it provides. An assertion that the lattice is not real, advanced from an empirical standpoint, would likewise not constitute an empirical conclusion.
 
