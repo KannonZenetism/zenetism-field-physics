@@ -299,6 +299,16 @@ And it remains the path most necessary now.
 
 ---
 
+## Note on Technological Enclosure as Present Experience
+
+On December 5, 2026, John Mac Ghlionn published [*America's Surveillance System Is Bad — and It's About to Get Much Worse*](https://www.aol.com/articles/opinion-america-surveillance-system-bad-190000000.html) in *The Hill*. The article describes an anticipated intensification of commercial surveillance through individualized AI-mediated behavioral monitoring and influence, presented to the public as convenience and personalization.
+
+The structural concern articulated here has antecedence in the architect's recorded experiences of technological mediation, visibility restriction, and the absence of accountable relation. What the article presents as an emergent societal condition corresponds functionally to conditions the architect has already encountered and documented.
+
+The determination of functional correspondence remains distinguishable from the determination of the particular mechanisms through which those conditions arise. The concern is technological enclosure as a present experiential and structural question, not exclusively as a prospective societal development.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
