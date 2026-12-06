@@ -353,6 +353,12 @@ The register of an investigation remains distinct from the register of the struc
 
 Structural Physics proposes the quantum vacuum, zero-point field, and Planck-scale quantities as physical comparison objects for Aion, with their physical definitions retained (`SP01-structural-physics-foundations.md` §§2, 6). Aionic qualities can find expression at distinct scales. A phenomenon expressing those qualities within physical reality remains distinguishable from Aion as the structural root. The physical correspondence concerns the relation discerned at the relevant scale; it does not establish an identity between the physical phenomenon and the metaphysical principle.
 
+The quantum vacuum exemplifies a physical condition in which the absence of particles is compatible with the presence of fields and their lawful relations. Its apparent emptiness differs from absolute nothingness.
+
+Even a cosmological account proposing emergence from physical emptiness presupposes the possibility of that emergence. The question concerns what makes emergence possible, irrespective of the physical conditions through which it becomes manifest.
+
+The Principle of Sufficient Reason articulates this relation between potentiality and actuality: what can occur will occur unless a sufficient condition prevents it. At the structural register, Aion is pure potential. Actualization concerns the expression of what is possible rather than the origination of something from absolute nothingness. A physical condition of apparent emptiness can accordingly bear structural correspondence to Aion at its particular scale.
+
 The possibility of discerning structural relations through physical investigation therefore remains compatible with the distinction between physical and nonphysical actuality.
 
 The structural relations expressed within embodiment extend beyond the particular physiological conditions through which they become empirically accessible.
