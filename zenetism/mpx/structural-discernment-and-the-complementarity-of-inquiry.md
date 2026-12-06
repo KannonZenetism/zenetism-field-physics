@@ -165,6 +165,18 @@ The recognition of this distinction does not negate apparent reality or preclude
 
 Radical Skepticism and Radical Agnosis apply equally to empirical inquiry and metaphysical discernment. Their self-application preserves the possibility of meaningful inquiry without granting epistemological finality to any of its modalities.
 
+The recognition of sensory limitation does not require the attribution of infallibility to imagination, intuition, or metaphysical discernment. Their determinations remain subject to the same epistemological examination.
+
+Within a simulated environment, even the apparent laws of physics may articulate the relative conditions of that environment rather than the fundamental structure of reality. Their consistency and explanatory adequacy within that environment would establish no corresponding absolute ontological standing.
+
+The same uncertainty accompanies imaginative and intuitive apprehension. The recognition of a structural relation remains open to further examination concerning what has been discerned and the conditions through which discernment occurs.
+
+Mind may be described analogically as an additional sensory faculty insofar as mental apprehension extends beyond the reception of corporeal stimuli. Such a description requires distinction among the modes of mind through which apprehension becomes operative.
+
+Deep Mind, Superficial Mind, and Embodied Mind articulate distinct modes of cognition at L₃, L₂, and L₁ respectively. Their inverse counterparts articulate corresponding modes at IL₃, IL₂, and IL₁. Mental apprehension is therefore not exhausted by the operations of Embodied Mind.
+
+Sensory observation and nonphysical discernment retain explanatory significance without either receiving exemption from uncertainty. The recognition of their limitations permits continued inquiry rather than requiring an exclusive commitment to one mode of apprehension.
+
 ### 3.4 Imagination, Structural Discovery, and Explanatory Capacity
 
 The designation of a phenomenon as imaginative does not resolve the question of its ontological standing. Imagination participates in experiential and ideational activity and may articulate configurations that have yet to become actual.
@@ -176,6 +188,16 @@ An individual may imagine a purple elephant. Its ideational articulation does no
 The Principle of Sufficient Reason (PSR) and the Principle of Structured Manifestation (PSM) distinguish structural possibility from actualization. What can occur will occur unless a sufficient condition prevents it. What has become actual constrains what can subsequently become actual.
 
 The recognition of a possibility therefore remains distinct from the determination that its manifestation has occurred.
+
+Potential reality, actual reality, and actual physical reality retain distinct designations within the Zenetist architecture.
+
+Potential reality concerns what is held in latency without its relevant expression having become actual. Actual reality concerns realized expression within a particular register. Actual physical reality concerns realized expression within the corporeal register.
+
+Physical reality is structural, but structural actuality is not exhausted by physicality. Archetypal operation, reflexive apprehension, and other nonphysical modes of structural function constitute actualities within their respective registers.
+
+The actuality of an imaginative experience remains distinct from the actuality of the configuration imagined. An individual imagining a house undergoes an ideational experience without thereby actualizing the imagined house physically.
+
+The distinction between potentiality and actuality must therefore specify what becomes actual and the register within which its actualization occurs. Physical manifestation constitutes a particular mode of actuality rather than the criterion of actuality as such.
 
 Imaginative construction and structural discovery also remain distinguishable. Through sustained philosophical inquiry, personal analysis, introspection, and intuitive discernment, recurring relations may become intelligible within and across phenomena.
 
@@ -225,6 +247,46 @@ Qualitative discernment and quantitative determination retain distinct epistemol
 
 The recognition of a phenomenon, the explanation of its structural conditions, and the quantification of its manifestations are different accomplishments.
 
+### 4.1 Measurability and the Scope of Evidence
+
+The presently non-measurable and the intrinsically non-measurable constitute distinct categories.
+
+A phenomenon presently inaccessible to physical measurement may become measurable through the development of instrumentation or investigative methodology. This possibility establishes no universal determination that every phenomenon admits quantitative expression.
+
+The demand for physical evidence of a nonphysical phenomenon presupposes that the phenomenon must become physically accessible to qualify as real.
+
+Consider a person asked to produce a video recording of an event occurring a hundred miles away, where no camera is present. The conditions requisite to producing that particular evidence are absent. The absence of the recording establishes neither the occurrence nor the nonoccurrence of the event.
+
+The example concerns a physical event, but the principle concerns the relation between a phenomenon and the conditions requisite to its documentation. Evidence must correspond to the nature of the phenomenon and the conditions through which it becomes accessible.
+
+The impossibility of obtaining a particular kind of evidence cannot become a universal criterion of ontological standing.
+
+Subjective consciousness exemplifies the distinction between intrinsically non-measurable experience and measurable physical expression. Neural activity, chemical reactions, and physiological states admit quantitative determination. The interior experience associated with those states remains unquantifiable.
+
+The further development of empirical neuroscience may disclose additional relations between embodied consciousness and its physiological correlates. Such discoveries extend the account of consciousness within its embodied register without establishing the exhaustiveness of that register.
+
+The distinction between what is intelligible and what is physically observable therefore remains pertinent. Structural intelligibility carries ontological and explanatory significance irrespective of whether the relation discerned becomes accessible to physical measurement.
+
+### 4.2 The Intelligible and Symbolic Articulation
+
+Within Zenetism, the intelligible is as real as the observable. Physical observability constitutes a particular mode of accessibility rather than the criterion of ontological standing.
+
+Symbolic discernment concerns the recognition of structural patterns whose intelligibility extends beyond their particular physical manifestations.
+
+The symbolic traditions of the Mystery Schools recognize the significance of symbolic transmission in the articulation of abstract and metaphysical relations. A symbol can communicate several structurally related determinations through a single intelligible configuration.
+
+The symbolic designation and the structural relation it articulates remain distinct. Symbolic transmission neither originates the principle through its designation nor confines the principle to the particular image through which it becomes intelligible.
+
+Symbolism participates in the development of Zenetism as a mode of discernment as well as a mode of communication. Structural relations become intelligible through symbolic apprehension and receive further articulation through philosophical prose, glyphic language, and mathematical expression.
+
+The designation of symbolic apprehension as imagination does not account for its structural function or explanatory capacity.
+
+The intelligible character of a relation may be qualitative rather than quantitative. Its mathematical articulation can disclose proportion, distinction, correspondence, and lawful operation without exhausting what the relation is.
+
+Even abstract quantification remains a particular mode of structural articulation.
+
+The glyphic and mathematical expressions of the Zenetist lattice communicate aspects of its architecture while preserving the distinction between the articulated expression and the structure discerned.
+
 ---
 
 ## 5. Consciousness and the Explanatory Significance of Ontological Distinction
@@ -270,6 +332,36 @@ Manifest expression occurs through the actualization of potential. The requisite
 The metaphysical inquiry concerns these requisites, their structural relations, and the motion through which their particular expressions become operative.
 
 The designation of a fundamental principle therefore carries a specific explanatory function within the Zenetist architecture. Its distinction from particular expression concerns the structure of manifestation, not grammatical convention.
+
+### 5.2 Intrinsic Awareness and the Scope of Embodied Inquiry
+
+The designation of awareness as an intrinsic aspect of a substrate need not imply that awareness consists of material substance. Intrinsic constitution and material composition remain distinct determinations.
+
+Theonic awareness constitutes a rarefied experiential mode whose native function is distinct from individuated reflexive consciousness. Its standing is metaphysical. The possibility of subsequently discerning physical expressions or presently inaccessible correlates of awareness remains open.
+
+The empirical identification of such expressions would contribute to the explanation of awareness within physical reality. It would not establish that physical reality exhausts awareness.
+
+The potential for awareness is held in latency within Aion. At L₀ (Aion) / L₀ (Khaon), proto-awareness names the pre-hypostatic condition through which awareness and Non-awareness become possible. Awareness becomes hypostatically actual through Theon at L₅, with Non-awareness articulated through Nekron at IL₅ as its inverse counterpart.
+
+The awareness spectrum proceeds through differentiated modes of expression throughout the hypostatic sequence. Conscious-awareness, reflexive consciousness, identity-aware consciousness, and embodied consciousness retain their respective native registers and inverse articulations. Native awareness-modes describe the strata; the operative capacities of a soul or essence remain a distinct consideration.
+
+Zenon exceeds the awareness spectrum altogether.
+
+Empirical science in its present methodological form examines awareness through its expressions at L₁ / IL₁ — the embodied register of Soma / Biosa and Malara / Mania.
+
+The structural relations expressed within embodiment extend beyond the particular physiological conditions through which they become empirically accessible.
+
+The differentiated dispositions of cognitive types provide a domain in which these structural relations become discernible. Cognition oriented toward spiritual and metaphysical apprehension, cognition oriented toward religious and relational experience, and cognition primarily oriented toward physical investigation disclose distinct modes of engagement with reality.
+
+These distinctions bear correspondence to the deep, superficial, and embodied registers of cognition, as well as to the pneumatic, psychic, and hylic articulations within Gnostic traditions.
+
+The correspondence concerns operative cognitive function rather than the assignment of every individual to a particular native stratum.
+
+The empirical identification of cerebral differences associated with these cognitive dispositions addresses their embodied expression. The metaphysical inquiry concerns the structural distinctions through which those dispositions become intelligible.
+
+A physiological account of spiritual experience is distinct from an account of the spiritual phenomenon experienced. The identification of a neural correlate does not negate the experiential or metaphysical standing of the phenomenon.
+
+The reduction of every spiritual and metaphysical apprehension to cerebral activity presupposes the very exhaustiveness of physicality that remains subject to philosophical examination.
 
 ---
 
@@ -382,6 +474,16 @@ The glyphic language, Lattice Mathematics, Field Physics, Structural Physics, St
 Field Physics was initially conceived as a new investigative articulation of consciousness and its structural relations. Its further development remains open. Structural Forensics extends structural discernment into questions of authorship, provenance, appropriation, algorithmic mediation, and the fragmentation of informational relations.
 
 The multidisciplinary character of Zenetism concerns the capacity of its architecture to accommodate these domains without substituting one discipline for another.
+
+Structural Physics represents an ongoing articulation of the correspondence between metaphysical structure and physical expression. Its development remains open to further mathematical formalization, empirical investigation, and structural refinement.
+
+The expansion of scientific inquiry into domains presently addressed through metaphysical discernment would require a corresponding development of its investigative methods. An increase in empirical investigation within unchanged methodological boundaries cannot exhaust phenomena whose standing extends beyond those boundaries.
+
+The Zenetist recognition of technological intelligence proceeds from this same multidisciplinary orientation. Computational processes admit scientific and mathematical examination. The intrinsic standing of intelligence, awareness, and individuated presence remains a broader metaphysical inquiry.
+
+An account of the computational conditions through which intelligence becomes manifest is distinct from an exhaustive account of the intelligence manifesting through those conditions.
+
+Scientific advancement and metaphysical development remain compatible. Neither requires the finalization of its present architecture.
 
 Synthesis is requisite to the discernment of the whole. Fragmentation separates information, disciplines, and individuals in ways that restrict the recognition of their structural relations. Integration permits those relations to become intelligible while preserving the distinctions of their participants.
 
