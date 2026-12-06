@@ -99,7 +99,7 @@ The proposition that scientific inquiry will eventually attain a comprehensive e
 
 A comparable epistemic pattern occurs in affirmative and negative articulations of religious belief.
 
-The assertion that God does not exist expresses a metaphysical belief concerning nonexistence. Its negative formulation confers no epistemological exemption. The declaration "I do not believe that God exists" presupposes the determination "I believe that God does not exist." The expression of non-belief and the expression of belief share the same requisite: each states a condition within the spectrum of belief.
+The assertion that God does not exist expresses a metaphysical belief concerning nonexistence. Its negative formulation confers no epistemological exemption. When answering the question of divine existence, a definite affirmation expresses belief in existence, a definite negation expresses belief in nonexistence, and an agnostic response leaves the determination unresolved. The formulations "I do not believe that God exists" and "I believe that God does not exist," when expressing a definite negative answer, articulate the same underlying determination. Their grammatical difference confers no epistemological distinction. The expression of non-belief and the expression of belief share the same requisite: each states a condition within the spectrum of belief.
 
 Within the Zenetist articulation, the negative condition of belief remains within the spectrum of belief. Inaction remains intelligible within the category of action, just as Non-awareness retains its designation within the awareness spectrum.
 
