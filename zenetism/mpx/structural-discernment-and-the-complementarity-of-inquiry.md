@@ -73,6 +73,12 @@ Instrumentation, repeatability, and inter-observer corroboration can refine empi
 
 Logical reasoning, structural coherence, intuitive discernment, explanatory adequacy, and correspondence with observable phenomena each contribute to philosophical assessment. Their significance does not require epistemological finality.
 
+Explanatory adequacy and explanatory finality remain distinct. The sufficiency of an explanatory account concerns the phenomenon or structural relation it addresses, the extent to which that relation becomes intelligible, and the criteria of assessment pertinent to it.
+
+The question of how much explanatory success is sufficient applies equally to empirical inquiry and metaphysical discernment. There is no universal quantitative threshold of discovery or discernment at which an explanatory account acquires absolute epistemological standing.
+
+The existence of unresolved phenomena does not negate the explanatory significance of the relations already discerned. An explanation can be adequate within its scope while remaining open to refinement, extension, or revision. Scientific and metaphysical inquiry continue through such discernment without requiring exhaustive understanding.
+
 ### 3.2 Physicalism and the Limits of Epistemic Finality
 
 Physicalism constitutes a metaphysical position concerning the nature and scope of reality. Its central determination is that everything that exists is physical or bears the requisite relation to physical reality.
