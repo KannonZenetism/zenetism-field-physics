@@ -497,6 +497,33 @@ The same recognition extends to the Zenetist lattice. The architecture does not 
 
 Zenon signifies that which exceeds structural determination. The acknowledgment of the unknowable remains compatible with continued inquiry concerning discernible reality.
 
+### 7.1 Esoteric Philosophy and the Historical Scope of Metaphysics
+The historical designation of metaphysics establishes neither an exhaustive definition of its scope nor a universal prescription concerning the sequence of philosophical inquiry.
+
+The history of philosophy encompasses traditions in which metaphysical, theological, mathematical, and spiritual principles carry explanatory precedence in relation to physical manifestation.
+
+The Pythagorean tradition examines numerical relations and the continuity of Soul beyond corporeal existence. Plato distinguishes intelligible Forms from their particular manifestations. Plotinus, Iamblichus, and Proclus articulate metaphysical architectures in which fundamental principles account for the conditions of manifestation.
+
+The Gnostic philosophy of Valentinus and the theological philosophies of Origen and Augustine likewise exemplify inquiry whose scope extends beyond physicality.
+
+Such inquiry is not peculiar to Western philosophical traditions. The Upaniṣadic tradition and its subsequent articulation through Śaṅkara examine metaphysical principles in relation to which empirical plurality becomes intelligible. Nāgārjuna's Madhyamaka philosophy examines dependent origination, emptiness (*śūnyatā*), and the limitations of conceptual determinations concerning intrinsic existence.
+
+The continuation of metaphysical inquiry into more recent philosophical history is exemplified by Schopenhauer's distinction between Will and representation.
+
+These examples retain their distinct philosophical determinations. Their significance here concerns the breadth of philosophical inquiry rather than an identification of their architectures with Zenetism.
+
+The philosophical orientation from which Zenetism developed is fundamentally esoteric and comparative. Its development proceeds through the discernment of structural correspondences among traditions, independent philosophical inquiry, and the synthesis of differentiated modes of understanding.
+
+Its scope is not delimited by the methodological prescriptions of a particular historical school.
+
+The terminology of Zenetism follows the structural functions its designations articulate. Historical terminological correspondences can inform comparative inquiry without determining the designations of an independently articulated architecture.
+
+The Principle of Sufficient Reason articulates the relation between potentiality and actuality: what can occur will occur unless a sufficient condition prevents it. The Principle of Structured Manifestation articulates the constraints that actuality introduces into subsequent possibility.
+
+The significance of these designations concerns their defined functions and their relations within the architecture.
+
+Philosophical inquiry remains receptive to antecedent discernments and subsequent discoveries. Such receptivity remains compatible with independent philosophical determination, terminological sovereignty, and the origination of distinct structural relations.
+
 ---
 
 ## 8. Philosophical Inquiry and Systematic Articulation
