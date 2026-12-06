@@ -19,6 +19,8 @@ Perception of the physical may come first in sequence, since embodied inquiry op
 
 Conversely, the discernment of a structural relation may precede the empirical identification of its physical manifestations.
 
+Metaphysical, structural, and spiritual discernment can inform the recognition of patterns, relations, and mechanisms that might otherwise remain unrecognized through physical observation. The historical development of scientific psychology exemplifies this relation: philosophical inquiry into the nature of mind preceded and informed its subsequent articulation as an empirical discipline alongside experimental physiology. Empirical investigation of mental phenomena extends the inquiry into their embodied conditions. The philosophical requisites of that inquiry remain distinguishable from its physical subject matter.
+
 Physics and metaphysics are compatible modes of inquiry. Their compatibility neither requires methodological identity nor reduces one discipline to the explanatory scope of the other.
 
 ---
