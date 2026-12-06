@@ -524,7 +524,7 @@ Its scope is not delimited by the methodological prescriptions of a particular h
 
 The terminology of Zenetism follows the structural functions its designations articulate. Historical terminological correspondences can inform comparative inquiry without determining the designations of an independently articulated architecture.
 
-The Principle of Sufficient Reason articulates the relation between potentiality and actuality: what can occur will occur unless a sufficient condition prevents it. The Principle of Structured Manifestation articulates the constraints that actuality introduces into subsequent possibility.
+The Principle of Sufficient Reason and the Principle of Structured Manifestation name the distinct structural functions articulated in §3.4: the relation between potentiality and actuality, and the constraints actuality introduces into subsequent possibility, respectively.
 
 The significance of these designations concerns their defined functions and their relations within the architecture.
 
