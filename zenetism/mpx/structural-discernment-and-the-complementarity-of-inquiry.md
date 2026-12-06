@@ -349,6 +349,12 @@ Zenon exceeds the awareness spectrum altogether.
 
 Empirical science in its present methodological form examines awareness through its expressions at L₁ / IL₁ — the embodied register of Soma / Biosa and Malara / Mania.
 
+The register of an investigation remains distinct from the register of the structural relations it may disclose. Quantum mechanics examines physical phenomena through embodied inquiry. Whether particular relations discerned through quantum mechanics extend beyond physical manifestation remains open.
+
+Structural Physics proposes the quantum vacuum, zero-point field, and Planck-scale quantities as physical comparison objects for Aion, with their physical definitions retained (`SP01-structural-physics-foundations.md` §§2, 6). Aionic qualities can find expression at distinct scales. A phenomenon expressing those qualities within physical reality remains distinguishable from Aion as the structural root. The physical correspondence concerns the relation discerned at the relevant scale; it does not establish an identity between the physical phenomenon and the metaphysical principle.
+
+The possibility of discerning structural relations through physical investigation therefore remains compatible with the distinction between physical and nonphysical actuality.
+
 The structural relations expressed within embodiment extend beyond the particular physiological conditions through which they become empirically accessible.
 
 The differentiated dispositions of cognitive types provide a domain in which these structural relations become discernible. Cognition oriented toward spiritual and metaphysical apprehension, cognition oriented toward religious and relational experience, and cognition primarily oriented toward physical investigation disclose distinct modes of engagement with reality.
