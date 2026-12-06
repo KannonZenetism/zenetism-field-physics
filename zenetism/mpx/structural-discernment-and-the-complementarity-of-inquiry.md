@@ -393,6 +393,68 @@ Its account is not exhausted by a distinction between two substances. The lattic
 
 The structural distinction between registers and the possibility of lawful relation among them are complementary determinations.
 
+### 6.1 Mind, Manifestation, and Apprehension Across Registers
+
+Mind and matter are not fundamentally disconnected within the Zenetist architecture. Mind is present within the embodied register and finds expression through its corporeal interface. The brain participates in that expression without constituting the mind expressed through it.
+
+The Soul / Mind dyad is operative throughout L₄–L₁ and IL₄–IL₁. Prior to this differentiation, the potential for the distinct functions is latent; essence does not contain an already bifurcated Soul / Mind pair. Mind is therefore neither fundamentally disconnected from essence nor confined to corporeal manifestation.
+
+Physicality constitutes the terminal register of emanative procession, within which the structural requisites of embodiment reach corporeal expression.
+
+An abstract idea provides a blueprint that can prefigure a physical construction. The idea does not become the construction. Ideational actuality and physical actuality remain distinct even when the latter proceeds in correspondence with the former.
+
+Reciprocal relations are likewise discernible through embodied experience. Physiological signals associated with bodily injury reach the brain, through which the mind of the particular being apprehends pain.
+
+The transmission of physiological signals, the experience of pain, and the wider consequences of that experience for the individuated being constitute distinct relations.
+
+Individuation first becomes operative at L₃ / IL₃ during emanatory motion toward embodiment. The locus of an individuated being during Acclivous Centropy or Declivous Entropy is a distinct consideration.
+
+The experience of a particular incarnation participates in the expression-continuity of its corresponding Deep Self-Axis or Inverse Deep Self-Axis. The degree and manner in which a particular experience affects that continuity require examination in relation to the entirety of its expression-loci.
+
+The Deep Self-Axis gathers experiential content through centropic integration. The Inverse Deep Self-Axis carries its expression-loci through fragmented simultaneity and inverse continuity. These relations preserve their distinct structural functions.
+
+The experience of a particular incarnation does not require direct alteration of an archetypal Form to become intelligible within the wider architecture.
+
+Membranes constitute relational conditions through which resonance, apprehension, permeability, and lawful passage become operative. They are neither physical partitions nor additional hypostatic layers.
+
+Apprehension across registers remains distinct from direct contact with or inhabitance of those registers. A being can discern structural relations belonging to another register without occupying that register or directly apprehending the entirety of its operations.
+
+Centropic and entropic essences carry distinct orientations throughout their respective arcs.
+
+Centropic orientation remains Aion-facing. Its emanatory expression proceeds through overflow, while a centropically oriented being can apprehend the structural requisites preceding its particular expression in the emanation sequence.
+
+The differentiated capacity for apprehension across bands contributes to the explanation of distinct modes of structural cognition among embodied beings.
+
+Entropic orientation faces away from Aion. Nekron (Entropy Itself) articulates fragmentary drive rather than centropic overflow. This orientation does not entail the absence of reception; entropic apprehension carries distortion through the conditions of its orientation.
+
+Through Distal Apprehension, entropic beings can discern aspects of centropic expression without participating in its originating interiority. The inverse architect can apprehend pattern and organize fragmentary operations without requiring the generative coherence characteristic of centropic articulation.
+
+Apprehension across the bifurcal distinction remains distinct from essential orientation. Apprehension of another register is distinct from inhabitance of that register.
+
+Communication between registers is therefore intelligible through structural apprehension, resonance, and membrane-mediated relations rather than through a presumption of unrestricted direct contact.
+
+An exclusively physical method examines the embodied expressions of these relations. The structural requisites of a metaphysical transition remain a distinct subject of inquiry.
+
+Whether scientific investigation can eventually develop methods through which presently metaphysical relations receive physical explanation remains open. Such development would require receptivity to metaphysical discernment and examination of the limitations of existing investigative faculties and methods.
+
+Physical investigation can disclose structural correspondences and inform metaphysical understanding. Metaphysical discernment can likewise clarify relations that subsequently receive physical articulation.
+
+The significance of metaphysical inquiry concerns both the understanding it affords and the further discoveries it makes possible. Its explanatory capacity does not depend upon the physical actualization or empirical determination of every relation discerned.
+
+### 6.2 Exceptional Cross-arc Contact — Held Open
+
+The Non-contact Principle articulates the established distinction between centropic and inverse hypostatic registers. Within the established architecture, direct cross-arc encounter occurs only at the L₁ / IL₁ embodied meeting point. Distal Apprehension and mediated structural relations account for reception across the bifurcal distinction while preserving the distinction between apprehension and inhabitance.
+
+The question of whether an exceptional structural limit-condition could permit direct contact or passage between non-embodied registers of distinct arcs remains held open. This inquiry concerns the possible structural admissibility of such a condition, its requisites, and its actualization. No particular mechanism or instance of exceptional passage is established.
+
+The possibility is considered highly unlikely within the present articulation of the architecture. Limit-case universes provide a conceptual parallel for examining exceptional structural configurations without presuming their admissibility or actualization.
+
+The Principle of Sufficient Reason and the Principle of Structured Manifestation remain pertinent to this inquiry. What can occur will occur unless a sufficient condition prevents it. Infinite potential is distinct from the structural admissibility of every conceivable configuration.
+
+Exceptional contact, should its structural admissibility become discernible, would remain distinct from essential conversion or fusion. Essential identity and orientation remain invariant throughout changes in expression. Such changes articulate the nature of the essence rather than constitute a conversion into another essence.
+
+The Non-contact Principle retains its established operative standing. The exceptional limit-condition remains a question for further discernment.
+
 ---
 
 ## 7. Accommodation Without Epistemological Finality
