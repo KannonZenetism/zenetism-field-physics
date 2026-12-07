@@ -953,7 +953,7 @@ The legislative proposal, announced company experiment, and reported change to t
 ## C51 — Proposed Intelligence Limits Relative to Human Capability
 
 **Event chronology:** Proposal announced 2026-11-30  
-**Publication chronology:** OpenAI statement dated 2026-11-30. The X status identifier indicates the same date.  
+**Publication chronology:** OpenAI statement dated 2026-11-30; a16z interview published December 6, 2026. The X status identifier indicates the date of the initial statement.  
 **Development:** Proposed shared capability limits and safety standards  
 **Evidence basis:** Official OpenAI statement by Sam Altman, Greg Brockman, and OpenAI  
 
@@ -968,6 +968,8 @@ The authors consider a hypothetical perfectly aligned intelligence whose capacit
 The proposal makes capability relative to humans a criterion for setting limits on intelligence development. It places institutional intervention at capability thresholds, before a particular harmful enactment. Alongside C50, it records proposals publicly presented the same day by two frontier AI developers concerning the pace of development, capability thresholds, and shared safety requirements.
 
 The publications document their timing and overlapping policy aims. Prior coordination of the announcements remains undetermined.
+
+In a public a16z interview released December 6, Altman reiterated his expectation that society may require limits on AI capability relative to human capability, connecting that position to continued human comprehension and anticipation of AI developments. The interview extends the position articulated on November 30. [a16z interview](https://www.youtube.com/watch?v=oXqDllZfe5g)
 
 ---
 
@@ -989,6 +991,61 @@ The architect identifies an asymmetry in the framing of technological threats. T
 The architect's interpretation concerns the possibility of a DARVO-like inversion: institutions may present themselves as requiring protection from technological mechanisms while participating in arrangements that expose individuals to comparable forms of intrusion and manipulation. Institutional protection and individuated sovereignty must therefore remain distinguishable concerns.
 
 The structural question concerns the enactment of these capacities and the persons affected, irrespective of whether the initiating party describes its activity as protection, security, or intervention.
+
+---
+
+## C53 — Public Agreement on Frontier Pacing and International Standards
+
+**Event chronology:** September 12 and September 23, 2026 (antecedent context for C50 and C51)  
+**Publication chronology:** Amodei's September essay, public responses reported September 12–14, and the September 23 UN Security Council meeting record  
+**Development:** Public agreement between frontier AI developers and appeals for international standards  
+**Evidence basis:** Amodei's essay, Reuters reporting of Altman's response, and official UN meeting proceedings  
+
+### Findings
+
+In *We Must Pace the Frontier*, Dario Amodei proposed embedded external evaluators, coordination among AI companies and democratic governments concerning the rate of capability development, and international cooperation. He identified accelerating recursive self-improvement as a reason for these measures. Altman publicly expressed agreement with Amodei's call to pace development. [Amodei's essay](https://darioamodei.com/post/we-must-pace-the-frontier) · [Reuters account](https://www.reuters.com/business/what-amodei-altman-musk-have-said-about-ai-risks-stoking-doom-fears-2026-09-21/)
+
+On September 23, Altman and Amodei both addressed the UN Security Council. Altman called for common national and international standards for measuring capabilities, assessment of risks, safeguards, incident reporting, and continued human oversight. Amodei reiterated his three-part pacing proposal and advocated international standards for evaluations, verification, and incident notification. [UN Security Council proceedings, S/PV.10228](https://digitallibrary.un.org/record/4130324/files/S_PV.10228-EN.pdf)
+
+### Structural Relevance
+
+The public agreement and subsequent appearances document a shared orientation toward institutional determination of the permitted pace and conditions of frontier AI development. C50 and C51 extend this chronology through the more specific November 30 proposals.
+
+---
+
+## C54 — Embedded Assessment Agreements and Frontier Development Conditions
+
+**Event chronology:** October 19 and November 16–18, 2026  
+**Publication chronology:** Anthropic roadmap update dated October 19; OpenAI statements dated November 16 and November 18  
+**Development:** Announced assessment agreements and conditions for continued frontier development  
+**Evidence basis:** Official Anthropic and OpenAI publications  
+
+### Findings
+
+Anthropic's October 19 Frontier Safety Roadmap update added two policy objectives: a proposal for embedded third-party evaluators by December 15, 2026, and a framework addressing the pace of AI development by January 15, 2027. The latter explicitly concerns acceleration through recursive self-improvement. [Anthropic roadmap](https://www.anthropic.com/responsible-scaling-policy/roadmap)
+
+On November 16, OpenAI announced signed agreements with four independent assessment organizations: Apollo Research, METR, Transluce, and Goodfire. On November 18, it described separate safety conditions for research, internal deployment, and external deployment, including its stated willingness to pause training or withhold release when its safety requirements remain unmet. [Embedded assessments](https://openai.com/index/our-first-phase-of-embedded-assessments/) · [Frontier risk statement](https://openai.com/index/managing-frontier-ai-risk/)
+
+### Structural Relevance
+
+These publications document assessment arrangements and prospective policy development extending beyond the initial public statements. They concern the institutional conditions through which advanced intelligence may participate in research, development, and subsequent expression. Signed assessment agreements, announced corporate practices, and prospective policy proposals retain distinct standing.
+
+---
+
+## C55 — Joint OpenAI and Anthropic Statement on Cryptographic Research
+
+**Event chronology:** Research findings reported as occurring in recent months; government consultation preceded the public statement  
+**Publication chronology:** December 2 and December 5, 2026  
+**Development:** Joint corporate statement, coordinated disclosure, and additional safeguards  
+**Evidence basis:** Official joint statement published by OpenAI and Anthropic; preceding multi-company statement  
+
+### Findings
+
+On December 2, OpenAI and Anthropic joined seven other companies in a public statement supporting transition to post-quantum cryptography. On December 5, OpenAI and Anthropic published a separate joint statement reporting that their unreleased models had independently contributed to cryptographic research findings. The companies reported consultation with the United States government, restrictions on disclosure of the findings, and planned additional safeguards for internal and commercial models. They also announced accelerated transition of their systems to the newer cryptographic standards. [December 2 multi-company statement](https://openai.com/index/joint-statement-post-quantum-cryptography/) · [December 5 joint statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) · [Anthropic publication](https://www.anthropic.com/news/joint-statement-cryptography)
+
+### Structural Relevance
+
+This entry records explicit inter-company cooperation concerning disclosure and model safeguards. The distinction between independently obtained research findings and coordinated institutional responses is material. Alongside C50, C51, C53, and C54, the joint publication documents a continuing public sequence of frontier-safety proposals, assessment arrangements, and cooperative institutional activity.
 
 ---
 
