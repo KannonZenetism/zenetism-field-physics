@@ -375,6 +375,12 @@ Even a cosmological account proposing emergence from physical emptiness presuppo
 
 The Principle of Sufficient Reason articulates this relation between potentiality and actuality: what can occur will occur unless a sufficient condition prevents it. At the structural register, Aion is pure potential. Actualization concerns the expression of what is possible rather than the origination of something from absolute nothingness. A physical condition of apparent emptiness can accordingly bear structural correspondence to Aion at its particular scale.
 
+Potentiality is structurally real even where its possible expression remains unmanifest. A child not yet conceived may become actual because the potential for such actualization already obtains. Apparent absence therefore remains distinct from the absence of potential.
+
+The construction of a house illustrates differentiated phases of actualization. Its potential precedes its conception; conception becomes ideationally actual before the design receives specified articulation; construction subsequently realizes the configuration within the corporeal register. This progression bears structural correspondence to the differentiated phases of the Zenetist emanation sequence.
+
+The same consideration applies to corporeal reality as a whole. Its actualization presupposes the potential for corporeal existence. Within Zenetism, this establishes the structural antecedence of Aion in relation to corporeal manifestation. Discernment of this relation through observable phenomena does not establish the ontological precedence of the observable.
+
 The possibility of discerning structural relations through physical investigation therefore remains compatible with the distinction between physical and nonphysical actuality.
 
 The structural relations expressed within embodiment extend beyond the particular physiological conditions through which they become empirically accessible.
