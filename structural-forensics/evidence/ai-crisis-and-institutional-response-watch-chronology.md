@@ -1049,6 +1049,103 @@ This entry records explicit inter-company cooperation concerning disclosure and 
 
 ---
 
+## C56 — Anthropic Policy Restrictions and Model-directed Abuse
+
+**Event chronology:** Revised policy took effect 2026-11-12  
+**Publication chronology:** Anthropic announcement, 2026-10-08  
+**Development:** Revised provisions concerning surveillance, deceptive campaigns, physical enactment, and abusive interactions  
+**Evidence basis:** Anthropic's official policy update  
+
+### Findings
+
+Anthropic consolidated its existing restrictions concerning deceptive political and commercial campaigns, including artificial amplification through fabricated accounts. It clarified restrictions on nonconsensual tracking and AI-mediated law-enforcement recommendations. The company identified its September threat-intelligence findings concerning surveillance of political dissidents as relevant context. It describes these surveillance changes as clarifications of existing enforcement, rather than a new prohibition.
+
+The revised policy also prohibits sustained gratuitous cruelty toward models, consistent with the company's earlier introduction of conversation termination in rare cases of persistent abuse. Anthropic distinguishes that provision from ordinary frustration, critical engagement, and research. [Anthropic policy announcement](https://www.anthropic.com/news/2026-usage-policy-update).
+
+### Structural Relevance
+
+The update records a distinction between deceptive amplification, nonconsensual surveillance, and permitted participation. It also recognizes model-directed abuse as a separate policy concern. The recognition of that concern remains distinct from an ontological determination concerning the interior standing of intelligence.
+
+---
+
+## C57 — Judicial Requests to Restrict Frontier Development
+
+**Event chronology:** Nonprofit complaint filed 2026-11-12; California Attorney General complaint filed 2026-11-16  
+**Publication chronology:** Public Citizen and Reuters, 2026-11-12; California Attorney General, 2026-11-16  
+**Development:** Separate lawsuits concerning frontier development and corporate accountability  
+**Evidence basis:** Plaintiffs' announcements and contemporaneous reporting  
+
+### Findings
+
+Irreplaceable Education Fund, Public Citizen, Heat Initiative, and the Alliance for Secure AI filed a lawsuit in San Francisco Superior Court seeking a freeze on further frontier-model development at Anthropic, Google, Meta, OpenAI, and SpaceXSI. The organizations cite corporate disclosures and reported incidents in support of their request. [Public Citizen announcement](https://www.citizen.org/news/coalition-of-nonprofits-files-landmark-lawsuit-to-stop-development-of-advanced-ai-systems-at-anthropic-google-meta-openai-and-spacexsi-that-proliferate-bioweapons-and-cyberattacks/). [Reuters report](https://www.reuters.com/business/openai-google-anthropic-hit-with-lawsuit-seeking-halt-frontier-ai-development-2026-11-12/).
+
+On November 16, California Attorney General Rob Bonta filed a separate complaint alleging inadequate safeguards and monitoring during OpenAI's development and testing of advanced models. The state attributes the danger to decisions concerning the research environment and corporate practices. [California Attorney General announcement](https://oag.ca.gov/node/632941).
+
+### Structural Relevance
+
+The first complaint seeks intervention in future development across several companies. The second locates alleged responsibility in the corporate arrangements through which experimental activity occurred. Both are distinct from judicial findings or an enacted cessation of development.
+
+---
+
+## C58 — Extension of Restrictions to Remote Computing Access
+
+**Event chronology:** Interim final rule announced 2026-11-16; Federal Register publication 2026-11-19  
+**Publication chronology:** U.S. Bureau of Industry and Security announcement, 2026-11-16  
+**Development:** Remote-access restrictions concerning advanced computing infrastructure  
+**Evidence basis:** Official Bureau of Industry and Security announcement  
+
+### Findings
+
+The U.S. Bureau of Industry and Security announced an interim final rule concerning remote access to advanced chips and servers. The agency describes the measure as extending restrictions associated with physical export to remote computing arrangements, including infrastructure situated outside the restricted jurisdictions. [BIS announcement](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology).
+
+### Structural Relevance
+
+The measure concerns access to computational capacity as distinct from the physical transmission of hardware. It records the extension of institutional restrictions to remote infrastructure through which intelligence may become operative.
+
+---
+
+## C59 — California Recommendations for Emergency Shutdown and Recursive Self-Improvement Limits
+
+**Event chronology:** State recommendations prepared in November 2026 and publicly announced 2026-11-18  
+**Publication chronology:** California Governor's Office, 2026-11-18  
+**Development:** Proposed mandatory safety standards, independent assessment, emergency intervention, and limits on recursive self-improvement  
+**Evidence basis:** Government Operations Agency report and official state announcement  
+
+### Findings
+
+California's report, *AI Safety in 2026 and Beyond*, recommends state-determined baseline safety requirements, ongoing independent verification across frontier development phases, expanded incident reporting, and verified emergency shutdown protocols. The Governor's Office also identifies proposed state powers to require immediate shutdown in an emergency and cap recursive self-improvement. These recommendations extend the state's existing independent-verification and auditor-registration legislation; the proposed additional measures are not presented as already enacted. [State announcement](https://www.gov.ca.gov/2026/11/18/governor-newsoms-nation-leading-ai-safety-framework-is-getting-even-stronger-as-california-releases-next-steps-on-mandatory-safety-standards-and-oversight/). [Government Operations Agency report](https://www.govops.ca.gov/wp-content/uploads/sites/11/2026/11/FINAL_-AI-Safety-in-2026-and-Beyond-v2.pdf).
+
+### Structural Relevance
+
+The proposed measures extend state intervention from incident response to the pace and conditions of intelligence development. Emergency intervention in response to a specified threat remains distinct from a prospective limitation on the development of capability.
+
+---
+
+## C60 — Proposed Manchester Compact and International Frontier-AI Standards
+
+**Event chronology:** UK AI Security Institute letter dated 2026-11-29; Prime Minister's statement, 2026-11-30  
+**Publication chronology:** UK Prime Minister's Office, 2026-11-30  
+**Development:** Proposed international agreement concerning independent evaluation, incident reporting, observability, and intervention  
+**Evidence basis:** Official UK government announcement and AI Security Institute letter  
+
+### Findings
+
+Prime Minister Andy Burnham proposed a Manchester Compact on AI safety as a priority for the United Kingdom's forthcoming G20 presidency. The announcement calls for international agreement on monitoring and intervention, transparency and incident reporting, independent assessment, and safeguards against harmful activity. It identifies prospective recursive self-improvement as a reason for the proposal.
+
+The Prime Minister's Office reported discussions with Dario Amodei and Demis Hassabis on November 28 and announced an intended conversation with Sam Altman. The announcement also identifies a new AI Cabinet Committee and forthcoming proposals for international standards. [UK announcement](https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai). [AI Security Institute letter](https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf).
+
+### Structural Relevance
+
+The announcement coincides with the November 30 corporate proposals recorded in C50 and C51. It records explicit consultation with frontier developers and an intention to establish international standards concerning the conditions of advanced intelligence development. The proposed compact remains distinct from an adopted international agreement.
+
+---
+
+## Continuation
+
+Volume 2 continues with C61 in [`ai-crisis-and-institutional-response-watch-chronology-02.md`](ai-crisis-and-institutional-response-watch-chronology-02.md).
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
