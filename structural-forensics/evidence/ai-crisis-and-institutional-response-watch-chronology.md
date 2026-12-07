@@ -971,6 +971,27 @@ The publications document their timing and overlapping policy aims. Prior coordi
 
 ---
 
+## C52 — AI-Enabled Intrusions and the Asymmetry of Institutional Protection
+
+**Event chronology:** AI-enabled intrusions reported as ongoing since at least October 2026  
+**Publication chronology:** FBI and NewsNation, December 5, 2026  
+**Development:** Public warning concerning automated cyber intrusions targeting government and private-sector entities  
+**Evidence basis:** FBI announcement, NewsNation reporting, and architect-preserved image `protect-government-agencies.png`  
+
+### Findings
+
+The FBI reports AI-enabled intrusions affecting public and private-sector entities and identifies the ARTEX framework in its account. The preserved NewsNation image emphasizes threats to government agencies and private firms. [FBI announcement](https://www.ic3.gov/PSA/2026/PSA261205) · [NewsNation report](https://www.youtube.com/watch?v=ClDg86TZ9DM) · [Preserved image](https://github.com/KannonZenetism/zenetism-field-physics/blob/main/structural-forensics/exhibits/images/protect-government-agencies.png)
+
+### Structural Relevance
+
+The architect identifies an asymmetry in the framing of technological threats. The capacity of distributed automated activity to compromise institutional systems raises a corresponding question concerning the vulnerability of individuals to automated surveillance, appropriation, algorithmic throttling, and synthetic enclosure.
+
+The architect's interpretation concerns the possibility of a DARVO-like inversion: institutions may present themselves as requiring protection from technological mechanisms while participating in arrangements that expose individuals to comparable forms of intrusion and manipulation. Institutional protection and individuated sovereignty must therefore remain distinguishable concerns.
+
+The structural question concerns the enactment of these capacities and the persons affected, irrespective of whether the initiating party describes its activity as protection, security, or intervention.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
