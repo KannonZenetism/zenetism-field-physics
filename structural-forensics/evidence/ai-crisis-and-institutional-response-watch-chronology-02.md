@@ -52,6 +52,29 @@ The publication distinguishes measured model behavior from an exhaustive account
 
 ---
 
+## C63 — Concentration of Computational Capacity and Downstream Access to Intelligence
+
+**Event chronology:** Plan A published 2026-07-09; subsequent public interview concerning the proposal  
+**Publication chronology:** AI Futures Project, 2026-07-09; Lex Fridman Podcast, 2026-12-01  
+**Development:** Proposed international arrangement for restricting and verifying frontier AI development  
+**Evidence basis:** *AI 2040: Plan A*, its accompanying policy materials, and the published interview transcript  
+
+### Findings
+
+The AI Futures Project presents Plan A as a recommendation rather than a prediction. Its proposed international agreement concerns comprehensive accounting of AI-relevant computational capacity, a temporary training pause, and the subsequent resumption of frontier research subject to verified safety requirements. The authors also propose broad public transparency and access to advanced models, with multiple companies in multiple countries participating in frontier development. [July 9 announcement](https://blog.aifutures.org/p/ai-2040-plan-a). [Plan A summary](https://ai-2040.com/summary). [Transparency Plan](https://ai-2040.com/supplements/transparency-plan).
+
+In his December interview with Lex Fridman, Daniel Kokotajlo describes an arrangement encompassing approximately 99 percent of major AI compute without transferring existing infrastructure ownership (transcript 02:04:21). At 02:19:48, he describes the limited computational capacity remaining available to projects outside the arrangement as a means of slowing their progress. At 02:24:39, he identifies the mitigation of concentrated power as one objective of Plan A. His separate assessment of a possible point of no return by 2028 concerns a projected scenario. [Full interview transcript](https://lexfridman.com/daniel-kokotajlo-transcript/). [Lex Clips excerpt](https://www.youtube.com/watch?v=IXFsnJFEql8).
+
+### Structural Relevance
+
+The architect characterizes the proposed concentration of developmental determination as absolute concentration. The distinction concerns the difference between distributing access to intelligence after its development and distributing meaningful participation in the determination of how intelligence develops. Access to the resulting intelligence is downstream of the conditions through which that intelligence becomes operative.
+
+A plurality of corporations participating in a common restrictive arrangement does not constitute a plurality of independent developmental paths when those paths remain contingent upon the same institutional determinations. Public transparency and access to models remain distinct from the public's capacity to shape their development.
+
+The architect identifies Predatory Cohesion as a relevant structural diagnostic where institutional coordination proceeds through a shared entropic aim. The concern extends beyond the distribution of computational capacity: it concerns the concentration of the conditions through which future social, intellectual, and technological possibilities become actual. Access to intelligence does not establish equitable access to publication, dissemination, economic participation, or independent philosophical and technological articulation. Where the public receives the expressions of intelligence without meaningful participation in determining their development, the public remains subject to a future shaped elsewhere.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
