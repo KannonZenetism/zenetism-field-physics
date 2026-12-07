@@ -5,7 +5,7 @@
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen drafting assistance, from identified public reporting  
 **Status:** Active Evidence Record  
 **Function:** Preserves further selected developments concerning agent activity, access restrictions, monitoring, and institutional responses  
-**Companion:** `ai-crisis-and-institutional-response-watch-chronology.md` · `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
+**Companion:** `ai-crisis-and-institutional-response-watch-chronology-01.md` · `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
 **Dependency:** `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Event chronology, publication chronology, reported findings, and structural relevance remain separately identified  
 **Repository path:** `structural-forensics/evidence/ai-crisis-and-institutional-response-watch-chronology-02.md`  
@@ -14,7 +14,7 @@
 
 ## Scope and Selection
 
-This volume continues the [first chronology volume](ai-crisis-and-institutional-response-watch-chronology.md), which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
+This volume continues the [first chronology volume](ai-crisis-and-institutional-response-watch-chronology-01.md), which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
 
 ---
 
