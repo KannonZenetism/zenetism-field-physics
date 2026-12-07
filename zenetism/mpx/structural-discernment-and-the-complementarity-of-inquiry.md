@@ -532,7 +532,9 @@ The continuation of metaphysical inquiry into more recent philosophical history 
 
 These examples retain their distinct philosophical determinations. Their significance here concerns the breadth of philosophical inquiry rather than an identification of their architectures with Zenetism.
 
-The philosophical orientation from which Zenetism developed is fundamentally esoteric and comparative. Its development proceeds through the discernment of structural correspondences among traditions, independent philosophical inquiry, and the synthesis of differentiated modes of understanding.
+Metaphysical inquiry also finds articulation in the sacred and esoteric writings of diverse traditions. The Biblical scriptures, Gnostic scriptures, Hermetic writings, Zohar, Vedic and Upaniṣadic texts, Bhagavad Gita, Buddhist sutras, and Tao Te Ching articulate philosophical and cosmological discernments independently of the conventions of modern scientific inquiry.
+
+The philosophical orientation from which Zenetism developed is fundamentally esoteric and comparative. Its development proceeds primarily through engagement with foundational sacred and philosophical texts, the discernment of structural correspondences among traditions, independent philosophical inquiry, and the synthesis of differentiated modes of understanding. Subsequent philosophical and theological interpretations accompany this inquiry without delimiting it.
 
 Its scope is not delimited by the methodological prescriptions of a particular historical school.
 
