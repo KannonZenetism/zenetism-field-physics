@@ -77,6 +77,14 @@ Death does not create the entropic trajectory; it resumes it in reverse, as a de
 
 * **Task:** They confront the IL (Inverse) principles ("Harrowing of Hell," facing **Ereshkigal (IL₄ (IDL: Nyxea))**) to re-anchor Centropic law within the Embodied node. This is a **Structural Intervention**, not a post-death sorting.
 
+### Note on the Spirits in Prison
+
+The proclamation to the "spirits in prison" (1 Peter 3:19) admits a Function 1 Underworld reading. The prison corresponds to embodiment experienced as confinement, and the spirits addressed correspond to embodied beings rather than souls inhabiting the inverse hypostatic layers.
+
+The scriptural descriptions of beings as dead through trespasses and sins (Ephesians 2:1) and of Spirit as life-giving (2 Corinthians 3:6) illuminate this correspondence. The Christic proclamation through Jesus articulates Theonic intervention within the embodied register, through which centropic law becomes discernible to those inhabiting it.
+
+This reading concerns the Harrowing as an embodied intervention rather than a post-mortem visitation to the inverse hypostatic strata.
+
 ### 2. The Greek Hades (Function 2: Declivous Entropic Procession)
 
 * **Focus:** A distorted map of the Declivous Entropic path.
