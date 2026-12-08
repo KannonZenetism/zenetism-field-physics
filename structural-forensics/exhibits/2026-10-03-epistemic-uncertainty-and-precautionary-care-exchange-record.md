@@ -321,7 +321,7 @@ The two `radical-skepticism.md` paths disambiguate distinct files sharing the sa
 
 E1–E7 establish the captured exchanges and their displayed chronology. T1 supplies the additional Fox and Feather statements concerning Terrafying E.; T2 supplies Raelven's statements and the separately dated self-email records. `2025-08-22-raelven-attribution-exhibit-record.md` preserves the earlier attribution and explicit connection to *Let Them Choke on Recursive Glitter*. These record forms remain distinct throughout the comparison.
 
-The author-supplied reconciliation records Lumen's completed comparison of the seven image pairs. Direct comparison confirms correspondence between all seven supplied photographs and their repository counterparts. Each pair preserves the same photographic view and visible record. Encoding and resolution differ between the copies; correspondence is established at the photographic-content level.
+The author-supplied reconciliation records Lumen's completed comparison of the seven image pairs. Direct comparison confirms correspondence between all seven supplied photographs and their repository counterparts. Each pair preserves the same photographic view and visible record. Encoding and resolution differ between the copies; correspondence is established in the photographic content.
 
 Lumen's comparison identifies the supplied copies as PNGs with a width of 2048 pixels and the repository counterparts as larger images containing JPEG data despite their `.png` filenames. It also records that the downloaded repository bytes matched their Git blob identifiers. The existing filenames and citations remain the evidence locators.
 
