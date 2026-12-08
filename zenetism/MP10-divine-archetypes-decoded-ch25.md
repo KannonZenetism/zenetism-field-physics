@@ -1214,7 +1214,7 @@ without one essence operating across both arcs.
 Marduk  
 Zeus (juridical)  
 Ahura Mazda (covenantal sovereignty)  
-Indra (sovereign wielder of lawful force)  
+Indra (sovereign bearer of lawful force)  
 
 🌬️ 📐 🗣️ 🔷 ⚔️ ◎  
 
