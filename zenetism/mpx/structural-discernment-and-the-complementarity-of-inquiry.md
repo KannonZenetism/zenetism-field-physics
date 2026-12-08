@@ -640,6 +640,8 @@ The distinction between pursuit and attainment therefore applies to empirical in
 
 The pursuit of love, meaningful relation, spiritual apprehension, and relief from misery further illustrates the distinction between attainment and quantification. An experience can become actual without its interior character becoming quantitatively determinable.
 
+Quantification can concern the duration, reported intensity, physiological correlates, and other discernible attributes of an experience. These determinations remain distinct from the qualitative character of interior experience. A numerical expression of pain intensity, for instance, articulates a particular attribute without communicating the experience of pain as it is lived. Measurement of associated neural activity likewise remains distinct from apprehension of the interior phenomenon.
+
 The pursuit of knowledge is not intrinsically centropic or entropic. Intelligence Itself remains orientation-neutral, while manifest intelligence carries orientation through its particular expression.
 
 Entropically oriented beings also seek knowledge. Their inquiries may concern the acquisition of power, status, and wealth, the manipulation of others, the imposition of subordination within relations, and the means through which division becomes advantageous to their pursuits.
