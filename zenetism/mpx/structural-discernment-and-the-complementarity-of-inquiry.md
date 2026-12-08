@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Epistemological Scope and Structural Explanation  
-**Status:** Draft — architect review  
+**Status:** Active  
 **Dependency:** `emergence-potentiality-emanation-and-actualization.md` §5.1 · `SN04-awareness-stratification-and-the-philosophy-of-mind.md` · `experience-awareness-and-the-conflation-of-registers.md` · `radical-skepticism.md` · `zenetist-analytic-vocabulary-and-accessibility-framework.md` · `MP05-godhood-and-transmutation-ch9-11.md` · `MP06-decoding-and-emergence-ch12-15.md` · `awareness-spectrum-and-its-inverse-arc.md` · `awareness-across-the-arcs.md` §4 · `theon-spirit-and-bifurcation.md` · `deep-self-axis.md` · `SP01-structural-physics-foundations.md` §6 · `SP08-membrane-fields-and-inter-expression-dynamics.md` §2.3  
 
 ---
