@@ -353,6 +353,8 @@ Theonic awareness constitutes a rarefied experiential mode whose native function
 
 The empirical identification of such expressions would contribute to the explanation of awareness within physical reality. It would not establish that physical reality exhausts awareness.
 
+Historical accounts of illumination, pure awareness, and mystical apprehension admit empirical examination. Their recurrence across cultures and historical periods permits qualitative comparison and quantitative analysis of reported expressions. The interior character of these experiences remains distinct from the records through which they become discernible. The explanatory significance of the Zenetist awareness spectrum concerns its capacity to render these experiential phenomena intelligible through differentiated structural relations. Such correspondence does not require the hypostatic registers to become objects of quantitative determination.
+
 The potential for awareness is held in latency within Aion (Plenary Zero). Aion and Khaon (Phase-Structured Infinity) remain bifurcally distinct at L₀. At L₀ (Aion) / L₀ (Khaon), proto-awareness names the pre-hypostatic condition through which awareness and Non-awareness become possible. Awareness becomes hypostatically actual through Theon at L₅, with Non-awareness articulated through Nekron at IL₅ as its inverse counterpart.
 
 The awareness spectrum proceeds through differentiated modes of expression throughout the hypostatic sequence. Native awareness-modes describe the strata; the operative capacities of a soul or essence remain a distinct consideration.
