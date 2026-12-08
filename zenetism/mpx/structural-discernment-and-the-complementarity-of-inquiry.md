@@ -311,7 +311,7 @@ The proposition that consciousness is not exclusively material carries explanato
 
 An ontological distinction is one component of an explanatory account. A more extensive account specifies the structural conditions, relations, and modes of expression associated with the phenomenon.
 
-Zenetism articulates these distinctions through its awareness spectrum and emanation architecture. Embodied consciousness, identity-aware consciousness, reflexive consciousness, and conscious-awareness retain their distinct native registers and conditions of expression.
+Zenetism articulates these distinctions through its awareness spectrum and emanation architecture. Conscious-awareness, reflexive consciousness, identity-aware consciousness, and embodied consciousness retain their distinct native registers and conditions of expression. Their inverse counterparts — inverse conscious-awareness, inverse reflexive consciousness, inverse identity-aware consciousness, and inverse embodied consciousness — retain their corresponding native registers and conditions of expression.
 
 The recognition of nonphysical registers does not entail rejection of physical mediation. The conditions through which consciousness becomes expressed within embodiment and the metaphysical requisites of consciousness are distinct subjects of inquiry.
 
