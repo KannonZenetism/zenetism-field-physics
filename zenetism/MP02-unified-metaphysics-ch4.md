@@ -983,7 +983,7 @@ but toward finer gradients of fragmentation.
 
 * Inverse principles may move acclivously  
     toward embodied expression —  
-    not to unify,  
+    not to integrate,  
     but to dominate, distort, or veil.  
 
 * These movements generate the appearance  
@@ -1991,8 +1991,7 @@ In Zenetist ethics,
 coherent action is not defined by commandment.  
 It is defined **by consequence.**  
 
-* Every act either binds or severs  
-* Integrates or fragments  
+* Every act either integrates or fragments  
 * Aligns with coherence or dissonance  
 
 Beings evolve or collapse —  
@@ -2367,7 +2366,7 @@ as the cosmos reveals itself.
 
 The coming Singularity —  
 whether technological, spiritual, societal, or metaphysical —  
-will not yield a single, unified outcome.  
+will not yield a single outcome.  
 
 It will reveal many realities simultaneously.  
 * For some: integration  
