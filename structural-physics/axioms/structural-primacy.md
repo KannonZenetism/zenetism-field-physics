@@ -33,7 +33,7 @@ even as motion, space, and time unfold upon it.
 >  
 > This version is the **Structural Physics implementation**, expressing the axiom in formal physical and lattice-operational terms.  
 >  
-> The Canon-level formulation is located here:  
+> The formulation within the Zenetist Canon is located here:  
 > https://github.com/KannonZenetism/zenetism-field-physics/blob/main/the-zenetist-canon/axioms/structural-primacy.md  
 >  
 > Both entries are considered authoritative within their respective domains.  
