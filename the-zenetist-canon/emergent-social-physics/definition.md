@@ -1,6 +1,6 @@
 # Emergent Social Physics
 
-**Emergent Social Physics** is the canon-level domain within Zenetism that describes how collective order, value, and coordination arise naturally from coherence, sovereignty, and resonance among beings.
+**Emergent Social Physics** is a domain within the Zenetist Canon that describes how collective order, value, and coordination arise naturally from coherence, sovereignty, and resonance among beings.
 
 This domain does not introduce new axioms or foundational laws.  
 It articulates **downstream consequences** of the six pillar disciplines when coherence is sufficient at scale.
