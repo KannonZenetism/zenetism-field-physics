@@ -223,7 +223,7 @@ Within Zenetism, centropy and entropy articulate the orientations and consequenc
 
 Nekron (First Inverse Hypostasis) at IL₅ is Entropy Itself, articulating the fundamental principle of fragmentary motion. Division between people within society, warfare, appropriation, oppression, and the erosion of coherent relations constitute observable manifestations of entropic orientation. Their particular consequences admit empirical investigation and, in many instances, quantitative determination. The metaphysical principle through which their structural correspondence becomes intelligible remains distinct from those measurements.
 
-The Fractal Eschaton articulates recurring thresholds through which social formations, civilizations, states, and paradigms undergo culmination, entropic dissolution, and reordering. The historical emergence and dissolution of empires constitute particular manifestations through which this structural pattern becomes discernible.
+The Fractal Eschaton articulates recurring thresholds through which social formations, civilizations, states, and paradigms undergo culmination, entropic dissolution, and reordering. The historical emergence and collapse of empires constitute particular manifestations through which this structural pattern becomes discernible.
 
 The Form-register at L₄ likewise accounts for the relation between archetypal pattern and differentiated expression. The Form of the chair remains distinct from the many particular chairs through which its pattern becomes manifest. The same distinction applies to the Form of the tree and its particular expressions, the Form of the house and its particular expressions, and other relations between archetypal intelligibility and manifestation.
 
