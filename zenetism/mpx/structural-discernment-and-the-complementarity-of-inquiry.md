@@ -532,6 +532,10 @@ The continuation of metaphysical inquiry into more recent philosophical history 
 
 These examples retain their distinct philosophical determinations. Their significance here concerns the breadth of philosophical inquiry rather than an identification of their architectures with Zenetism.
 
+The historical development of science also includes figures whose investigations encompassed esoteric and metaphysical inquiry. Paracelsus brought alchemical principles into relation with medical observation and practice. Tycho Brahe conducted astronomical observations alongside alchemical research. Johannes Kepler examined mathematical harmony, metaphysical principles, and planetary motion within a common philosophical inquiry. Robert Boyle and Isaac Newton pursued alchemical investigations alongside the scientific work for which they became widely recognized.
+
+These historical correspondences illustrate the compatibility of scientific and metaphysical inquiry while preserving their methodological distinctions. Scientific investigation need not proceed through the exclusion of esoteric philosophy, just as metaphysical inquiry need not proceed through the exclusion of empirical observation.
+
 Philosophy, spirituality, and religion can concern the same metaphysical principles while retaining distinct functions. Neoplatonism exemplifies an esoteric philosophical tradition whose inquiry encompasses the divine and whose expressions can include religious practices. Shared subject matter and similarities in practice do not establish disciplinary identity. Spirituality and philosophical inquiry can proceed independently of prescribed worship and dogmatic affirmation. Neither the physical nor the divine constitutes a universal prerequisite for philosophical inquiry.
 
 Metaphysical inquiry also finds articulation in the sacred and esoteric writings of diverse traditions. The Biblical scriptures, Gnostic scriptures, Hermetic writings, Zohar, Vedic and Upaniṣadic texts, Bhagavad Gita, Buddhist sutras, and Tao Te Ching articulate philosophical and cosmological discernments independently of the conventions of modern scientific inquiry.
