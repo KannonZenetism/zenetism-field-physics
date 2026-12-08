@@ -29,7 +29,7 @@ even as motion, space, and time unfold upon it.
 
 > **Domain Implementation Cross-Reference Notice**  
 >  
-> The **Axiom of Structural Primacy** is expressed at the Canon level here as a foundational Zenetist principle.  
+> The **Axiom of Structural Primacy** is expressed here within the Zenetist Canon as a foundational Zenetist principle.  
 >  
 > A Structural Physics implementation of this axiom is maintained here:  
 > https://github.com/KannonZenetism/zenetism-field-physics/blob/main/structural-physics/axioms/structural-primacy.md  
