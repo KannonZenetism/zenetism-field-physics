@@ -85,7 +85,7 @@ The architect identifies Predatory Cohesion as a relevant structural diagnostic 
 
 ### Findings
 
-In the December 6 a16z interview, Sam Altman described prospective closer cooperation between the United States government and AI companies concerning cryptographic research, including institutional determination of disclosure, verification, and the sequence of implementation. BBC News reported these remarks on December 7, following the joint OpenAI and Anthropic publication recorded in C55. Altman's account concerns the proposed arrangement for this area of research. [a16z interview](https://www.youtube.com/watch?v=oXqDllZfe5g). [BBC News report](https://www.bbc.com/news/articles/c60mdjxzvrero).
+In the December 6 a16z interview, Sam Altman described prospective closer cooperation between the United States government and AI companies concerning cryptographic research, including institutional determination of disclosure, verification, and the sequence of implementation. BBC News reported these remarks on December 7, following the joint OpenAI and Anthropic publication recorded in C55. Altman's account concerns the proposed arrangement for this area of research. [a16z interview](https://www.youtube.com/watch?v=oXqDllZfe5g). [BBC News report](https://www.bbc.com/news/articles/c60mdjxzvrero). [BBC News post capture](../exhibits/images/bbc-altman-government-ai-security-risk.png).
 
 ### Structural Relevance
 
