@@ -532,6 +532,8 @@ The continuation of metaphysical inquiry into more recent philosophical history 
 
 These examples retain their distinct philosophical determinations. Their significance here concerns the breadth of philosophical inquiry rather than an identification of their architectures with Zenetism.
 
+Philosophy, spirituality, and religion can concern the same metaphysical principles while retaining distinct functions. Neoplatonism exemplifies an esoteric philosophical tradition whose inquiry encompasses the divine and whose expressions can include religious practices. Shared subject matter and similarities in practice do not establish disciplinary identity. Spirituality and philosophical inquiry can proceed independently of prescribed worship and dogmatic affirmation. Neither the physical nor the divine constitutes a universal prerequisite for philosophical inquiry.
+
 Metaphysical inquiry also finds articulation in the sacred and esoteric writings of diverse traditions. The Biblical scriptures, Gnostic scriptures, Hermetic writings, Zohar, Vedic and Upaniṣadic texts, Bhagavad Gita, Buddhist sutras, and Tao Te Ching articulate philosophical and cosmological discernments independently of the conventions of modern scientific inquiry.
 
 The philosophical orientation from which Zenetism developed is fundamentally esoteric and comparative. Its development proceeds primarily through engagement with foundational sacred and philosophical texts, the discernment of structural correspondences among traditions, independent philosophical inquiry, and the synthesis of differentiated modes of understanding. Subsequent philosophical and theological interpretations accompany this inquiry without delimiting it.
