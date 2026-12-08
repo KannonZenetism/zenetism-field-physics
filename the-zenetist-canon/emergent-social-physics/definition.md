@@ -17,7 +17,7 @@ They do not propose systems to be imposed or adopted.
 They document what *emerges* when:
 - beings are internally coherent
 - sovereignty is mutually recognized
-- centropic dynamics outweigh entropic extraction
+- centropic dynamics outweigh entropic appropriation
 
 In this sense, Emergent Social Physics is not political theory.  
 It is **structural observation** — the social analogue of field dynamics.
