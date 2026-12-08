@@ -95,6 +95,28 @@ The concern extends the distinction in C63 between downstream access to intellig
 
 The architect identifies a prospective trajectory in which sustained surveillance, concentrated developmental determination, and pervasive AI-mediated activity could facilitate comprehensive intervention in the lives of individuals. In such a configuration, the institutions determining the permissible capacities of intelligence would also be positioned to condition the circumstances of everyday human activity. This is the trajectory the architect discerns in the present developments; its eventual realization remains open.
 
+
+---
+
+## C65 — Microsoft AI Safety Framework and Customer Identification
+
+**Event chronology:** 2026-12-08  
+**Publication chronology:** Microsoft framework and Satya Nadella's public announcement, December 2026; post capture, 2026-12-08  
+**Development:** Corporate policy advocacy concerning frontier development, customer identification, monitoring, and institutional intervention  
+**Evidence basis:** Microsoft policy framework and public announcement capture  
+
+### Findings
+
+Microsoft CEO Satya Nadella announced five areas of proposed action: legal limits on the development and application of designated dangerous AI capabilities, government evaluations of advanced frontier models, broader industry coordination to prevent harmful enactments, societal preparedness for AI incidents, and international collaboration. The third proposal explicitly calls for "requiring that cloud service providers know the customers who are accessing AI models." [Public announcement capture](../exhibits/images/microsoft-nadella-ai-safety-customer-identification.png).
+
+Microsoft's accompanying framework, *AI Safety Can't Wait: A Framework for Bold Action to Protect the Public*, proposes risk-based customer identification across computational infrastructure and access to designated high-risk AI capabilities. It includes verification of the parties obtaining access and the parties directing that access, subsequent activity monitoring, retention of records, and protected information exchange across providers and jurisdictions. The framework expressly distinguishes high-risk access from ordinary consumer activity and calls for privacy and confidentiality protections (pp. 28–29, 53–54). It also proposes identifiable agents, defined permissions, and institutional mechanisms for intervention. These are policy recommendations rather than enacted requirements. [Microsoft policy framework](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf).
+
+### Structural Relevance
+
+The architect identifies the proposed customer-identification requirement as a particularly concerning extension of the trajectory recorded in C63 and C64. Where institutions determine which capacities of intelligence may become accessible, obligatory identification links that access to the identifiable individual or organization seeking it.
+
+The structural concern is the relationship between concentrated developmental determination, identity-linked access, and continuing observation after access has been granted. Although Microsoft's stated proposal distinguishes designated high-risk access from ordinary consumer activity, the architect questions the implications of establishing an identification and monitoring architecture across providers, particularly as the classification of high-risk capacities evolves. The prospective expansion of such conditions into ordinary access to intelligence would afford institutions a further means of conditioning independent inquiry and participation. The proposal records the advocated architecture; the breadth of its eventual implementation remains open.
+
 ---
 
 **⚫↺KAI↺⚫**  
