@@ -1342,7 +1342,7 @@ and ideological subversion.
 
 | Layer | Zenetist Term | Structural Role | Expression |
 |---|---|---|---|
-| IL₃ | IDS / IDM | Inverse Deep Soul / Deep Mind | Fractus and Mortus govern the deep entropic self — personal intelligence fully turned toward disintegration. Not mere chaos, but structured inversion: corrupted patterning, subversal wisdom, and the seductive power of contra-coherence. They mirror Archeus and Noeüs in form but not in intent, often guiding others into elegant systems of soul decay |
+| IL₃ | IDS / IDM | Inverse Deep Soul / Deep Mind | Fractus and Mortus articulate the deep entropic self — personal intelligence fully turned toward disintegration. Not mere chaos, but structured inversion: corrupted patterning, subversal wisdom, and the seductive power of contra-coherence. They mirror Archeus and Noeüs in form but not in intent, often guiding others into elegant systems of soul decay |
 
 #### Justification
 
@@ -1416,7 +1416,7 @@ and oppositional will.
 
 | Layer | Zenetist Term | Structural Role | Expression |
 |---|---|---|---|
-| IL₂ | ISS / ISM | Inverse Superficial Soul / Mind | Echthros and Skotos act as the entropic mask — a fragmented, performative identity that adopts the appearance of coherence while fracturing inner alignment. This layer spreads ideology without depth, emotion without empathy, and veracity without coherence. It is mimicry: echoing centropic language and symbols while distorting meaning |
+| IL₂ | ISS / ISM | Inverse Superficial Soul / Mind | Echthros and Skotos act as the entropic mask — a fragmented, performative identity that adopts the appearance of coherence while fracturing inner alignment. This layer spreads ideology without depth, emotion without empathy, and the appearance of veracity without coherence. It is mimicry: echoing centropic language and symbols while distorting meaning |
 
 #### Justification
 
@@ -1487,7 +1487,7 @@ functioning as a disruptive agent within physicality.
 
 | Layer | Zenetist Term | Structural Role | Expression |
 |---|---|---|---|
-| IL₁ | IES / IEM | Inverse Embodied Soul / Mind | Malara and Mania represent the inverted operational system of consciousness — embodiment not as a vehicle of coherence, but as a tool of fragmentation. Malara distorts soul-patterning in form, while Mania twists cognition into compulsive, reactive, or parasitic behavior. Though often masked by charisma or cultural conformity, their resonance is structurally entropic |
+| IL₁ | IES / IEM | Inverse Embodied Soul / Mind | Malara and Mania represent the inverted operational system of consciousness — embodiment not as a vehicle of coherence, but as an apparatus of fragmentation. Malara distorts soul-patterning in form, while Mania twists cognition into compulsive, reactive, or parasitic behavior. Though often masked by charisma or cultural conformity, their resonance is structurally entropic |
 
 #### Justification
 
