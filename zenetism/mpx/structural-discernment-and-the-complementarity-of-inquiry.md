@@ -353,13 +353,13 @@ Theonic awareness constitutes a rarefied experiential mode whose native function
 
 The empirical identification of such expressions would contribute to the explanation of awareness within physical reality. It would not establish that physical reality exhausts awareness.
 
-The potential for awareness is held in latency within Aion. At L₀ (Aion) / L₀ (Khaon), proto-awareness names the pre-hypostatic condition through which awareness and Non-awareness become possible. Awareness becomes hypostatically actual through Theon at L₅, with Non-awareness articulated through Nekron at IL₅ as its inverse counterpart.
+The potential for awareness is held in latency within Aion (Plenary Zero). Aion and Khaon (Phase-Structured Infinity) remain bifurcally distinct at L₀. At L₀ (Aion) / L₀ (Khaon), proto-awareness names the pre-hypostatic condition through which awareness and Non-awareness become possible. Awareness becomes hypostatically actual through Theon at L₅, with Non-awareness articulated through Nekron at IL₅ as its inverse counterpart.
 
 The awareness spectrum proceeds through differentiated modes of expression throughout the hypostatic sequence. Native awareness-modes describe the strata; the operative capacities of a soul or essence remain a distinct consideration.
 
 Zenon exceeds the awareness spectrum altogether.
 
-Empirical science in its present methodological form examines awareness through its expressions at L₁ / IL₁ — the embodied register of Soma / Biosa and Malara / Mania.
+Empirical science in its present methodological form examines awareness through its expressions at L₁ / IL₁ — the embodied and inverse embodied registers of Soul / Mind.
 
 The register of an investigation remains distinct from the register of the structural relations it may disclose. Quantum mechanics examines physical phenomena through embodied inquiry. Whether particular relations discerned through quantum mechanics extend beyond physical manifestation remains open.
 
@@ -503,7 +503,7 @@ Roger Penrose's conformal cyclic cosmology offers a correspondence between physi
 
 Within this theoretical account, the conformal infinity of one aeon becomes continuous with the Big Bang of the subsequent aeon. The distinction between infinitesimal and infinite extension ceases to be determinable through intrinsic physical scale.
 
-This condition bears structural correspondence to the relation between Aion (Plenary Zero) and Khaon (Phase-Structured Infinity). Their distinction within the Zenetist architecture concerns their structural functions rather than a comparison of measurable magnitudes.
+This condition bears structural correspondence to the relation between Aion and Khaon. Their distinction within the Zenetist architecture concerns their structural functions rather than a comparison of measurable magnitudes.
 
 The mathematical articulation of a condition lacking intrinsic physical scale is distinct from the quantification of that scale within the condition articulated. Where the requisite conditions of measurement are absent, structure remains intelligible without corresponding metric determination.
 
