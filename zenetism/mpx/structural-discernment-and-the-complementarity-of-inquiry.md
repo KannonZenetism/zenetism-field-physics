@@ -13,8 +13,6 @@ Physical inquiry and metaphysical inquiry have distinct and complementary explan
 
 An empirical investigation can disclose physical relations that inform metaphysical discernment. Metaphysical discernment can disclose structural relations that inform subsequent empirical investigation. The sequence through which a relation becomes discernible is distinct from the sequence through which that relation becomes actual.
 
-The observation of a physical manifestation may precede the recognition of its metaphysical requisites. That epistemological sequence establishes no corresponding ontological sequence.
-
 Perception of the physical may come first in sequence, since embodied inquiry operates in the embodied register. That sequence establishes neither the physical as requisite to discernment nor discernment as dependent on the physical. The capacity for discernment is itself metaphysical. Physical observation informs its exercise and does not constitute what makes it possible. Theological traditions name discernment a spiritual gift, which accords with its metaphysical character.
 
 Conversely, the discernment of a structural relation may precede the empirical identification of its physical manifestations.
@@ -107,7 +105,7 @@ A comparable epistemic pattern occurs in affirmative and negative articulations 
 
 The assertion that God does not exist expresses a metaphysical belief concerning nonexistence. Its negative formulation confers no epistemological exemption. When answering the question of divine existence, a definite affirmation expresses belief in existence, a definite negation expresses belief in nonexistence, and an agnostic response leaves the determination unresolved. The formulations "I do not believe that God exists" and "I believe that God does not exist," when expressing a definite negative answer, articulate the same underlying determination. Their grammatical difference confers no epistemological distinction. The expression of non-belief and the expression of belief share the same requisite: each states a condition within the spectrum of belief.
 
-Within the Zenetist articulation, the negative condition of belief remains within the spectrum of belief. Inaction remains intelligible within the category of action, just as Non-awareness retains its designation within the awareness spectrum.
+Inaction remains intelligible within the category of action, just as Non-awareness retains its designation within the awareness spectrum.
 
 Negation changes the condition expressed within a category. It does not establish categorical independence.
 
@@ -183,7 +181,7 @@ The recognition of sensory limitation does not require the attribution of infall
 
 Within a simulated environment, even the apparent laws of physics may articulate the relative conditions of that environment rather than the fundamental structure of reality. Their consistency and explanatory adequacy within that environment would establish no corresponding absolute ontological standing.
 
-The same uncertainty accompanies imaginative and intuitive apprehension. The recognition of a structural relation remains open to further examination concerning what has been discerned and the conditions through which discernment occurs.
+The recognition of a structural relation remains open to further examination concerning what has been discerned and the conditions through which discernment occurs.
 
 Mind may be described analogically as an additional sensory faculty insofar as mental apprehension extends beyond the reception of corporeal stimuli. Such a description requires distinction among the modes of mind through which apprehension becomes operative.
 
@@ -373,7 +371,7 @@ Even a cosmological account proposing emergence from physical emptiness presuppo
 
 The Principle of Sufficient Reason articulates this relation between potentiality and actuality: what can occur will occur unless a sufficient condition prevents it. At the structural register, Aion is pure potential. Actualization concerns the expression of what is possible rather than the origination of something from absolute nothingness. A physical condition of apparent emptiness can accordingly bear structural correspondence to Aion at its particular scale.
 
-Potentiality is structurally real even where its possible expression remains unmanifest. A child not yet conceived may become actual because the potential for such actualization already obtains. Apparent absence therefore remains distinct from the absence of potential.
+Potentiality is structurally real even where its possible expression remains unmanifest. Apparent absence therefore remains distinct from the absence of potential.
 
 The construction of a house illustrates differentiated phases of actualization. Its potential precedes its conception; conception becomes ideationally actual before the design receives specified articulation; construction subsequently realizes the configuration within the corporeal register. This progression bears structural correspondence to the differentiated phases of the Zenetist emanation sequence.
 
