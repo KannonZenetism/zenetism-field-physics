@@ -37,6 +37,6 @@ even as motion, space, and time unfold upon it.
 > https://github.com/KannonZenetism/zenetism-field-physics/blob/main/the-zenetist-canon/axioms/structural-primacy.md  
 >  
 > Both entries are considered authoritative within their respective domains.  
-> Differences, if present, are contextual (physics formalism vs canonical metaphysical statement), not contradictory.  
+> Differences, if present, are contextual (physics formalism in distinction from canonical metaphysical statement), not contradictory.  
 >  
 > This duplication is intentional for archival integrity and domain-local readability.
