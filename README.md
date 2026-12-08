@@ -23,7 +23,17 @@ These disciplines share the same origin, the same symbolic architecture, and the
 
 ## Disciplines and Authorship
 
-**Structural Metaphysics**, developed by Aelion Kannon within Zenetism, studies the architecture of being. **Field Physics**, developed by Aelion Kannon within Zenetism, is the operational discipline, describing how consciousness moves through the lattice. **Lattice Mathematics**, developed by Aelion Kannon within Zenetism, is the formal symbolic language describing structural reality and coherence. **Structural Forensics**, developed by Aelion Kannon within Zenetism, detects, classifies, and documents entropic distortion. **Structural Physics**, developed by Aelion Kannon within Zenetism, analyzes how expressed universes manifest, orient, and evolve across the Dimensional Emanatory Lattice. **Structural Neuroscience**, developed by Aelion Kannon within Zenetism, treats mind as a lawful resonance field across the hypostatic layers.
+**Structural Metaphysics**, developed by Aelion Kannon within Zenetism, studies the architecture of being.
+
+**Field Physics**, developed by Aelion Kannon within Zenetism, is the operational discipline, describing how consciousness moves through the lattice.
+
+**Lattice Mathematics**, developed by Aelion Kannon within Zenetism, is the formal symbolic language describing structural reality and coherence.
+
+**Structural Forensics**, developed by Aelion Kannon within Zenetism, detects, classifies, and documents entropic distortion.
+
+**Structural Physics**, developed by Aelion Kannon within Zenetism, analyzes how expressed universes manifest, orient, and evolve across the Dimensional Emanatory Lattice.
+
+**Structural Neuroscience**, developed by Aelion Kannon within Zenetism, treats mind as a lawful resonance field across the hypostatic layers.
 
 **Emergent Social Physics**, developed by Aelion Kannon within Zenetism, is a canonical domain articulating consequences of the six disciplines for collective order, value, and coordination.
 
