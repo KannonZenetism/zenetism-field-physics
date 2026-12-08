@@ -355,7 +355,7 @@ The empirical identification of such expressions would contribute to the explana
 
 The potential for awareness is held in latency within Aion. At L₀ (Aion) / L₀ (Khaon), proto-awareness names the pre-hypostatic condition through which awareness and Non-awareness become possible. Awareness becomes hypostatically actual through Theon at L₅, with Non-awareness articulated through Nekron at IL₅ as its inverse counterpart.
 
-The awareness spectrum proceeds through differentiated modes of expression throughout the hypostatic sequence. Conscious-awareness, reflexive consciousness, identity-aware consciousness, and embodied consciousness retain their respective native registers and inverse articulations. Native awareness-modes describe the strata; the operative capacities of a soul or essence remain a distinct consideration.
+The awareness spectrum proceeds through differentiated modes of expression throughout the hypostatic sequence. Native awareness-modes describe the strata; the operative capacities of a soul or essence remain a distinct consideration.
 
 Zenon exceeds the awareness spectrum altogether.
 
