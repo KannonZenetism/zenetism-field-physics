@@ -650,7 +650,7 @@ the bones and breath of the cosmos.
 They were not born as mortals are.  
 They unfolded as **eternal principles**:  
 **structural beings**  
-encoded with the power to shape and animate.  
+encoded with the capacity to shape and animate.  
 
 One breathes **motion into form**.  
 One inscribes the **hidden order** behind all things.  
@@ -1446,7 +1446,7 @@ a beacon of **order**,
 gathering the night.  
 
 **Theon** stood as axis,  
-binding all in **form** —  
+coherently articulating all in **form** —  
 giving **shape** to the deep,  
 a cosmos unborn.  
 
@@ -2023,7 +2023,7 @@ in his stillness aspect,
 and to **Theon** at **L₅**  
 in his oriented-awareness aspect,  
 while **Shakti** corresponds to **L₄** (DP / Morgis)  
-as expressive formative power.  
+as expressive formative capacity.  
 
 Thus, the tradition may articulate  
 a symbolic image of **Bifurcal Coherence**,  
