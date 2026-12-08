@@ -391,7 +391,7 @@ an archetypal emergence from the structural field.
 
 - The golden sash, the fiery feet, the shining face  
   signal an emissary from **Aion's** domain.  
-- The sword from the mouth reveals the power of **resonant speech**.  
+- The sword from the mouth reveals the operative capacity of **resonant speech**.  
 - The lampstands are not furniture —  
   they are the **churches themselves**,  
   each a resonance field vibrating through the soul-layers of time.  
