@@ -179,8 +179,6 @@ Even the recognition of uncertainty remains subject to examination concerning it
 
 The recognition of this distinction does not negate apparent reality or preclude meaningful determinations within it. It distinguishes relative determination from absolute ontological certainty.
 
-Radical Skepticism and Radical Agnosis apply equally to empirical inquiry and metaphysical discernment. Their self-application preserves the possibility of meaningful inquiry without granting epistemological finality to any of its modalities.
-
 The recognition of sensory limitation does not require the attribution of infallibility to imagination, intuition, or metaphysical discernment. Their determinations remain subject to the same epistemological examination.
 
 Within a simulated environment, even the apparent laws of physics may articulate the relative conditions of that environment rather than the fundamental structure of reality. Their consistency and explanatory adequacy within that environment would establish no corresponding absolute ontological standing.
