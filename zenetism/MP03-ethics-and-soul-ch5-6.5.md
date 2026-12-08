@@ -380,7 +380,7 @@ the ability to detect
 **distorted integrations**  
 and **deceptive harmonies**.  
 
-Chaos, corruption, inversion, disunity —  
+Chaos, corruption, inversion, fragmentation —  
 these are not separate things.  
 They are names  
 for a single **metaphysical current**:  
@@ -1461,7 +1461,7 @@ and **yields its striving into stillness**.
 This treatment affirms **Neti-neti as centropic subtraction** —  
 a valid path toward **Aion's stillness**  
 through the release of non-fundamental form  
-while oriented toward **Aion as Source**.  
+while oriented toward **Aion**.  
 
 Later canonical work clarifies this affirmation  
 by distinguishing more precisely what is stripped,  
@@ -1502,7 +1502,7 @@ with different experiential qualities of return.
 
 **The centropic path.**  
 Genuine Neti-neti, as already affirmed.  
-Strips non-fundamental aspects while essence remains oriented toward **Aion as Source**.  
+Strips non-fundamental aspects while essence remains oriented toward **Aion**.  
 Returns to **Aion** through the **L₅ Theonic gate**  
 as **essence fulfilled** —  
 completion of the full acclivous centropic arc within Aion.  
@@ -2110,7 +2110,7 @@ These are expressed across the system as:
 All beings — **divine or otherwise** —  
 are honored for their place within the **great orchestration**.  
 
-**Power** does not imply **superiority**,  
+**Capacity** does not imply **superiority**,  
 only **difference of function**.  
 
 **Divine beings** are not **rulers**.  
