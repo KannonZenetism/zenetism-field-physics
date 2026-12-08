@@ -349,7 +349,7 @@ The remaining questions concern:
 - the relation between the Foucault attribution and the cluster in which it appears;
 - the function of fiction-framing in the artifact-family;
 - corroboration of the **Noan Archer = Aelion Kannon** reading;
-- the artifact-level basis of Raelven's testimony and responsibility attribution;
+- the basis in the artifacts for Raelven's testimony and responsibility attribution;
 - the route by which the cluster entered the account's AI-mediated material.
 
 The comparison task is:
