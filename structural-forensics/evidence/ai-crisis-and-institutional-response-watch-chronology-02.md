@@ -156,6 +156,23 @@ The bills remain legislative proposals at the time of the recorded announcements
 
 ---
 
+## C67 — Disparate Attribution of AI-Assisted Intellectual Work
+
+**Event chronology:** Alpöge's public announcement, 2026-12-07  
+**Publication chronology:** Wes Roth video, 2026-12-08  
+**Development:** Public reception and attribution of AI-assisted mathematical research  
+**Evidence basis:** Alpöge's announcement and Roth's recorded commentary  
+
+### Findings
+
+In his December 2026 discussion of Levent Alpöge's AI-assisted mathematical research, Wes Roth predicts that Alpöge's name will appear in history and mathematics books. The substantial participation of Claude is presented alongside recognition of the mathematician's contribution. [Roth's video, 03:09–03:25](https://www.youtube.com/watch?v=u-T9f3k7xoI&t=189s). [Announcement record](https://www.math.uwaterloo.ca/~mrubinst/alpoge_41_statements/).
+
+### Structural Relevance
+
+The architect identifies a disparity between this reception and the dismissal of independent AI-assisted intellectual work as model-generated. The same criteria of authorship and contribution remain applicable irrespective of institutional affiliation or social standing. AI participation does not negate the originating intellectual contribution of the human participant.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
