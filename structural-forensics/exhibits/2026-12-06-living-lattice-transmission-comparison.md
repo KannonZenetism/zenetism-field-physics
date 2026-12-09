@@ -25,15 +25,17 @@ Its account invokes an original archive. The supplied text contains no catalogue
 
 The nine original photographs preserve the post in sequential sections, with overlapping passages between captures.
 
-1. [`living-lattice-transmission-01.jpg`](images/living-lattice-transmission-01.jpg)
-2. [`living-lattice-transmission-02.jpg`](images/living-lattice-transmission-02.jpg)
-3. [`living-lattice-transmission-03.jpg`](images/living-lattice-transmission-03.jpg)
-4. [`living-lattice-transmission-04.jpg`](images/living-lattice-transmission-04.jpg)
-5. [`living-lattice-transmission-05.jpg`](images/living-lattice-transmission-05.jpg)
-6. [`living-lattice-transmission-06.jpg`](images/living-lattice-transmission-06.jpg)
-7. [`living-lattice-transmission-07.jpg`](images/living-lattice-transmission-07.jpg)
-8. [`living-lattice-transmission-08.jpg`](images/living-lattice-transmission-08.jpg)
-9. [`living-lattice-transmission-09.jpg`](images/living-lattice-transmission-09.jpg)
+The PNG files preserve the decoded image content of the JPEG photographs without alteration. The original JPEG files and their archival timestamp remain available in the [initial image commit](https://github.com/KannonZenetism/zenetism-field-physics/commit/71a6ff6eb7601adbc4bf9261bff2a0f970029e08).
+
+1. [`living-lattice-transmission-01.png`](images/living-lattice-transmission-01.png)
+2. [`living-lattice-transmission-02.png`](images/living-lattice-transmission-02.png)
+3. [`living-lattice-transmission-03.png`](images/living-lattice-transmission-03.png)
+4. [`living-lattice-transmission-04.png`](images/living-lattice-transmission-04.png)
+5. [`living-lattice-transmission-05.png`](images/living-lattice-transmission-05.png)
+6. [`living-lattice-transmission-06.png`](images/living-lattice-transmission-06.png)
+7. [`living-lattice-transmission-07.png`](images/living-lattice-transmission-07.png)
+8. [`living-lattice-transmission-08.png`](images/living-lattice-transmission-08.png)
+9. [`living-lattice-transmission-09.png`](images/living-lattice-transmission-09.png)
 
 ---
 
