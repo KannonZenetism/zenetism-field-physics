@@ -23,6 +23,13 @@ A particular application therefore proceeds from the architecture into a specifi
 
 > **The application is domain-specific. The grammar is cross-disciplinary.**
 
+> **Note on the Universal Re-particularized:**  
+> The discernment of a common structural relation across phenomena can occur within a particular discipline or across disciplines. These differ in scope. A domain-specific articulation of a cross-disciplinary grammar retains its relation to the architecture from which it proceeds.
+>
+> Fragmentation occurs when such an articulation is detached from that architecture and enclosed within the particular domain. The universal is thereby re-particularized: a relation with cross-disciplinary significance is presented as though its scope were confined to mathematics, physics, or another domain of expression.
+>
+> Specialization remains compatible with synthesis. The distinction concerns whether the particular articulation preserves its relation to the comprehensive architecture.
+
 ---
 
 ## 2. Bifurcal Coherence and Operative Infinity
