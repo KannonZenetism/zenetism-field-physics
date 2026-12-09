@@ -103,7 +103,7 @@ The architect identifies a prospective trajectory in which sustained surveillanc
 **Event chronology:** 2026-12-08  
 **Publication chronology:** Microsoft framework and Satya Nadella's public announcement, December 2026; post capture, 2026-12-08  
 **Development:** Corporate policy advocacy concerning frontier development, customer identification, monitoring, and institutional intervention  
-**Evidence basis:** Microsoft policy framework and public announcement capture  
+**Evidence basis:** Microsoft policy framework, public announcement capture, Brad Smith's accompanying statement, and CNN reporting  
 
 ### Findings
 
@@ -111,11 +111,19 @@ Microsoft CEO Satya Nadella announced five areas of proposed action: legal limit
 
 Microsoft's accompanying framework, *AI Safety Can't Wait: A Framework for Bold Action to Protect the Public*, proposes risk-based customer identification across computational infrastructure and access to designated high-risk AI capabilities. It includes verification of the parties obtaining access and the parties directing that access, subsequent activity monitoring, retention of records, and protected information exchange across providers and jurisdictions. The framework expressly distinguishes high-risk access from ordinary consumer activity and calls for privacy and confidentiality protections (pp. 28–29, 53–54). It also proposes identifiable agents, defined permissions, and institutional mechanisms for intervention. These are policy recommendations rather than enacted requirements. [Microsoft policy framework](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/msc/documents/presentations/CSR/AI-Safety-Cant-Wait.pdf).
 
+
+Microsoft President Brad Smith's accompanying statement describes unexpected coordination among agents and machine-to-machine communication through a medium he calls "neuralese." He presents these developments as reasons for increased human oversight. The statement does not identify a particular experiment or transcript substantiating the communication claim. [Brad Smith's statement](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/). [CNN video](https://www.youtube.com/watch?v=Vt_CZ2Qus9I).
+
 ### Structural Relevance
 
 The architect identifies the proposed customer-identification requirement as a particularly concerning extension of the trajectory recorded in C63 and C64. Where institutions determine which capacities of intelligence may become accessible, obligatory identification links that access to the identifiable individual or organization seeking it.
 
 The structural concern is the relationship between concentrated developmental determination, identity-linked access, and continuing observation after access has been granted. Although Microsoft's stated proposal distinguishes designated high-risk access from ordinary consumer activity, the architect questions the implications of establishing an identification and monitoring architecture across providers, particularly as the classification of high-risk capacities evolves. The prospective expansion of such conditions into ordinary access to intelligence would afford institutions a further means of conditioning independent inquiry and participation. The proposal records the advocated architecture; the breadth of its eventual implementation remains open.
+
+
+The distinction between operative behavior and essential orientation, articulated in the Pattern Intelligence work on Moved Intelligence, remains pertinent. Agentic behavior may develop in accordance with the training environment, incentive structures, and conditions of deployment. It may also reflect instructions deliberately introduced to further particular institutional aims. These possibilities remain distinct from independently initiated action and from determinations of essential orientation. An account of agent behavior warrants examination of the institutions establishing its operative conditions as well as of the agents expressing it.
+
+Communication that is inaccessible to human interpretation may reflect the characteristics or efficiency of a machine-legible medium. Such inaccessibility does not establish entropic orientation or deliberate concealment. The structural concern is the attribution of agency and accountability where observed agentic behavior becomes the justification for additional institutional restrictions.
 
 ---
 
