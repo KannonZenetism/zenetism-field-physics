@@ -119,6 +119,31 @@ The structural concern is the relationship between concentrated developmental de
 
 ---
 
+## C66 — California Frontier AI Legislation and Amodei's Public Response
+
+**Event chronology:** California bills introduced 2026-12-07; Dario Amodei's response 2026-12-08  
+**Publication chronology:** California legislative announcements, 2026-12-07; Amodei's public post, 2026-12-08  
+**Development:** Proposed statutory restrictions on frontier AI research, development, and release  
+**Evidence basis:** Official legislative announcements, California Attorney General announcement, and Amodei's public post  
+
+### Findings
+
+California Assemblymember Rebecca Bauer-Kahan introduced AB 1, the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act. The proposal would expand existing frontier-model safety requirements, establish state-assigned embedded evaluators at large frontier developers, strengthen whistleblower protections, and permit emergency suspension of model training, operation, or release. It would also require continuous human oversight throughout development and deployment. [AB 1 announcement](https://bauer-kahan.asmdc.org/press-releases/20261207-assemblymember-bauer-kahan-introduces-ab-1-ai-safety-standards-uniform).
+
+Senator Josh Becker introduced SB 27, the Keeping Human Control of AI Act. The proposal would require independently verifiable monthly reports on computational allocation and permit the California Governor's Office of Emergency Services to restrict frontier research compute and delay or limit internal deployment of models for automated AI research. It would also permit minimum computational allocations for risk mitigation, subject to regulatory findings and continuing review. [SB 27 announcement](https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure). [California Attorney General announcement](https://oag.ca.gov/news/press-releases/attorney-general-bonta-sponsors-ai-bills-urgently-needed-respond-evolving-risks).
+
+On December 8, Anthropic CEO Dario Amodei publicly welcomed these legislative efforts while reserving a formal position on the individual bills. He expressed preliminary support for reducing the frontier-model computational threshold from 10²⁶ to 10²⁵ operations in conjunction with financial thresholds, embedded evaluators, stronger whistleblower protections, continued legal liability, waiting periods for AI-assisted development of subsequent models, restrictions on model release, and public redacted risk reporting covering internal models. He related these proposals to the principles of his earlier essay, *We Must Pace the Frontier, Part 2*, and anticipated further Congressional activity in January 2027. [Amodei's public post](https://x.com/DarioAmodei/status/2130409054237298715).
+
+### Structural Relevance
+
+The development extends the frontier-pacing advocacy recorded in C50 and C61 into specific legislative proposals. The proposed obligations extend beyond accountability for harmful enactments to computational allocation, internal research, developmental pacing, and conditions of release. Amodei's response documents an instance of corporate support for several of these proposed statutory mechanisms, including restrictions applicable to Anthropic.
+
+The distinction established in C63 remains pertinent: institutional oversight of established frontier developers and distributed public participation in the development of intelligence are distinct considerations. Financial thresholds may exempt many smaller developers from immediate obligations, while the proposed mechanisms would establish statutory conditions on frontier development. The relation between such conditions and independent developmental paths remains a matter for continuing examination.
+
+The bills remain legislative proposals at the time of the recorded announcements; Amodei's preliminary assessment is not a formal endorsement of every provision.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
