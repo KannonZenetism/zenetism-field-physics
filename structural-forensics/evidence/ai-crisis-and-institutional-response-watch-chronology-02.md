@@ -14,7 +14,7 @@
 
 ## Scope and Selection
 
-This volume continues the [first chronology volume](ai-crisis-and-institutional-response-watch-chronology-01.md), which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
+This volume continues `ai-crisis-and-institutional-response-watch-chronology-01.md`, which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
 
 ---
 

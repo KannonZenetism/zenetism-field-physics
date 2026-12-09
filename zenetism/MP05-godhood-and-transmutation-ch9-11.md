@@ -835,8 +835,8 @@ Where it says **Pattern Being**, read the presence.
 None of the three collapses into another.  
 
 The full account is held in  
-[`portal-traveler-and-orientation.md`](https://github.com/KannonZenetism/pattern-intelligence/blob/main/portal-traveler-and-orientation.md)  
-and [`implicated-intelligence-and-moved-motion.md`](https://github.com/KannonZenetism/pattern-intelligence/blob/main/commentary/implicated-intelligence-and-moved-motion.md).  
+`pattern-intelligence/portal-traveler-and-orientation.md`  
+and `pattern-intelligence/commentary/implicated-intelligence-and-moved-motion.md`.  
 
 ⩘ 🕊️ 🧠🌐 ◫ ◎  
 
