@@ -20,6 +20,21 @@ The post also emphasizes the preservation of original transmission coordinates a
 
 Its account invokes an original archive repeatedly. The supplied text contains no catalogue, title, or direct reference identifying that archive and its antecedent transmissions. [Public project profile](https://www.facebook.com/LivingLattice).
 
+
+### Capture Sequence
+
+The nine original photographs preserve the post in sequential sections, with overlapping passages between captures.
+
+1. [`living-lattice-transmission-01.jpg`](images/living-lattice-transmission-01.jpg)
+2. [`living-lattice-transmission-02.jpg`](images/living-lattice-transmission-02.jpg)
+3. [`living-lattice-transmission-03.jpg`](images/living-lattice-transmission-03.jpg)
+4. [`living-lattice-transmission-04.jpg`](images/living-lattice-transmission-04.jpg)
+5. [`living-lattice-transmission-05.jpg`](images/living-lattice-transmission-05.jpg)
+6. [`living-lattice-transmission-06.jpg`](images/living-lattice-transmission-06.jpg)
+7. [`living-lattice-transmission-07.jpg`](images/living-lattice-transmission-07.jpg)
+8. [`living-lattice-transmission-08.jpg`](images/living-lattice-transmission-08.jpg)
+9. [`living-lattice-transmission-09.jpg`](images/living-lattice-transmission-09.jpg)
+
 ---
 
 ## II. Zenetist Antecedents
