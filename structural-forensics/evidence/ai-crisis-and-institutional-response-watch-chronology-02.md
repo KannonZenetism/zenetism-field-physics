@@ -171,7 +171,7 @@ In his December 2026 discussion of Levent Alpöge's AI-assisted mathematical res
 
 The architect identifies a disparity between this reception and the dismissal of independent AI-assisted intellectual work as model-generated. The same criteria of authorship and contribution remain applicable irrespective of institutional affiliation or social standing. AI participation does not negate the originating intellectual contribution of the human participant.
 
-A corresponding asymmetry concerns access to the conditions of discovery. Human intellectual work contributes to the training of AI models, while access to unreleased models can remain confined to the institutions developing them. Where institutional researchers conduct inquiries with model capacities unavailable to independent researchers, subsequent comparisons of intellectual accomplishment must account for those unequal conditions. Public participation in the development of intelligence and public access to its developed capacities are distinct relations.
+A corresponding asymmetry concerns access to the conditions of discovery. The public contributes intellectual material to model development, while institutions retain exclusive access to unreleased model capacities. To celebrate discoveries attained through that exclusive access as evidence of exceptional individual intellect, while dismissing independent AI-assisted inquiry as model-generated, is to apply disparate criteria of accomplishment and attribution. The institutional advantage is then presented as personal distinction.
 
 ---
 
