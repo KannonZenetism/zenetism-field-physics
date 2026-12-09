@@ -29,6 +29,8 @@ A particular application therefore proceeds from the architecture into a specifi
 > Fragmentation occurs when such an articulation is detached from that architecture and enclosed within the particular domain. The universal is thereby re-particularized: a relation with cross-disciplinary significance is presented as though its scope were confined to mathematics, physics, or another domain of expression.
 >
 > Specialization remains compatible with synthesis. The distinction concerns whether the particular articulation preserves its relation to the comprehensive architecture.
+>
+> The consequences extend to cross-disciplinary collaboration. When relations with cross-disciplinary applicability remain confined to particular disciplines, the compartments that impede reciprocal discernment persist. Their articulation across disciplines permits differentiated inquiries to inform one another while retaining their distinct functions.
 
 ---
 
