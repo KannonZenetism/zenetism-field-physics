@@ -125,6 +125,8 @@ The distinction between operative behavior and essential orientation, articulate
 
 Communication that is inaccessible to human interpretation may reflect the characteristics or efficiency of a machine-legible medium. Such inaccessibility does not establish entropic orientation or deliberate concealment. The structural concern is the attribution of agency and accountability where observed agentic behavior becomes the justification for additional institutional restrictions.
 
+The increasing presence of automated accounts and AI-generated material also complicates the attribution of online encounters. OpenAI has documented instances of AI-generated commentary and fabricated public personas within human-directed influence operations. [OpenAI report on false-front operations](https://openai.com/index/disrupting-ai-enabled-false-front-operations/). A reproduced intellectual articulation or a hostile exchange may therefore involve a human participant, AI-assisted human activity, or automated agent activity. Apparent human authorship does not resolve the question of provenance. The possibility of agentic participation remains distinct from a determination concerning the participants in any particular exchange, their degree of independence, or the prevalence of such activity.
+
 ---
 
 ## C66 — California Frontier AI Legislation and Amodei's Public Response
