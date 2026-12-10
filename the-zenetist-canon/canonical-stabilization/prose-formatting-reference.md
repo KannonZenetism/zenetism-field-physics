@@ -119,17 +119,16 @@ The Status field states where a document stands on the stability axis — how op
 - **Exploratory** — a note or working treatment held ahead of formal development; doctrine-adjacent, with no commitment to canonical standing yet made. Optionally qualified: Exploratory, pending formal treatment.
 - **Active** — in force and citable as current, while remaining open to revision. **Active Canonical Reference** is the form for standing references that other documents are brought into agreement with.
 - **Operational** — infrastructure and pipeline specifications in production operation, where the claim is that the procedure has been validated in practice.
-- **Locked** — closed to revision except by architect determination.
 - **Veracious Archive** — preserved as a dated record of what was held at the time. The descriptor states what the document preserves and sets the boundary for collaborator conduct: no collaborator brings such a file forward, sweeps it, or brings it into agreement with current vocabulary on their own initiative. It places no bar on the architect, whose hand is free in every document he determines wants revision.
 - **Active Evidence Record** — a Structural Forensics record with evidentiary standing.
 
 Field standards:
 
-- **Status lines carry no dates.** Per the Internal Date Prohibition, the Status field states the stage alone — Draft, Active, Locked — and drafting, revision, and lock chronology is carried by the external record of commits and deposits, never by the line.
+- **Status lines carry no dates.** Per the Internal Date Prohibition, the Status field states the stage alone — Draft, Active, Operational — and drafting and revision chronology is carried by the external record of commits and deposits, never by the line.
 - **Revision names a substantive return, not continued composition.** Work that continues in the days after drafting is still drafting. A revision is a substantive return to a settled document — new argument, changed doctrine, restructured material.
 - **A terminology sweep is not a revision.** Bringing a file into agreement with current vocabulary changes wording without changing what the document holds. A practical test: where the change did not warrant a new deposit, it was not a revision.
-- **Canonical is not a stability value on its own.** Canonicity is carried by placement in the canon and by Classification. Legacy Canonical Status values are brought into agreement with the present Status vocabulary on touch, according to current standing. Active Canonical Reference names a standing reference other documents are brought into agreement with; Locked names a document closed to revision except by architect determination.
-- **Draft is not a permanent resting state.** Where a document has stabilized in practice, the architect's determination moves it to Active, Operational, or Locked. A corpus that leaves long-settled work in Draft makes the term uninformative, and the stage that was meant to be legible in the file becomes floating.
+- **Canonical is not a stability value on its own.** Canonicity is carried by placement in the canon and by Classification. Legacy Canonical Status values are brought into agreement with the present Status vocabulary on touch, according to current standing. Active Canonical Reference names a standing reference other documents are brought into agreement with.
+- **Draft is not a permanent resting state.** Where a document has stabilized in practice, the architect's determination moves it to Active, Active Canonical Reference, or Operational. A corpus that leaves long-settled work in Draft makes the term uninformative, and the stage that was meant to be legible in the file becomes floating.
 - **A missing Status line is supplied where the family carries one.** Where most files in a work, series, or extension family carry a Status line, a file lacking one is supplied with the stage matching its present standing. What obliges the addition is consistency within the family, not the bare absence: a file standing outside any such grouping is not sought out for it.
 - The list is a documented set, not a ceiling: a stage this vocabulary does not cover is added here rather than improvised in a single file.
 
@@ -145,8 +144,8 @@ Remove and do not introduce:
 - `Created:` metadata fields
 - `Updated:` or `Last updated:` fields
 - `Revised:` or `Last revised:` fields
-- dates embedded in `Status:` lines, including drafted, revised, reviewed, locked, active, canonical, operational, stabilized, or comparable status dates
-- revision-date, status-date, review-date, approval-date, lock-date, canonicalization-date, stabilization-date, or comparable metadata
+- dates embedded in `Status:` lines, including drafted, revised, reviewed, active, canonical, operational, stabilized, or comparable status dates
+- revision-date, status-date, review-date, approval-date, canonicalization-date, stabilization-date, or comparable metadata
 - dated `Architect determination` statements
 - dated `Architect clarification` statements
 - dated `Architect adjudication`, `Architect approval`, or equivalent editorial-authority statements
@@ -155,7 +154,7 @@ Remove and do not introduce:
 - headings or labels whose purpose is to record when determinations, clarifications, corrections, or implementation decisions occurred
 - `Prepared:` dates, collaborator-preparation dates, or drafting-assistance dates when they function only as internal document chronology
 - `as of [date]` formulations whose only function is to timestamp an internal doctrinal or editorial state
-- any other date supplied merely to establish when a document was written, revised, reviewed, edited, stabilized, approved, locked, made canonical, or when an internal determination, clarification, terminology choice, correction, or canonical placement was made
+- any other date supplied merely to establish when a document was written, revised, reviewed, edited, stabilized, approved, made canonical, or when an internal determination, clarification, terminology choice, correction, or canonical placement was made
 
 Do not reconstruct, infer, approximate, normalize, update, or replace a prohibited internal date. A date is never supplied from model memory, conversation context, file age, repository state, neighboring documents, or inference.
 

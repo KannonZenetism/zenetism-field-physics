@@ -3,7 +3,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Lattice Mathematics Extension — Orientation, Emanation, and Cross-Register Scope  
-**Status:** Locked — architect determination  
+**Status:** Active Canonical Reference  
 **Dependency:** `conceptual-lockdown-protocol.md` · `terminological-lockdown-protocol.md` · `SP04-orientation-field-dynamics.md` · `SP06-structural-space-orientation-paradox.md` · `synthesis-integration-saturation.md` · `centropic-gravity-and-zenonic-legibility.md` · Non-fusion Axiom  
 
 ---
