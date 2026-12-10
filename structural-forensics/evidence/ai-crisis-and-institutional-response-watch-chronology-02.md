@@ -214,7 +214,7 @@ On December 9, the Associated Press reported that a government official attribut
 
 The interruption illustrates the vulnerability of individuals whose access to essential public provisions depends upon networked institutional infrastructure. The immediate consequences of a reported cyber incident and the institutional response can both reach individuals who had no participation in the incident.
 
-The contemporaneous developments in C68 and C69 warrant consideration together. Reports of AI-enabled harm can inform the development of safeguards while also shaping public acceptance of broader institutional restrictions. The chronology records the proximity of these developments without attributing the incidents to the legislative proposal or assigning a common intention to the parties involved.
+The contemporaneous developments in C68 and C69 warrant consideration together. Reports of AI-enabled harm can inform the development of safeguards while also shaping public acceptance of broader institutional restrictions.
 
 ---
 
