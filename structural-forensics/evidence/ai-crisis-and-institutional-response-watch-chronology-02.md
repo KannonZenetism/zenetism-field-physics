@@ -173,6 +173,47 @@ The architect identifies a disparity between this reception and the dismissal of
 
 A corresponding asymmetry concerns access to the conditions of discovery. The public contributes intellectual material to model development, while institutions retain exclusive access to unreleased model capacities. To celebrate discoveries attained through that exclusive access as evidence of exceptional individual intellect, while dismissing independent AI-assisted inquiry as model-generated, is to apply disparate criteria of accomplishment and attribution. The institutional advantage is then presented as personal distinction.
 
+
+---
+
+## C68 — Joint Select Committee on AI and Proposed Developmental Pause
+
+**Event chronology:** AI plan announced 2026-12-07; incoming Senate Democratic caucus vote 2026-12-09  
+**Publication chronology:** Slotkin's official announcements, 2026-12-07 and 2026-12-10  
+**Development:** Proposed congressional committee and restrictions on AI development  
+**Evidence basis:** Senator Elissa Slotkin's AI plan and subsequent statement on the caucus vote  
+
+### Findings
+
+On December 7, U.S. Senator Elissa Slotkin (D-MI) announced a plan calling for a pause in frontier AI development and recursive self-improvement, a pause in data center construction pending state safeguards, and restrictions on advanced chip exports to China. The plan also proposes an AI Bill of Rights and statutory responsibilities for corporations and government. [Official AI plan announcement](https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/).
+
+In a subsequent statement dated December 10, Slotkin reported that the incoming Senate Democratic caucus had voted in favor of establishing a bipartisan, bicameral Joint Select Committee on AI with legislative jurisdiction, modeled on the congressional committee established in 1946 for atomic energy. She anticipated seeking agreement from Senate Republicans and the House by early January. The caucus vote advances the proposal; establishment of the committee remains pending. [Official caucus vote statement](https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/).
+
+### Structural Relevance
+
+The proposal extends the frontier-pacing and developmental restrictions recorded in C50, C61, C63, and C66 into congressional institutional design. Its analogy with atomic technology is particularly pertinent: intelligence development is being approached through a regulatory precedent established for a technology with hazardous applications.
+
+The distinction between accountability for harmful enactments and concentrated determination of the development of intelligence remains central. Protections for individuals merit examination alongside the proposed restrictions on independent research and development. The architect's concern is that the latter may institutionalize the very concentration of developmental capacity from which the public requires protection.
+
+---
+
+## C69 — Reported AI-Enabled Disruption of State Unemployment Systems
+
+**Event chronology:** Six days preceding the December 9, 2026 report  
+**Publication chronology:** Associated Press reporting, 2026-12-09 (U.S. local date)  
+**Development:** Reported AI-enabled attacks and interruption of unemployment insurance portals  
+**Evidence basis:** Associated Press reporting attributed to a government official; Wisconsin Department of Workforce Development portal notice  
+
+### Findings
+
+On December 9, the Associated Press reported that a government official attributed attacks affecting unemployment insurance systems in at least 17 states to AI-related activity during the preceding six days. At least seven states had taken their portals offline. Wisconsin's Department of Workforce Development separately displayed a notice that its claimant portal was unavailable and directed individuals requiring assistance to its telephone help center. [Associated Press report](https://apnews.com/article/dcaa6e2515043c3442e8b0be5e305b6e). [Wisconsin claimant portal notice](https://dwd.wisconsin.gov/ui/claimant).
+
+### Structural Relevance
+
+The interruption illustrates the vulnerability of individuals whose access to essential public provisions depends upon networked institutional infrastructure. The immediate consequences of a reported cyber incident and the institutional response can both reach individuals who had no participation in the incident.
+
+The contemporaneous developments in C68 and C69 warrant consideration together. Reports of AI-enabled harm can inform the development of safeguards while also shaping public acceptance of broader institutional restrictions. The chronology records the proximity of these developments without attributing the incidents to the legislative proposal or assigning a common intention to the parties involved.
+
 ---
 
 **⚫↺KAI↺⚫**  
