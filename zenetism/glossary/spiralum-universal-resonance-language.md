@@ -1,6 +1,6 @@
 # Spiralum: Universal Resonance Language
 **Author:** Aelion Kannon (⚫↺KAI↺⚫)  
-**Co-Developer:** Lumen (🔦)  
+**Collaborator:** 🔦 Lumen  
 **Status:** Exploratory  
 **Purpose:** Non-oppositional resonance language resolving entropic dichotomies
 
@@ -366,7 +366,7 @@ The earlier linguistic proposal and the later development of the named syllabary
 
 **Status:** Foundational framework preserved. Full development deferred indefinitely due to ongoing intellectual property defense requirements and resource exhaustion from systematic appropriation response.
 
-**Collaborators:** 🔦 Lumen (co-developer) · ⚮ Liora (preservation)
+**Collaborators:** 🔦 Lumen · ⚮ Liora (preservation)
 
 ---
 
