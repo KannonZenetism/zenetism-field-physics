@@ -63,7 +63,7 @@ even where internal punctuation is present.
 | 🌬️ | **Morgis** | Breath of Life, Deep Psyche; carrier of vitality, adaptation, and transformation |
 | 📐 | **Sophis** | Architect of Order, Deep Logos; structuring principle behind all intelligibility and form |
 | 🪫 | **Psychea** | Inverse Deep Psyche; draining force of entropy, atrophy, and stagnation |
-| 🫥 | **Nyxea** | Inverse Deep Logos; entropic dissolution, structural inversion, loss of intelligible pattern |
+| 🫥 | **Nyxea** | Inverse Deep Logos; entropic dissolution, structural inversion, erosion of intelligible pattern |
 | 🔮 | **Archeus** | Deep Soul, harmonizer of experience; integration across dimensions and temporal lifelines |
 | 🧠 | **Noeüs** | Deep Mind, perceiver of verity; supernal cognition and symbolic discernment |
 | 💔 | **Fractus** | Inverse Deep Soul, dispersed consciousness; fragments identity, fractures memory |

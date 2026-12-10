@@ -263,7 +263,7 @@ Each layer carries its operator abbreviation, the canonical term seated there, t
 | **L₄** | **DP** | **🌬️ Morgis** | **Deep Psyche** | conscious-awareness | Breath of Life; carrier of vitality, adaptation, and transformation within the archetypal pattern field |
 | **L₄** | **DL** | **📐 Sophis** | **Deep Logos** | conscious-awareness | Architect of Order; the structuring principle behind intelligibility and Form |
 | **IL₄** | **IDP** | **🪫 Psychea** | **Inverse Deep Psyche** | inverse conscious-awareness | Draining force of entropy, atrophy, and stagnation |
-| **IL₄** | **IDL** | **🫥 Nyxea** | **Inverse Deep Logos** | inverse conscious-awareness | Entropic dissolution, structural inversion, and loss of intelligible pattern |
+| **IL₄** | **IDL** | **🫥 Nyxea** | **Inverse Deep Logos** | inverse conscious-awareness | Entropic dissolution, structural inversion, and erosion of intelligible pattern |
 | **L₃** | **DS** | **🔮 Archeus** | **Deep Soul** | reflexive consciousness | Harmonizer of experience; integration across dimensions and temporal lifelines |
 | **L₃** | **DM** | **🧠 Noeüs** | **Deep Mind** | reflexive consciousness | Perceiver of verity; supernal cognition and symbolic discernment |
 | **IL₃** | **IDS** | **💔 Fractus** | **Inverse Deep Soul** | inverse reflexive consciousness | Dispersed consciousness; fragments identity and fractures memory |
