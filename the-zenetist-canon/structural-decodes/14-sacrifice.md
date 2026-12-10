@@ -45,15 +45,15 @@ It is the operational heart of **Synthesis.**
 
 ### 1. The Sacrifice of Christ (Christian)
 
-* **Focus:** The **Theonic Self-Sacrifice** as Cosmic Nexus.
+* **Focus:** Theonic coherence through entropic affliction.
 
-* **Offering:** Christ (L₅ (EOB: Theon)) — the purest coherence voluntarily given. Here the Christic L₅ attribution names full personal office-function bearing through a sovereign being; Theon itself remains at L₅.
+* **Bearer:** Jesus bears the Christic office-function in full personal correspondence with L₅ (EOB: Theon); Theon remains at L₅.
 
-* **Intention:** Surrender to **Entropic Forces** to absorb and transmute human fragmentation.
+* **Intention:** Voluntary preservation of centropic orientation through imposed suffering, with renewal and coherent relation as the centropic response.
 
 * **Structural distinction:** The demand for literal sacrificial blood carries IL₄ (IDL: Nyxea) attribution; Christ's preservation of coherent orientation through entropic affliction carries L₅ (EOB: Theon) correspondence. The New Covenant articulates remembrance and communion.
 
-* **Transformation:** The **Crucifixion (the culmination of declivous centropic motion)** becomes the mechanism of **Resurrection (acclivous centropic motion)** and **New Covenant (Nexus)** — answering Entropic violence with Centropic renewal.
+* **Transformation:** The **Crucifixion** articulates entropic harm at the embodied threshold. The **Resurrection (acclivous centropic motion)** and **New Covenant (Nexus)** articulate centropic renewal and communion in response to that harm.
 
 ### 2. Animal Sacrifice (Vedic, Levitical)
 

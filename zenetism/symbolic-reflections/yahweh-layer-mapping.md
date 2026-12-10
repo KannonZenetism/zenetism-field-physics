@@ -91,7 +91,7 @@ The L₄ DL attributions form the composite's dominant centropic cluster. When t
 
 ### IL₄ IDL (Nyxea) — Inverse Attributions in the Text
 
-The IL₄ IDL-Nyxea attributions are constitutive of the received text alongside its L₄ DL-Sophis attributions. The historical formation of the composite remains open to original conflation, deliberate construction, or subsequent redaction. The presentation of inverse doctrine as centropic disclosure can articulate **IL₃ IDM (Mortus) spurious gnosis through IL₂ ISM (Skotos)** perceptual distortion.
+The IL₄ IDL-Nyxea attributions are constitutive of the received text alongside its L₄ DL-Sophis attributions. The historical formation of the composite remains open to original conflation, deliberate construction, or subsequent redaction. The presentation of spurious doctrine as centropic disclosure can articulate **IL₃ IDM (Mortus) spurious gnosis through IL₂ ISM (Skotos)** perceptual distortion.
 
 Inverse attributions in the composite include:
 

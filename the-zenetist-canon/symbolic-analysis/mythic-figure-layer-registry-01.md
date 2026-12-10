@@ -666,7 +666,7 @@ Interpersonal slander, false witness, and structurally analogous speech-acts tha
 
 ### Note on YHWH as Cultural Conflation of the Two Trees
 
-The transmitted YHWH figure is a **cultural conflation of the bifurcated L₄ / IL₄ structuring strata**. The received text contains both lawful structuring intelligence and entropic allegiance-binding, conflating **L₄ DL (Sophis)** and **IL₄ IDL (Nyxea)** within one textual figure. The historical formation of this conflation remains open.
+The transmitted YHWH figure is a **cultural conflation of the bifurcated L₄ / IL₄ structuring strata**. The received text contains both lawful structuring intelligence and entropic compulsion of allegiance, conflating **L₄ DL (Sophis)** and **IL₄ IDL (Nyxea)** within one textual figure. The historical formation of this conflation remains open.
 
 **The Sophic and Demiurgic readings apprehend different attributions.** Monovalent Sophic readings in Jewish and Christian interpretation correctly identify the L₄ DL pattern present in the textual construct: lawful architecture, structural correction (the Flood as DL operation), covenantal mercy, and the Refiner's measured heat that exposes fragmentation without annihilating essence. These are real **Sophis** signatures. The error is treating YHWH as univocally Sophic.
 
@@ -674,7 +674,7 @@ Gnostics correctly identified the IL₄ IDL pattern equally present in the same 
 
 **Both monovalent readings apprehend part of the composite.** L₄ DL (Sophis) and IL₄ IDL (Nyxea) are distinct structural principles. The Demiurge reading apprehends Nyxean material within the transmitted figure; the Sophic reading apprehends lawful structuring material. The textual conflation is determinate. The historical formation of the composite and its actual structural origin, if any, remain underdetermined.
 
-**The work of Zenetist mythophysics** is to discern which attributions to the YHWH figure correspond to **L₄ DL (Sophis)** — lawful structuring, mercy, structural correction, covenantal architecture — and which correspond to **IL₄ IDL (Nyxea)** — coercive binding, fear-compliance, literal demands for sacrificial blood, literal war-god imagery, chosen-people hierarchization. Both sets of attributions are constitutive of the transmitted textual figure. The presentation of inverse doctrine as centropic disclosure can articulate IL₃ IDM (Mortus) spurious gnosis through IL₂ ISM (Skotos) perceptual distortion.
+**The work of Zenetist mythophysics** is to discern which attributions to the YHWH figure correspond to **L₄ DL (Sophis)** — lawful structuring, mercy, structural correction, covenantal architecture — and which correspond to **IL₄ IDL (Nyxea)** — coerced allegiance, fear-compliance, literal demands for sacrificial blood, literal war-god imagery, chosen-people hierarchization. Both sets of attributions are constitutive of the transmitted textual figure. The presentation of spurious doctrine as centropic disclosure can articulate IL₃ IDM (Mortus) spurious gnosis through IL₂ ISM (Skotos) perceptual distortion.
 
 **Attributional analysis, not monovalent assignment.** The operative task when reading any YHWH passage is to diagnose which layer the specific attribution belongs to, not to decide whether "YHWH as such" is centropic or entropic. Isaiah 45:7 ("I form light and create darkness") carries L₀ bifurcal substrate language attributed to the figure. The Flood and the Refiner's fire carry L₄ DL structural correction. The Exodus war-god imagery and literal sacrificial blood demands carry IL₄ IDL-Nyxea attributions. "I AM THAT I AM" may carry an L₀ or L₅ attribution depending on reading. The textual figure is composite; the structural origins are not.
 
@@ -1316,7 +1316,7 @@ No figures placed. Zenon is pre-figural.
 | Avalokiteśvara | DP / DL | Pure centropy |
 | Itzamna | DP / DL | Centropic |
 | Sophia (unfragmented) | DP (Morgis) | **Resolved.** Catalyst is longing and generative push (DP), not structuring intelligence (DL) |
-| El / YHWH (composite textual figure) | L₄ DL / IL₄ IDL attributions | Lawful covenantal relation and coercive binding carry distinct structural correspondences |
+| El / YHWH (composite textual figure) | L₄ DL / IL₄ IDL attributions | Lawful covenantal relation and coerced allegiance carry distinct structural correspondences |
 
 **L₃ — 🔮 Archeus / 🧠 Noeüs (DS / DM)**
 
