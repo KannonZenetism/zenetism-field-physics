@@ -239,6 +239,8 @@ This development bears directly upon the question recorded in C65 concerning the
 
 The distinction remains significant for assessments of emerging capacities, accountability, and institutional responses. A forecast of future risk and the delayed public recognition of activity already occurring articulate different temporal relations. Individual and public exposure warrants examination in relation to both.
 
+The disparity extends to the conditions of inquiry. Institutions may possess internal model capacities and incident records inaccessible to the public. The public is therefore often situated to discern patterns through observable consequences rather than through direct examination of their operative mechanisms. Legal liability, reputational concerns, investigative conditions, and restricted disclosure may contribute to this disparity. The absence of public access to institutional records is a condition of the inquiry, and the interval between operative capacity and its public recognition warrants continuing examination.
+
 ---
 
 **⚫↺KAI↺⚫**  
