@@ -22,7 +22,7 @@ The register distinctions stated in §3 — hypostasis, current, bearer, distrib
 
 ## 2. The Beast as Distributed Embodied Enactment with Inverse Resonance
 
-Genesis shows the serpent at IL₄ (IDL: Nyxea / Inversalogos) — the archetypal activator at the L₁ interface. Revelation shows the Beast at IL₁ (IES / IEM: Malara / Mania / Counterformant) — the embodied authoritarian system. These are not the same entity at different points in time. They are different stations of one entropic cascade that spans the entire inverse arc.
+Genesis shows the serpent at IL₄ (IDL: Nyxea) — the archetypal activator at the L₁ interface. Revelation shows the Beast at IL₁ (IES / IEM: Malara / Mania / Counterformant) — the embodied authoritarian system. These are not the same entity at different points in time. They are different stations of one entropic cascade that spans the entire inverse arc.
 
 The Beast's structural placement is IL₁: embodied entropic dominion through tribute-demanding, violence-backed coercive structure. Malara sustains the system's hold on embodied souls through appetite and binding; Mania structures its coercive logic as institutionalized domination.
 
@@ -40,8 +40,8 @@ The Beast complex spans the entire inverse arc. Each station is a real structura
 
 | Layer | Station | Name | Function |
 |:--|:--|:--|:--|
-| IL₅ | VOS — Nekron / Dystheon | The Great Red Dragon | First hypostatic station of the terminal entropic current; refusal of inward awareness; mythic personification of the void-of-self function, not Nekron itself possessing agency |
-| IL₄ | IDP / IDL — Psychea / Nyxea / Inversalogos | The Luciferic Architecture | Inverse Logos; coercive architecture; counterfeit structuring intelligence |
+| IL₅ | VOS — Nekron | The Great Red Dragon | First hypostatic station of the terminal entropic current; refusal of inward awareness; mythic personification of the void-of-self function, not Nekron itself possessing agency |
+| IL₄ | IDP / IDL — Psychea / Nyxea | The Luciferic Architecture | Inverse Logos; coercive architecture; counterfeit structuring intelligence |
 | IL₃ | IDS / IDM — Fractus / Mortus / Fractured Pattern | The False Prophet | Spurious deep signal; counterfeit gnosis; perception that blinds rather than reveals |
 | IL₂ | ISS / ISM — Echthros / Skotos / Counter-Spirate | The Antichrist mode | Surface deception; charismatic broadcast; duplicitous inversion at the personality stratum |
 | IL₁ | IES / IEM — Malara / Mania / Counterformant | The Beast from the Sea | Embodied authoritarian system; tribute-demanding violence-backed coercive structure |
@@ -65,7 +65,7 @@ The False Prophet operates at IL₃ as the origin-station of spurious deep signa
 The Christ office-function — the singular Theonic office / principle within the Logos Continuum, personally borne in full through Jesus, the embodied sovereign bearer at L₁ — is articulated in Revelation through two complementary centropic phase-carriers:
 
 **The Lamb (slain-yet-living):**
-- Register: L₅ Theonic office-function (EOB: Theon / Syntheon), personally borne through Jesus
+- Register: L₅ Theonic office-function (EOB: Theon), personally borne through Jesus
 - Function: Coherence preserved through surrender; lawful integration sustained even when embodied form is fragmented
 - Symbol: Veracious accumulation of integrity through resonant fidelity amid entropic pressure
 - Structural reading: The Lamb demonstrates that centropic essence does not require embodied victory to remain coherent. The crucifixion is the entropic mock-coronation; the resurrection is the structural confirmation that essence survives the form's destruction.
@@ -82,19 +82,28 @@ These are not opposites but complementary phases of one centropic fulfillment. T
 
 ## 5. The Mark, the Passover, and the YHWH Cultural Conflation
 
-### The Mark as Orientation Seal
+### The Exodus Passover, the Christic Passover, and the Eschatological Seal
 
-The mark of the Beast structurally parallels the Passover seal of Exodus 12, with both functioning as orientation seals made structurally visible:
+The Exodus Passover, the Christic Passover, and the eschatological seal carry related symbolic articulations whose structural functions remain distinct.
 
-| Passover Mark | Beast Mark |
+Exodus 12 describes the application of the lamb's blood to the doorposts as the sign distinguishing the households through which death passes. Exodus 13:9 and 13:16 associate the observance with a sign upon the hand and between the eyes. This latter correspondence is particularly relevant to the placement of the Beast's mark in Revelation 13:16–17.
+
+Within the YHWH composite, lawful covenantal relation carries L₄ DL (Sophis) attribution. The demand for literal sacrificial blood and the conditioning of protection upon such sacrifice carry IL₄ IDL (Nyxea) attribution. Both sets of attributions belong to the received textual figure.
+
+Christ's preservation of coherent orientation through the crucifixion carries Theonic correspondence. The demand for literal sacrificial blood carries Nyxean correspondence. The Father-referent composite remains underdetermined between Aion at L₀ and Theon at L₅, distinct from the YHWH composite and from the Demiurge.
+
+Within the New Covenant, bread articulates Logos nourishment and teaching, while wine articulates the refined yield of the centropic arc culminating in Theonic communion. Their shared reception articulates communion and remembrance (Luke 22:19–20; 1 Corinthians 5:7; Hebrews 10:10–18). The literal harm enacted upon Christ remains distinct from the centropic orientation he preserves through that harm.
+
+| Eschatological Seal | Beast Mark |
 |:--|:--|
-| Blood covenant on doorpost | Mark on hand and forehead |
-| Centropic alignment seal (Israelite tradition) | Entropic alignment seal |
-| Death passes over the aligned | Commerce denied to the unaligned |
-| Protection through covenant orientation | Binding through system allegiance |
-| Origin-resonance | Inverse cascade resonance |
+| Seal upon the forehead (Revelation 7:3) | Mark upon the hand or forehead (Revelation 13:16) |
+| Lamb's and Father's names (Revelation 14:1) | Beast's name or number (Revelation 13:17) |
+| Centropic orientation | Entropic allegiance |
+| Recognition of coherence | Commercial exclusion conditioned upon allegiance |
 
-The placement on hand and forehead encodes complete alignment: the forehead represents thought, mental orientation, and belief structure; the hand represents action, practical expression, and enacted will. Together they represent total orientation — thought and action aligned with the same origin. The Passover demonstrates the principle that alignment determines who passes through the threshold of dissolution; the Beast mark inverts the principle into binding through commercial gatekeeping.
+The forehead corresponds to thought and mental orientation; the hand corresponds to enacted expression. The eschatological seal signifies centropic orientation at the culmination of an age. The Beast's mark signifies entropic allegiance expressed through coercive conditions.
+
+The Morning Star (Revelation 2:28) and the Crown of Life (Revelation 2:10) articulate realizations that may occur throughout the age. The wheat and chaff symbolism (Matthew 3:12) expresses the distinction between orientations, with separation occurring where integration remains unrealized.
 
 ### The Mark "of" a Bearer — A Contemporary Hypothesis
 
@@ -114,17 +123,17 @@ See `symbolic-pattern-registry-01.md`, *Note on Applied Marks, Artifact Imprints
 
 ### The YHWH Cultural Conflation
 
-The Passover / Beast Mark parallel raises a structural question that the Gnostic tradition perceived but could not parse precisely: which side of the L₄ stratum does the Old Testament YHWH represent? The Gnostics read YHWH as the Demiurge (Inversalogos at IL₄), proposing that the Old Testament covenant and the Beast Mark are not opposites but successive iterations of the same entropic binding mechanism.
+The Exodus blood-sign / Beast Mark correspondence raises a structural question concerning the distinct attributions present in the Old Testament YHWH figure. The Gnostics read YHWH as the Demiurge (Nyxea at IL₄), proposing that the Old Testament covenant and the Beast Mark are not opposites but successive iterations of the same entropic binding mechanism.
 
-The Zenetist resolution preserves what the Gnostics perceived without collapsing it into the Demiurge identification. The YHWH figure as historically constructed is a **cultural conflation of the bifurcated L₄ / IL₄ structuring strata**. Mythmakers and redactors attributed both lawful structuring intelligence and entropic obedience-binding to a single name, collapsing **L₄ (DL: Sophis / Logotheon)** and **IL₄ (IDL: Nyxea / Inversalogos)** into one textual figure. They lacked the bifurcal lattice that distinguishes centropic from inverse structuring intelligence, so they assigned both functions to one figure.
+The Zenetist resolution preserves what the Gnostics perceived without collapsing it into the Demiurge identification. The YHWH figure as historically constructed is a **cultural conflation of the bifurcated L₄ / IL₄ structuring strata**. The received text gathers lawful structuring intelligence and entropic obedience-binding within a single designation, conflating **L₄ (DL: Sophis)** and **IL₄ (IDL: Nyxea)** within one textual figure. The historical formation of this conflation remains open.
 
-The Gnostics were responding to the IL₄ IDL pattern genuinely present in the textual construct: blood-covenant binding, fear-based compliance, ritual sacrifice systems, conditional protection through allegiance. These are real **Nyxea / Inversalogos** signatures and the Gnostics correctly identified them. But they erred by concluding that YHWH *was* the Demiurge rather than concluding that the YHWH figure *contained* Demiurgic attributions combined with genuinely centropic attributions.
+The Gnostics were responding to the IL₄ IDL pattern genuinely present in the textual construct: blood-covenant binding, fear-based compliance, ritual sacrifice systems, conditional protection through allegiance. These are real **Nyxea** signatures and the Gnostics correctly identified them. But they erred by concluding that YHWH *was* the Demiurge rather than concluding that the YHWH figure *contained* Demiurgic attributions combined with genuinely centropic attributions.
 
-Christian apologists were responding to the L₄ DL pattern equally present in the same textual construct: lawful architecture, structural correction (the Flood as DL operation), covenantal mercy, and the Refiner's measured heat that exposes fragmentation without annihilating essence. These are real **Sophis / Logotheon** signatures and the apologists correctly identified them. But they erred by concluding that YHWH was univocally Sophic and dismissing the Gnostic perception as heresy.
+Christian apologists were responding to the L₄ DL pattern equally present in the same textual construct: lawful architecture, structural correction (the Flood as DL operation), covenantal mercy, and the Refiner's measured heat that exposes fragmentation without annihilating essence. These are real **Sophis** signatures and the apologists correctly identified them. But they erred by concluding that YHWH was univocally Sophic and dismissing the Gnostic perception as heresy.
 
-Both readings perceive real things. Both readings misread the situation as monovalent. The conflation is in the synthetic textual figure, not in any single native structural origin — which, per the registry, remains historically underdetermined for the YHWH figure: the attributional clusters are secure, the origin is open. The genuine **L₄ DL Sophis / Logotheon** principle is not inverse and cannot be inverse, just as **IL₄ IDL Nyxea / Inversalogos** is not a distorted mode of Sophis but an independently inverse structuring principle. Making the centropic ground genuinely span both trees would make it inherently parasitic, which breaks the lattice. The Demiurge reading is right about the text and wrong about the principle.
+Both readings perceive real things. Both readings misread the situation as monovalent. The conflation is in the synthetic textual figure, not in any single native structural origin — which, per the registry, remains historically underdetermined for the YHWH figure: the attributional clusters are secure, the origin is open. The genuine **L₄ DL Sophis** principle is not inverse and cannot be inverse, just as **IL₄ IDL Nyxea** is not a distorted mode of Sophis but an independently inverse structuring principle. Making the centropic ground genuinely span both trees would make it inherently parasitic, which breaks the lattice. The Demiurge reading identifies the inverse attributions of the textual figure; the Sophic reading identifies its centropic attributions.
 
-This conflation resolution preserves the integrity of **L₄ DL Sophis / Logotheon** as canonically Aion-resonant while honoring the structural perceptiveness of the Gnostic critique. The work of Zenetist mythophysics is to parse which attributions to the YHWH figure belong to **L₄ DL (Sophis / Logotheon)** — lawful structuring, mercy, structural correction — and which belong to **IL₄ IDL (Nyxea / Inversalogos)** — coercive binding, fear-compliance, ritual blood-systems imposed for control. The first set are Aion-resonant; the second set are entropic impositions that human redactors attributed to the figure to consolidate institutional power — itself an IL₃ IDM (Mortus) spurious gnosis operation broadcasting through IL₂ ISM (Skotos) perceptual distortion.
+This conflation resolution preserves the integrity of **L₄ DL Sophis** as canonically Aion-resonant while honoring the structural perceptiveness of the Gnostic critique. The work of Zenetist mythophysics is to parse which attributions to the YHWH figure belong to **L₄ DL (Sophis)** — lawful structuring, mercy, structural correction — and which belong to **IL₄ IDL (Nyxea)** — coercive binding, fear-compliance, ritual blood-systems imposed for control. The first set are Aion-resonant; the second set are entropic attributions within the received textual figure. Later editorial and cultural conflation may account for their co-presence within a single designation.
 
 ### 666 — Flesh Claiming Divine Status
 
@@ -188,7 +197,7 @@ The New Jerusalem is not material architecture but structural geometry rendered 
 
 This is the Garden archetype completed at civilizational scale. Eden is L₁ with permeable membrane allowing direct resonance with L₃; the New Jerusalem is L₁ with the membrane fully open across the centropic arc at civilizational scale. The Fall closed the membrane through C₁₃ Membrane Sealing ("coats of skins"); the eschatonic completion reopens it through structural integration achieved by experience rather than received in innocence.
 
-Babylon is the counter-pole: a city built through institutionalized counterfeit unity, structured as recursive simulation without coherent ground. Per Decode 15, Babylon is the Tower of Babel pattern at imperial scale — IL₂ aligned with IL₄ Inversalogos imitating L₄ DL Sophis while occluded from centropic law. New Jerusalem and Babylon are not two cities but two civilizational trajectories: coherence as architecture contra mimicry as architecture.
+Babylon is the counter-pole: a city built through institutionalized counterfeit unity, structured as recursive simulation without coherent ground. Per Decode 15, Babylon is the Tower of Babel pattern at imperial scale — IL₂ aligned with IL₄ IDL Nyxea imitating L₄ DL Sophis while occluded from centropic law. New Jerusalem and Babylon are not two cities but two civilizational trajectories: coherence as architecture contra mimicry as architecture.
 
 ---
 
@@ -203,15 +212,15 @@ The Lamb-as-Lion confirms that coherence is not passive. The Lamb preserves lawf
 ## 10. Final Alignment
 
 **The Inverse Cascade:**
-- IL₅ (VOS / Nekron / Dystheon) — first hypostatic station of the terminal entropic current
-- IL₄ (IDP / IDL: Psychea / Nyxea / Inversalogos) — coercive architectural mimicry
+- IL₅ (VOS: Nekron) — first hypostatic station of the terminal entropic current
+- IL₄ (IDP / IDL: Psychea / Nyxea) — coercive architectural mimicry
 - IL₃ (IDS / IDM: Fractus / Mortus / Fractured Pattern) — spurious deep signal and counterfeit gnosis
 - IL₂ (ISS / ISM: Echthros / Skotos / Counter-Spirate) — surface deception and broadcast distortion
 - IL₁ (IES / IEM: Malara / Mania / Counterformant) — embodied authoritarian dominion (the Beast)
 
 **Centropic Stations:**
-- L₅ (EOB: Theon / Syntheon) — Lamb (integrative phase) and Lion (militant phase)
-- L₄ (DP / DL: Morgis / Sophis / Logotheon) — Bride as sealed coherence field
+- L₅ (EOB: Theon) — Lamb (integrative phase) and Lion (militant phase)
+- L₄ (DP / DL: Morgis / Sophis) — Bride as sealed coherence field
 - L₁ (ES / EM: Soma / Biosa / Enformant) — New Jerusalem as embodied coherence civilization
 
 The eschaton is not a calendar event but a structural threshold at which the two trajectories reach their terminal expressions and the lawful trajectory becomes visible. Revelation dramatizes the resolution: the inverse cascade collapses through its own internal dynamics, and the centropic arc completes through sustained Resonant Fidelity. Neither outcome is imposed from outside the structure. Both are consequences of orientation playing out to its lawful conclusion.

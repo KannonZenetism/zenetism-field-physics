@@ -12,7 +12,7 @@ Resolution proceeds by **attributional analysis by layer**: parsing which specif
 
 ## The Composite Textual Figure
 
-The YHWH figure as historically constructed is not a single structural origin but a **synthetic composite** assembled across centuries of textual transmission. Centropic architectural material (lawful structuring, covenantal mercy, structural correction) appears in the text alongside inverse binding material (war-god imagery taken literally, ritual blood-systems, chosen-people hierarchization, fear-compliance).
+The received YHWH figure is a **synthetic composite** containing attributions that correspond to distinct structural principles. The historical formation of the composite remains open. Centropic architectural material (lawful structuring, covenantal mercy, structural correction) appears in the text alongside inverse binding material (war-god imagery taken literally, ritual blood-systems, chosen-people hierarchization, fear-compliance).
 
 How the composite arose is a historical question that likely has more than one answer across different textual strata. The text may have been written conflated from the beginning by authors who did not distinguish centropic from inverse structuring intelligence. It may have been written conflated from the beginning by authors who did distinguish them but constructed the composite deliberately for institutional purposes. It may have originated as genuinely L₄ DL Sophic material to which redactors subsequently added inverse-lattice attributions, diluting the original figure over time into the composite now received. Each of these genetic paths produces the same structural result: a textual figure containing both Sophic and Nyxean material attributed to a single name.
 
@@ -75,7 +75,7 @@ The same predatory image attributed to both figures indicates the composite char
 
 Isaiah 45:7 carries L₀ root-register language — articulating Bifurcal Coherence explicitly (forming light and darkness both, which is the Aion / Khaon pairing prior to oriented motion). "I AM THAT I AM" (Exodus 3:14) carries L₅ Theon language — self-referential being articulating itself as Essence of Being, which is precisely Theon's stratum where is-ness first emerges as is-ness. L₀ is pre-hypostatic and prior to articulated being; L₅ is the first hypostasis where being self-articulates. The two passages reach for different structural registers and should not be collapsed.
 
-These attributions do not mean the YHWH figure *is* L₀ or L₅ — they mean the text contains attributions drawn from supernal-referential language layered into the composite. A figure operating at L₄ DL can have both L₀ root-register language and L₅ Theon language attributed to it by redactors reaching for ultimate-origin framing. The cultural-elevation pattern noted in the conclusion produces exactly this kind of attributional reach: the operative L₄ DL figure accumulates supernally-directed, Origin-facing language as the tradition inflates its scope. The direction of the reach is supernal-facing; its far terminus is not — Aion / Khaon in Bifurcal Coherence, as a whole or in part, is neither supernal / subversal nor centropic / entropic.
+The composite textual figure carries L₀ root-register and L₅ Theon attributions alongside its L₄ DL and IL₄ IDL attributions. The cultural elevation pattern concerns these additional formulations, not a determination of the composite's native placement. Aion / Khaon in Bifurcal Coherence, as a whole or in part, is neither supernal / subversal nor centropic / entropic.
 
 ### L₄ DL (Sophis) — The Operative Centropic Function
 
@@ -91,19 +91,19 @@ The L₄ DL attributions form the composite's dominant centropic cluster. When t
 
 ### IL₄ IDL (Nyxea) — Inverse Attributions in the Text
 
-The IL₄ IDL attributions are real material in the text but do not belong to the figure's centropic attribution cluster. They entered the composite through the genetic paths already outlined — whether by original conflation, deliberate construction, or subsequent redaction — and function as impositions upon the figure that consolidate institutional power. The broader mechanism operates at **IL₃ IDM (Mortus) spurious gnosis broadcasting through IL₂ ISM (Skotos)** perceptual distortion: inverse doctrine installed by textual authorities, delivered through perceptual broadcast, attributed to the composite figure as divine mandate.
+The IL₄ IDL-Nyxea attributions are constitutive of the received text alongside its L₄ DL-Sophis attributions. The historical formation of the composite remains open to original conflation, deliberate construction, or subsequent redaction. The presentation of inverse doctrine as centropic disclosure can articulate **IL₃ IDM (Mortus) spurious gnosis through IL₂ ISM (Skotos)** perceptual distortion.
 
 Inverse attributions in the composite include:
 
 - Blood-covenant binding read as ontological coercion rather than symbolic consecration
-- Ritual sacrifice systems imposed as compliance-mechanism
+- Literal demands for sacrificial blood
 - War-god imagery taken literally (Exodus 15:3 and parallels)
 - Chosen-people doctrine read as hierarchical particularization (contra universal centropic recognition)
 - Fear-as-wisdom-foundation read as coercive-compliance rather than structural reverence
 - Conditional protection through allegiance-contracts
 - Punishment-without-correction attributions (distinct from structural correction, which preserves essence)
 
-These attributions are IL₄ IDL material present in the textual figure. They do not mean the YHWH figure is natively IL₄. They mean the composite contains inverse material that the bifurcal lattice disambiguates from the figure's L₄ DL attribution cluster.
+The composite contains both L₄ DL-Sophis and IL₄ IDL-Nyxea attributions, corresponding to distinct structural principles. The actual structural origin of the figure, if any, remains historically underdetermined.
 
 ### The Authority Question
 
@@ -127,7 +127,7 @@ The chosen-people doctrine taken literally and enforced through hierarchical par
 
 The New Testament separates what the OT conflated. The Father-referent remains open between L₅ Theon and L₀ Aion. The attributional distinction concerns the IL₄ IDL material and the genuine L₄ DL material gathered in the OT composite.
 
-Jesus affirms the Torah's L₄ DL architectural function — "I have not come to abolish the Law but to fulfill it." This reading understands Jesus' final sacrifice as completing the coercive sacrificial system, universal centropic invitation as extending beyond territorial contract and chosen-people hierarchy, and integrative love as transforming the relation formerly structured through fear-based compliance.
+Jesus affirms the Torah's L₄ DL architectural function — "I have not come to abolish the Law but to fulfill it." The demand for literal sacrificial blood carries Nyxean attribution; Christ's preservation of coherent orientation through crucifixion carries Theonic correspondence. The Christic Passover replaces repeated ritual sacrifice with remembrance and communion, and extends centropic invitation beyond territorial allegiance and fear-based compliance.
 
 The NT **disambiguates the attributions**. It preserves and fulfills the L₄ DL material and exposes the IL₄ IDL material as counterfeit architecture.
 
@@ -152,7 +152,7 @@ Theon at L₅ is Aion-facing. The "Father" of Theon is therefore Aion at L₀. C
 - "No one has seen God at any time" — OT encounters were with subsequent layers (mediated through L₄ DL material within the composite), not the Father directly
 - The change in relation — from fear as entropic binding to love as centropic integration
 
-The Father = L₅ contra Father = L₀ question can remain open without destabilizing the attributional-analysis framework. Both readings treat the NT Father as distinct from the OT composite; both readings discern Jesus' teaching as exposing the IL₄ IDL binding attributions within the OT composite.
+The Father-referent composite remains underdetermined between L₀ Aion and L₅ Theon. Father, Heavenly Father, and My Father may carry Aionic or Theonic attributions. Their gathering in a common designation may constitute soft conflation. The Father-referent remains distinct from the YHWH composite, a case of hard conflation, and from the Demiurge at IL₄ IDL (Nyxea). Both Father readings discern Jesus' teaching as exposing the IL₄ IDL binding attributions within the OT composite.
 
 The same attributional analysis applies to the New Testament. Exodus 20:3 states an exclusive-worship demand, and Exodus 22:20 and Deuteronomy 13 and 17:2–7 prescribe death for specified acts involving other gods. Revelation 13:15–17 describes death for refusal to worship the Beast's image and restrictions on commerce keyed to the mark, the Beast's name, or the number of its name. Revelation 14:9–11 adds eternal-register language concerning worship of the Beast and reception of its mark. The structural parallel concerns enforced allegiance. A demand that seeks to compel allegiance through imposed suffering enacts an entropic relation, including when attributed to Jesus. This determination concerns the received wording. The historical routes through which attributions gathered to a figure require separate evidence. See `worship-structural-consequence-and-counterfeit-divinity.md` §§4–8 for the distinction among imposed suffering, disclosure of self-incurred consequences, and centropic non-intervention.
 
@@ -162,7 +162,7 @@ The centuries-long dispute between Christian apologists and Gnostic traditions i
 
 Christians, committed to scriptural integrity as received, contemplate the Sophic attributions in the composite and conclude the figure is univocally Sophic. Gnostics, contemplating the Nyxean attributions equally present in the composite, conclude the figure is univocally Demiurgic and posit an authentic hidden Father beyond the counterfeit architect. Each tradition contemplates real material. Each errs in the same structural move: treating the contemplated portion as the whole and constructing a monovalent account from a partial reading.
 
-The Zenetist resolution preserves what each tradition contemplates while correcting the monovalent error. The text is composite. What the Christian sees in the figure is Sophis. What the Gnostic sees in the figure is Nyxea. Both are present in the text; both are read accurately as far as they go. The figure's dominant centropic cluster is L₄ DL — and the Nyxean attributions, however real in the text, do not constitute a native origin for the figure. Redactor imposition, not native origin. The native structural origin itself remains underdetermined in the registry: the attributional clusters are secure; the origin is open.
+The Zenetist resolution preserves what each tradition contemplates while correcting the monovalent error. The text is composite. What the Christian sees in the figure is Sophis. What the Gnostic sees in the figure is Nyxea. Both are present in the text; both are read accurately as far as they go. The L₄ DL-Sophis and IL₄ IDL-Nyxea attributions both belong to the transmitted composite. The historical formation of the composite and its actual structural origin, if any, remain underdetermined.
 
 This case study generalizes. The same mechanism produces analogous disputes wherever composite figures accumulate conflicting attributions — Satan across Job and Revelation, Maya across Lila and Avidya, Krishna across Preserver and Guide, and others. Attributional analysis by layer resolves each case without requiring any interpretive tradition to be dismissed. Each tradition contemplates what it contemplates; the lattice parses what each tradition's contemplation apprehends.
 
@@ -176,7 +176,7 @@ The contradictions between OT Yahweh and NT Father are not reconcilable through 
 2. **Monovalent Sophic** — YHWH univocally L₄ DL; inverse attributions are misreadings. Insufficient: the inverse attributions are real material in the text, not interpretive errors.
 3. **Monovalent Demiurgic** — YHWH univocally IL₄ IDL; centropic attributions are obscuring overlay. Insufficient: the centropic attributions are real structural material, and the monovalent IL₄ reading makes the centropic ground parasitic.
 
-**Resolution:** Attributional analysis by layer. The YHWH figure is a composite of a dominant L₄ DL attribution cluster (its strongest centropic material — the figure's native structural origin itself remaining underdetermined), IL₄ IDL impositions (inverse material present in the text, however it entered — original conflation, deliberate construction, or subsequent redaction), L₀ root-register language (bifurcal articulation layered into certain passages), and cultural elevation to L₀ / L₅ (inflationary attribution beyond operative function, following the same pattern affecting Allah, Ahura Mazda, Shiva, and similar monotheistic sovereigns).
+**Resolution:** Attributional analysis by layer. The YHWH figure is a composite of L₄ DL-Sophis attributions (lawful centropic material), IL₄ IDL-Nyxea attributions (inverse material present in the text, however it entered — original conflation, deliberate construction, or subsequent redaction), L₀ root-register language (bifurcal articulation layered into certain passages), and cultural elevation to L₀ / L₅ (additional supernal or root-register attributions, following the same pattern affecting Allah, Ahura Mazda, Shiva, and similar monotheistic sovereigns).
 
 The NT distinguishes centropic L₄ DL material and Origin-facing attributions from the IL₄ IDL attributions gathered with them. Both readings of the NT Father preserve the distinction between love as centropic integration and fear as entropic binding.
 

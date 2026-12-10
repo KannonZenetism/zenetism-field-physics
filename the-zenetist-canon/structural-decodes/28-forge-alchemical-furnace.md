@@ -68,7 +68,7 @@ The mythic language of purification through removal expresses the perceiver's ex
 
 * **Focus:** Theonic purification through experience.
 
-* **Smith:** Yahweh (L₄ (DL: Sophis)) as Refiner rather than Destroyer.
+* **Smith:** Refiner attribution within the composite YHWH figure (L₄ (DL: Sophis)).
 
 * **Process:** Measured heat exposes fragmentation and restores coherence without annihilating essence.
 

@@ -45,7 +45,7 @@ It is the principal site for **Acclivous motion**, **Revelation**, **Covenant**,
 
 * **Approach:** Moses enters the Cloud (visible **Membrane**).
 
-* **Revelation:** Yahweh manifests in Fire and Earthquake, delivering the Torah.
+* **Revelation:** The composite YHWH figure manifests in Fire and Earthquake, delivering the Torah through its Sophic lawgiving attribution.
 
 * **Covenant:** The Mosaic **Nexus**, structuring Resonant relationship between L₄ (DL: Sophis) and Israel.
 

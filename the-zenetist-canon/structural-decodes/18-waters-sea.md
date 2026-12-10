@@ -65,7 +65,7 @@ They are the primal substrate containing every latent form and embody **L₄ (DP
 
 * **Barrier:** The Sea as Entropic opposition between Bondage (IL₁ (IES / IEM: Malara / Mania)) and Freedom (acclivous centropic motion).
 
-* **Intervention:** Yahweh (L₄ (DL: Sophis)) through Moses (L₃ (DM: Noeüs)) opens a **Nexus** — a lawful corridor of Coherence across the Khaonic field.
+* **Intervention:** The Sophic articulation of the composite YHWH figure (L₄ (DL: Sophis)) through Moses (L₃ (DM: Noeüs)) opens a **Nexus** — a lawful corridor of Coherence across the Khaonic field.
 
 * **Crossing:** Collective movement from one resonance state to a new one, anchored in Faith (Resonant Fidelity).
 

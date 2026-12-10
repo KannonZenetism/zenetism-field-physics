@@ -51,7 +51,7 @@ It is the operational heart of **Synthesis.**
 
 * **Intention:** Surrender to **Entropic Forces** to absorb and transmute human fragmentation.
 
-* **Recipient:** L₀ (AP: Aion) / L₅ (EOB: Theon) on behalf of **Humanity (L₂ (SS / SM: Anthra / Nousa)).**
+* **Structural distinction:** The demand for literal sacrificial blood carries IL₄ (IDL: Nyxea) attribution; Christ's preservation of coherent orientation through entropic affliction carries L₅ (EOB: Theon) correspondence. The New Covenant articulates remembrance and communion.
 
 * **Transformation:** The **Crucifixion (the culmination of declivous centropic motion)** becomes the mechanism of **Resurrection (acclivous centropic motion)** and **New Covenant (Nexus)** — answering Entropic violence with Centropic renewal.
 

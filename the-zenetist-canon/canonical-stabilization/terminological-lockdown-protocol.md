@@ -2534,7 +2534,7 @@ Aion is a root structure. It is not itself centropic; it is called the root of t
 *Lord* may name Aion (Centropic Root) or Theon (First Centropic Hypostasis). The referent is determined by attributional analysis per the *Note on YHWH as Cultural Conflation of the Two Trees* — never by monovalent assignment.
 
 - New Testament Kyrios naming Christ is determinate: the Christos Incarnate continuum is Theon-anchored — render Theonic.
-- Old Testament *Lord* naming the YHWH composite remains underdetermined — render as **the Father-referent composite** or **the underdetermined Father-referent** per A1, unless the passage supplies sufficient attributional evidence for a more precise Aionic or Theonic assignment.
+- Old Testament *Lord* naming the YHWH composite requires attributional analysis — render as **the YHWH composite** where the passage names the transmitted figure. Distinguish its Sophic and Nyxean attributions, and any Aionic or Theonic attribution supplied by the particular passage, from the underdetermined Father-referent.
 - **Father-as-light heuristic:** where the Father is described as light (the 1 John 1:5 register), the referent is likely Theon (Reading A). Passages committing to Theonic vocabulary thereby commit to Reading A; verify the commitment is intentional before writing it.
 
 ## A4 · Nourishment Referent

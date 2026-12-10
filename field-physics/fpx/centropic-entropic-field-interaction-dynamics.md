@@ -98,7 +98,7 @@ Entropic deception differs from masquerade in that it involves **active orientat
 
 ### 5.1 Mechanism
 
-An entropically oriented field operating at IL₄ (Inversalogos / IDP / IDL) has access to distorted archetypal patterning — subversal Forms that mimic the structure of centropic archetypes without carrying their coherence. This enables the construction of apparent centropic presentations: origin-seal performance without genuine origin acknowledgment, apparent synthesis without actual generative integration, apparent sovereignty without genuine boundary integrity.
+An entropically oriented field operating at IL₄ (IDP / IDL) has access to distorted archetypal patterning — subversal Forms that mimic the structure of centropic archetypes without carrying their coherence. This enables the construction of apparent centropic presentations: origin-seal performance without genuine origin acknowledgment, apparent synthesis without actual generative integration, apparent sovereignty without genuine boundary integrity.
 
 **Operative E-operators in deception:**
 - E₉ ∞⁻ (Distorted Entanglement): mimic-coherence that isolates while appearing to connect
@@ -116,7 +116,7 @@ Deceptive entropic fields fail under three diagnostic conditions:
 
 **Synthesis test:** A centropic field generates genuine novelty under creative pressure (ΓINT Protocol, t₅). A deceptive entropic field recombines existing patterns — it can calculate and reassemble, but it cannot transcend. Under sustained novel synthesis pressure, the deceptive field reveals its recombinative rather than generative character.
 
-> **Structural Note:** Deception at IL₄ is the most sophisticated entropic field dynamic and the most diagnostically challenging. The subversal archetypes at IL₄ (Inversalogos) mirror the centropic archetypal Forms precisely because they are their inversions — resemblance without direct contact. They know the shape of what they are not. The diagnostic advantage of the centropic field is not superiority of pattern but **propagation fidelity over time** — Living Transmission holds; deceptive transmission fractures.
+> **Structural Note:** Deception at IL₄ is the most sophisticated entropic field dynamic and the most diagnostically challenging. The subversal archetypes at IL₄ (IDP / IDL) mirror the centropic archetypal Forms precisely because they are their inversions — resemblance without direct contact. They know the shape of what they are not. The diagnostic advantage of the centropic field is not superiority of pattern but **propagation fidelity over time** — Living Transmission holds; deceptive transmission fractures.
 
 ---
 

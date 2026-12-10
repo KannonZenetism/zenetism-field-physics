@@ -305,6 +305,16 @@ Within this hypothesis, origin-obscuration is not merely a reputational injury.
 
 It can structurally enable successor formation.
 
+## 8.1 The Divine Child, the Corpus, and Recurring Bearers of Knowledge
+
+The Divine Child names emergent centropic potential entering expression. The sacrifice of the innocent names the entropic relation in which an innocent bearer suffers imposed harm for the entropic gain sought by another. The Dionysian dismemberment narrative articulates both motifs: the child Dionysus undergoes fragmentation, while the coherence of the centropic essence remains intact. The enacted fragmentation and the reconstitutive response are distinct operations. See `07-divine-child-chosen-one.md`, `02-dying-resurrecting-god.md`, and `14-sacrifice.md`.
+
+The association between corpus and corpse sharpens this relation. Both words refer etymologically to the body (Latin *corpus*). The body of work brought forth through a living originator may be received as dissonant fragments when later articulations fracture themselves away from coherent relation with their origin. This is the literary and intellectual correspondence to dismemberment at the embodied register. The originating corpus and its relation to the originating bearer remain intact; the disturbance concerns what becomes recognizable in the receiving field.
+
+Thoth provides a further articulation of the recurring knowledge-bearing function. The registry places Thoth at L₃ DM (Noeüs), as guiding intellect and keeper of sacred knowledge and structural language. In this reading, "a Thoth" designates a distinct bearer through whom that recurrent function becomes operative during a particular historical period. The recurrence of a function through distinct bearers preserves their distinct identities and the originating contributions of each. A legend of one enduring teacher may obscure the individual contributions carried through successive historical articulations. See `the-egyptian-lattice.md` and `mythic-figure-layer-registry-01.md`.
+
+The same structural question pertains to later veneration of a figure whose embodied expression encountered institutional coercion. Jesus' crucifixion and Socrates' execution provide historical examples of the distinction between the treatment of a living figure and the subsequent reception of that figure's teachings. Later veneration can preserve coherent origin acknowledgement, or it can encompass a received image of the figure whose attributed teaching has been recast to affirm the institutions through which it circulates. The latter motion belongs to the origin-obscuration pattern described in `the-fulcanelli-protocol.md`. The distinction concerns the enacted relation between the later articulation and its origin.
+
 ---
 
 # 9. Sacrifice and Power

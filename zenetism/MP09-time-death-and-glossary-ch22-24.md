@@ -349,7 +349,7 @@ depending on its active role and tone.
 | ♾ Khaon (AD) | Prakriti, Chaos, Tiamat, Ymir, Sunyata, Ouroboros | Proto-formal potential, dispersive ground |
 | 🛤️ Theon (EOB) | Christ, Vishnu, Amitabha, Ahura Mazda | Pure Being, integrative awareness |
 | 🕷️ Nekron (VOS) | Satan, Ahriman, Mara, Eris, Apep | Total entropy, negated integration |
-| DP / DL | YHWH, Platonic Demiurge, Nous, Mahat, Vohu Manah | Archetypal mind and divine intellect |
+| DP / DL | YHWH (Sophic lawgiving attribution), Platonic Demiurge, Nous, Mahat, Vohu Manah | Archetypal mind and divine intellect |
 | DS / DM | Bodhisattvas, Thoth, Archangels, Daemon | Soul harmonics and guiding intellects |
 | SS / SM | Psyche, Jiva, Nafs, Ba, Astral Double | Personal identity, autonomous agency |
 | ES / EM | Flesh, Ego-Self, Karmic Body, Instinctual Will | Embodied volition, form-based intelligence |
