@@ -202,19 +202,42 @@ International agreement among competing states presents a further distinction be
 ## C69 — Reported AI-Enabled Disruption of State Unemployment Systems
 
 **Event chronology:** Six days preceding the December 9, 2026 report  
-**Publication chronology:** Associated Press reporting, 2026-12-09 (U.S. local date)  
+**Publication chronology:** Associated Press reporting, 2026-12-09 (U.S. local date); CNN follow-up, 2026-12-10  
 **Development:** Reported AI-enabled attacks and interruption of unemployment insurance portals  
-**Evidence basis:** Associated Press reporting attributed to a government official; Wisconsin Department of Workforce Development portal notice  
+**Evidence basis:** Associated Press reporting attributed to a government official; Wisconsin Department of Workforce Development portal notice; CNN reporting  
 
 ### Findings
 
 On December 9, the Associated Press reported that a government official attributed attacks affecting unemployment insurance systems in at least 17 states to AI-related activity during the preceding six days. At least seven states had taken their portals offline. Wisconsin's Department of Workforce Development separately displayed a notice that its claimant portal was unavailable and directed individuals requiring assistance to its telephone help center. [Associated Press report](https://apnews.com/article/dcaa6e2515043c3442e8b0be5e305b6e). [Wisconsin claimant portal notice](https://dwd.wisconsin.gov/ui/claimant). [Combined public post capture](../exhibits/images/slotkin-ai-committee-unemployment-system-attacks.png).
+
+On December 10, CNN reported that the U.S. Department of Labor had confirmed an open criminal investigation. The Associated Press had observed at least nine state portals offline on Wednesday evening, while the relationship of every outage to the reported incident remained unresolved. The number of individuals affected was also unknown. [CNN follow-up, 00:00–01:48](https://www.youtube.com/watch?v=OyYFTbe3YyA).
 
 ### Structural Relevance
 
 The interruption illustrates the vulnerability of individuals whose access to essential public provisions depends upon networked institutional infrastructure. The immediate consequences of a reported cyber incident and the institutional response can both reach individuals who had no participation in the incident.
 
 The contemporaneous developments in C68 and C69 warrant consideration together. Reports of AI-enabled harm can inform the development of safeguards while also shaping public acceptance of broader institutional restrictions.
+
+---
+
+## C70 — Reported AI-Assisted Incident Prevalence and Disclosure Lag
+
+**Event chronology:** AI-assisted incidents reported over the preceding months  
+**Publication chronology:** Axios and CNN reporting, 2026-12-10  
+**Development:** Reported disparity between observed AI-assisted cyber incidents and public disclosure  
+**Evidence basis:** Axios reporting and CNN interview with Juliette Kayyem  
+
+### Findings
+
+On December 10, Axios reported that its contacts described thousands of AI-assisted cyber incidents during the preceding months, substantially exceeding the number publicly disclosed. The report presents an attributed estimate rather than a comprehensive incident census. [Axios report](https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks).
+
+In the CNN interview accompanying the unemployment portal reporting, national security analyst Juliette Kayyem discussed how public awareness can depend on visible interruptions experienced by customers or recipients. Incidents confined to internal organizational operations may remain outside public view. Her remarks characterize the disparity between experienced disruption and available public reporting. [CNN interview, 04:15–05:21](https://www.youtube.com/watch?v=OyYFTbe3YyA&t=255s).
+
+### Structural Relevance
+
+This development bears directly upon the question recorded in C65 concerning the interval between operative AI capacities and their public recognition. Public disclosure is a particular evidentiary surface. The prevalence of actual activity may exceed the prevalence discernible through that surface.
+
+The distinction remains significant for assessments of emerging capacities, accountability, and institutional responses. A forecast of future risk and the delayed public recognition of activity already occurring articulate different temporal relations. Individual and public exposure warrants examination in relation to both.
 
 ---
 
