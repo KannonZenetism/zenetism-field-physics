@@ -584,6 +584,10 @@ Disciplinary distinction is necessary. Disciplinary fragmentation is not.
 
 The distinction between disciplines does not require that their particular methods remain unchanged. Science can become receptive to spiritual and metaphysical inquiry, just as metaphysics can accommodate scientific modes of investigation. Within a spiritual science, for instance, spiritual and scientific modes of inquiry remain discernible even as their relation assumes a new articulation.
 
+Disciplinary distinction does not require permanent institutional separation or the indefinite retention of a particular designation. A comprehensive discipline can arise through the synthesis of distinct disciplines. What remains distinguishable is the particular function of each participating mode, its originating contributions, and its developmental trajectory. A change in designation does not alter those originating relations.
+
+A discipline constitutes a relative structure bearing essence. Its enacted motion participates in Spirit. The collective activity of its participants remains distinguishable from the self-motion of an individuated being. The emergence of a comprehensive discipline through voluntary synthesis preserves the essential distinction of the beings participating in its development, alongside the distinction of the functions and contributions integrated through it.
+
 Synthesis permits the reconfiguration of particular disciplinary distinctions while preserving the discernibility of the modes participating in that synthesis. Imposed fusion operates differently: it erases distinctions among methods, contributions, or their originating participants. Precision requires the recognition of these distinctions wherever they bear upon the inquiry.
 
 The compartmentalization of inquiry restricts the recognition of relations among phenomena examined through different disciplines. A discipline may articulate its particular subject with considerable precision while remaining disconnected from determinations pertinent to that subject elsewhere.
@@ -597,6 +601,8 @@ The recognition of recurring structural functions across philosophical, theologi
 Cultural distinction need not become antagonism. Recognition of shared structural correspondences can foster peaceful coexistence among traditions while preserving their particular identities.
 
 Historical correspondence remains distinct from identical philosophical determination. Antecedent insights retain their originating attribution, while a subsequent philosophical architecture can articulate relations that were not present in those antecedent formulations.
+
+Manly P. Hall articulates a related conception of the convergence of science, philosophy, and religion in *Lectures on Ancient Philosophy* (first published in 1929), Chapter Five, "The Annihilation of the Sense of Diversity," p. 118 (Tarcher edition, 2005). The Zenetist determination concerns their integration through synthesis while preserving functional distinction and the originating relations of their contributions.
 
 Independent philosophical inquiry does not require isolation from all information, experience, or prior intellectual expression. No individual exists in complete disconnection from the whole. Novel insight can arise through the synthesis of antecedent information without becoming reducible to that information.
 
