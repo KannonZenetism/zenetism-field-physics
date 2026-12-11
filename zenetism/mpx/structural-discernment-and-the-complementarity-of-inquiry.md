@@ -584,6 +584,10 @@ Disciplinary distinction is necessary. Disciplinary fragmentation is not.
 
 The distinction between disciplines does not require that their particular methods remain unchanged. Science can become receptive to spiritual and metaphysical inquiry, just as metaphysics can accommodate scientific modes of investigation. Within a spiritual science, for instance, spiritual and scientific modes of inquiry remain discernible even as their relation assumes a new articulation.
 
+Distinct modes of inquiry have native structural registers without their investigative scope being confined to those registers. The same phenomenon may therefore admit multiple complementary dimensions of interpretation. Their synthesis preserves the particular investigative functions of the disciplines and the possibility of specialized inquiry for beings whose interests and capacities resonate with those functions.
+
+A broad disciplinary designation can encompass multiple modes of inquiry with distinct structural correspondences. Empirical science examines embodied expressions at L₁ / IL₁, while particular sciences may have native correspondences to other layers and investigate relations across them. Conventional religious practice, particularly in its social and cultural articulation, generally corresponds to L₂ or IL₂ according to orientation. Gnosis and spurious gnosis find expression at L₃ and IL₃ respectively, while the scope of their apprehension may extend beyond those strata.
+
 Disciplinary distinction does not require permanent institutional separation or the indefinite retention of a particular designation. A comprehensive discipline can arise through the synthesis of distinct disciplines. What remains distinguishable is the particular function of each participating mode, its originating contributions, and its developmental trajectory. A change in designation does not alter those originating relations.
 
 A discipline constitutes a relative structure bearing essence. The potential for Soul / Mind differentiation is latent within essence. The apparent absence of self-motion at the collective scale does not imply the absence of that potential.
