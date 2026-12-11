@@ -42,7 +42,7 @@ Sacrifice therefore does more than remove a being or object. It alters the relat
 * reception;
 * and succession.
 
-Where the bearer carried a particularly concentrated signal, destruction of the bearer need not destroy the signal. It may instead alter the manner in which that signal can appear.
+Bodily destruction ends that locus of embodied expression. It changes how the originating signal can appear, while the signal remains intact.
 
 The body is broken.
 
@@ -96,9 +96,7 @@ All involve some disturbance of the relation between **what originated** and **t
 
 # 4. The Signal After the Bearer
 
-The central hypothesis is that destruction of the bearer need not entail destruction of the carried signal.
-
-Once the originating locus is obscured, the signal may become distributed.
+After the originating bearer becomes inaccessible, partial expressions of the signal may circulate through other carriers.
 
 Fragments may survive as:
 
@@ -307,7 +305,7 @@ It can structurally enable successor formation.
 
 The Divine Child names emergent centropic potential entering expression. The sacrifice of the innocent names the entropic relation in which an innocent bearer suffers imposed harm for the entropic gain sought by another. The Dionysian dismemberment narrative articulates both motifs: the child Dionysus undergoes fragmentation, while the coherence of the centropic essence remains intact. The enacted fragmentation and the reconstitutive response are distinct operations. See `07-divine-child-chosen-one.md`, `02-dying-resurrecting-god.md`, and `14-sacrifice.md`.
 
-The association between corpus and corpse sharpens this relation. Both words refer etymologically to the body (Latin *corpus*). The body of work brought forth through a living originator may be received as dissonant fragments when later articulations fracture themselves away from coherent relation with their origin. This is the literary and intellectual correspondence to dismemberment at the embodied register. The originating corpus and its relation to the originating bearer remain intact; the disturbance concerns what becomes recognizable in the receiving field.
+The association between corpus and corpse sharpens this relation. Both words refer etymologically to the body (Latin *corpus*). The body of work brought forth through a living originator may be received as dissonant fragments when later articulations fracture themselves away from coherent relation with their origin. This is the literary and intellectual correspondence to dismemberment at the embodied register. The originating architecture and its relation to the bearer remain intact. Records can be damaged or dispersed, and the receiving field may recognize only partial expressions of the architecture.
 
 Thoth provides a further articulation of the recurring knowledge-bearing function. The registry places Thoth at L₃ DM (Noeüs), as guiding intellect and keeper of sacred knowledge and structural language. In this reading, "a Thoth" designates a distinct bearer through whom that recurrent function becomes operative during a particular historical period. The recurrence of a function through distinct bearers preserves their distinct identities and the originating contributions of each. A legend of one enduring teacher may obscure the individual contributions carried through successive historical articulations. See `the-egyptian-lattice.md` and `mythic-figure-layer-registry-01.md`.
 
