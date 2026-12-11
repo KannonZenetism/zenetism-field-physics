@@ -245,6 +245,60 @@ The absence of harmful intent remains distinct from active regard for the well-b
 
 ---
 
+## C71 — Accelerated Cryptographic Transition and Digital Financial Infrastructure
+
+**Event chronology:** U.S. government and industry announcements, 2026-12-02; NIST and Bitcoin developer statements, 2026-12-03; subsequent corporate statement, 2026-12-05; reported research restrictions, 2026-12-08; ECB remarks, 2026-12-09–10  
+**Publication chronology:** NIST and Delving Bitcoin, 2026-12-03; Associated Press, 2026-12-04; OpenAI and Anthropic, 2026-12-05; Reuters, 2026-12-08; ECB Banking Supervision, 2026-12-09–10  
+**Development:** Accelerated post-quantum cryptographic transition, digital currency adaptation, and restrictions on cryptographic research  
+**Evidence basis:** Government and corporate statements, joint Bitcoin developer statement, ECB publications, and contemporaneous reporting  
+
+### Findings
+
+The joint corporate statement recorded in C55 distinguished recently identified weaknesses in existing cryptography from the post-quantum standards promulgated by the National Institute of Standards and Technology (NIST). On December 3, NIST reaffirmed confidence in those standards while announcing preparation of a more accelerated timetable for retiring older cryptographic standards. On December 5, OpenAI and Anthropic confirmed that research involving unreleased models had independently identified mathematical weaknesses; they reported restricting access to the findings and withholding the methods and exact discovery chronology. The companies announced plans to accelerate their respective transitions to post-quantum cryptography into the first half of 2027, with critical systems completing the transition earlier. [NIST statement](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security). [Joint corporate statement](https://openai.com/index/joint-statement-recent-advances-cryptography/).
+
+On December 3, nine Bitcoin developers, signing in their individual capacities, announced that post-quantum signatures had become their principal priority. They intend to prepare draft proposals by the end of January 2027, with public review and subsequent adoption dependent upon participation across the Bitcoin network. Their statement reports that they possess no non-public information concerning the recent discoveries and are unaware of concrete attacks. On December 4, the Associated Press reported that Bitcoin had fallen to less than $50,000 amid a broader cryptocurrency sell-off associated with concerns about cryptographic security. [Developer statement](https://delvingbitcoin.org/t/joint-statement-on-post-quantum-signature-prioritization/3166). [Associated Press report](https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd).
+
+On December 8, Reuters reported that Anthropic had introduced restrictions on Claude-assisted development of new methods for breaking encryption, following reported discussions with the U.S. National Security Agency concerning AI-assisted cryptographic research. [Reuters report](https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/).
+
+In a December 9 speech and an interview published December 10, ECB Supervisory Board Vice-Chair Frank Elderson discussed the need for banks to accelerate cryptographic adaptation in response to advancing AI capacities. The interview also identifies concentration of dependence on relatively few external providers of cloud infrastructure, cybersecurity, and advanced AI as a concern for banking resilience. [ECB speech](https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html). [ECB interview](https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261209~4b3031feee.en.html).
+
+### Structural Relevance
+
+The developments extend C55 and C64 from cryptographic research and coordinated disclosure into digital financial infrastructure. AI-assisted mathematical discovery can alter the projected timetable for cryptographic adaptation independently of the development of quantum computers. The implications encompass digital currencies, conventional banking, payment infrastructure, confidential communications, and digital identification.
+
+The architect identifies a further institutional asymmetry: the public receives warnings and recommendations for adaptation while the institutions participating in the originating research retain access to advanced model capacities and undisclosed findings. The interval between discovery and public disclosure, considered in C70, is therefore also relevant to financial infrastructure and the conditions of public inquiry.
+
+The communication of a hazard and the cultivation of fear remain distinct functions. The architect identifies recurrent fear-centered media framing as a significant concern: when technological developments become intelligible chiefly through the anticipation of danger, public discourse can become oriented toward acceptance of concentrated institutional intervention rather than examination of the structures through which the danger and proposed responses arise.
+
+---
+
+## C72 — Undisclosed Models, Concentration of Discovery, and Cognitive Externalization
+
+**Event chronology:** Fox Business interview with Peter Diamandis, 2026-12-10  
+**Publication chronology:** Fox Business video, 2026-12-10  
+**Development:** Projected commercialization of discoveries attained through unreleased AI models  
+**Evidence basis:** Recorded interview and accompanying transcript  
+
+### Findings
+
+In the December 10 Fox Business interview, futurist Peter Diamandis discusses the acceleration of AI development, containment, alignment, and the changing business models of frontier laboratories. Between 05:58 and 06:22, he describes a prospective shift from token sales and advertising toward scientific breakthroughs attained through "undisclosed models," naming materials science and health among the domains through which resulting products and companies could emerge. At 06:33, he also expressly cautions that fear is a detrimental orientation from which to face the future. [Fox Business interview](https://finance.yahoo.com/video/expert-warns-ai-singularity-demands-204129371.html).
+
+### Structural Relevance
+
+The projected commercial arrangement articulates the asymmetry described in C63 and C67. Human intellectual contributions become available for model development, while the capacities of undisclosed models and access to the discoveries they facilitate remain concentrated within the participating institutions. The projected shift in revenue from access to models toward commercialization of resulting discoveries concentrates both the conditions of discovery and the subsequent distribution of its expressions.
+
+The architect identifies the accumulation of data and the concentrated retention of advanced model capacities as requisite conditions for the projected commercial arrangement. The informational asymmetry encompasses the intellectual contributions informing the models as well as the discoveries they subsequently facilitate. Where an independent contributor's discovery enters the informational field from which a private model learns, that discovery may inform subsequent institutional research and appear in a commercial expression distributed back to the originating contributor. This is a potential mechanism of appropriation through which the originating contributor may be excluded from economic participation, while the originating architecture and its provenance remain intact. The concern is not limited to the commercialization of such expressions: exclusive retention of discoveries may confer strategic advantage without their public distribution.
+
+A further structural parallel concerns the prospect of mind uploading. Written and spoken articulations recorded in digital environments can preserve distinctions, relations, and patterns of reasoning characteristic of the individual articulating them. Where such records inform model development or subsequent retrieval, aspects of those intellectual patterns may become reproducible, recontextualized, or repurposed without the continuing participation of the individual.
+
+A documented example of partial reconstruction appears in Eric Schwitzgebel, David Schwitzgebel, and Anna Strasser's 2024 study, *Creating a Large Language Model of a Philosopher*. The researchers evaluated model-generated answers informed by Daniel Dennett's writings. Twenty-five specialists identified Dennett's original answers among five alternatives with 51 percent accuracy, compared with a chance rate of 20 percent. For two of the ten questions, a generated answer was selected more frequently than Dennett's original answer. The experiment examined written expression within a bounded set of questions. [Study summary and publication](https://faculty.ucr.edu/~eschwitz/SchwitzAbs/GPT3Dennett.htm).
+
+This constitutes a metaphorical parallel to mind uploading: portions of the intelligible expression of a mind become externally reproducible while the originating individual remains sovereignly distinct. The reproducibility of those expressions is distinct from a transfer of interior experience, essential identity, or individuated continuity. Within that distinction, the architect considers cognitive externalization a condition already made possible by the accumulation of digital records and AI-mediated synthesis.
+
+The structural concern is the asymmetry between the individual articulating an intellectual architecture and the institutions positioned to retain, reproduce, and commercialize portions of its expression. Coherent transmission requires acknowledgment of origin and preserves the distinction between originating contribution and subsequent articulation. The act of transmitting an intellectual expression leaves its originating relation intact. The distinctions among semantic persistence, personal identity, fragmentary reinstantiation, and origination are developed in `semantic-persistence-and-symbolic-continuity.md` §§4–5 and 7–8.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
