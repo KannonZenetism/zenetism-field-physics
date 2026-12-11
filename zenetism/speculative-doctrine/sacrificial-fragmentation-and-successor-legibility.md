@@ -210,9 +210,7 @@ The divine bearer is divided, yet division does not exhaust what the bearer is.
 
 What is broken into pieces remains capable of reappearance, continuation, or renewed embodiment.
 
-The myth therefore refuses the simple equation:
-
-**destroyed body = destroyed principle.**
+The dismemberment disrupts the bearer's embodied expression. The principle expressed through the bearer remains intact.
 
 This is central to sacrificial fragmentation.
 
