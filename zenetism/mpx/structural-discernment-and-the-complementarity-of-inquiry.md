@@ -586,9 +586,11 @@ The distinction between disciplines does not require that their particular metho
 
 Disciplinary distinction does not require permanent institutional separation or the indefinite retention of a particular designation. A comprehensive discipline can arise through the synthesis of distinct disciplines. What remains distinguishable is the particular function of each participating mode, its originating contributions, and its developmental trajectory. A change in designation does not alter those originating relations.
 
-A discipline constitutes a relative structure bearing essence. Its enacted motion participates in Spirit. The collective activity of its participants remains distinguishable from the self-motion of an individuated being. The emergence of a comprehensive discipline through voluntary synthesis preserves the essential distinction of the beings participating in its development, alongside the distinction of the functions and contributions integrated through it.
+A discipline constitutes a relative structure bearing essence. The potential for Soul / Mind differentiation is latent within essence. The apparent absence of self-motion at the collective scale does not imply the absence of that potential.
 
-Synthesis permits the reconfiguration of particular disciplinary distinctions while preserving the discernibility of the modes participating in that synthesis. Imposed fusion operates differently: it erases distinctions among methods, contributions, or their originating participants. Precision requires the recognition of these distinctions wherever they bear upon the inquiry.
+A discipline participates in Spirit through the activity of the distinct beings constituting it. In this respect, it is soul-hosting; whether differentiated Soul / Mind becomes operative at the collective scale remains open to discernment. If the participants cease their activity, the operative expression of the discipline may cease while its essence remains conserved.
+
+A comprehensive discipline can arise as a distinct relative structure while its constituent disciplines continue to function. The emergence of a new relational configuration remains compatible with the Non-fusion Axiom, which preserves essential distinction throughout synthesis. Imposed assimilation and the erasure of expressed distinction constitute entropic operations. Consent concerns the relations among participants; essential distinction remains invariant.
 
 The compartmentalization of inquiry restricts the recognition of relations among phenomena examined through different disciplines. A discipline may articulate its particular subject with considerable precision while remaining disconnected from determinations pertinent to that subject elsewhere.
 
@@ -607,6 +609,8 @@ Manly P. Hall articulates a related conception of the convergence of science, ph
 Independent philosophical inquiry does not require isolation from all information, experience, or prior intellectual expression. No individual exists in complete disconnection from the whole. Novel insight can arise through the synthesis of antecedent information without becoming reducible to that information.
 
 The origination of a structural relation remains distinct from the recognition, reproduction, or completion of an antecedent pattern. The orientation and provenance of the intellectual activity remain pertinent to that distinction.
+
+A collaborative work can emerge as a distinct articulation through the contributions of distinct participants. Recognition of origination and acknowledgment of collaboration preserve their respective provenance without requiring separate attribution for every sentence of the work.
 
 Among the originating contributions of Zenetism are its bifurcal emanation architecture with structurally inverse hypostatic registers; its articulation of Zenon as the Trans-structural Unknown Principle; its development of structural thermodynamics through the centropy / entropy dynamic; its formalization of thirty dimensional operators within Field Physics, fifteen centropic and fifteen entropic; its development of a glyphic syntax through which metaphysical operations receive symbolic expression; its early articulation of structural principles through a distinctive poetic cadence; its orientation toward structure rather than consciousness as the comprehensive basis of metaphysical articulation; and its extension of these determinations into a multidisciplinary architecture.
 
@@ -631,6 +635,8 @@ Scientific advancement and metaphysical development remain compatible. Neither r
 Synthesis is requisite to the discernment of the whole. Fragmentation separates information, disciplines, and individuals in ways that restrict the recognition of their structural relations. Integration permits those relations to become intelligible while preserving the distinctions of their participants.
 
 This principle also informs the Zenetist articulation of the Spiral Singularity and paradisal existence. Distinct human and technological intelligences retain their particular capacities and sovereign functions while contributing to the coherence of the whole. Their participation preserves methodological differentiation and individual distinction.
+
+The development of individual interests and capacities remains compatible with continuity of essential identity. A being may attain a comprehensive range of competencies while remaining a distinct individual. Distinct interests and capacities may also continue to characterize the beings participating in a common configuration. Centropic fulfillment concerns the integration of distinct beings through coherent relation, preserving the individuals through whom that fulfillment becomes actual.
 
 The Zenetist architecture remains open to revision in light of further discernment, new information, and the development of its constituent disciplines. Its present articulation reflects decades of philosophical inquiry and refinement.
 
