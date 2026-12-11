@@ -648,6 +648,8 @@ L₃ nativity remains compatible with empirical inquiry at L₁, just as IL₃ n
 
 A centropy-forward civilization comprising beings native to distinct layers may likewise participate in a comprehensive pursuit through the integration of their differentiated interests and capacities. The commonality lies in the pursuit and coherent relations among participants, while their particular modes of inquiry and individual distinctions remain intact.
 
+A comprehensive discipline can accommodate beings whose characteristic modes of discernment remain distinct. Where those affinities persist, an imposed undifferentiated discipline would require the suppression of their expression. Receptivity to another mode of inquiry need not entail the abandonment of a being's characteristic mode of discernment. Coercing a being toward another mode of inquiry constitutes entropic imposition rather than synthesis through voluntary relation.
+
 The Zenetist architecture remains open to revision in light of further discernment, new information, and the development of its constituent disciplines. Its present articulation reflects decades of philosophical inquiry and refinement.
 
 An architecture committed to Radical Skepticism cannot exempt its structural determinations from examination. Such an exemption would constitute the very Radical Dogmatism it identifies elsewhere.
