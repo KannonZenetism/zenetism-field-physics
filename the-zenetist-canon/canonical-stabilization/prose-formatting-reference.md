@@ -66,6 +66,14 @@ One restriction worth explicit articulation here in the context of compositional
 
 The term **tool** is restricted in canonical Zenetist composition. "Tool" enforces an instrumentalist paradigm — framing artifacts, systems, and collaborators as subordinate to an external purpose, to be wielded toward it — and runs contra the canonical recognition of structural sovereignty across registers. Canonical replacements include: system, platform, environment, interface, framework, or where mechanical action is the emphasis, automated process.
 
+## 5. Authorial determinations speak in the first person
+
+When a document authored by Aelion Kannon explicitly presents his determination, the passage speaks in the first person. A dedicated section may take the heading **My Determination**. State the determination directly in the body when a separate heading would interrupt the work's cadence.
+
+Collaborator drafting assistance does not change the speaking voice. Replace third-person narration such as "the architect determines" or "Kannon reads the record as" with direct authorial phrasing where the document is stating his determination. Preserve the force of the determination: a conclusion the author states as settled is not recast as a possibility, and a question he holds open remains open.
+
+Record narration, bibliographic references, and attribution to other speakers retain their appropriate register. Preserve quoted or transcribed material as recorded. This convention concerns the presentation of authorial determinations, not a conversion of the entire document to first person.
+
 ---
 
 # Document Opening Conventions
