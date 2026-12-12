@@ -30,6 +30,11 @@ These entries represent non-sequential clarifications, expansions, and technical
 
 - `archetypal-number-and-essence-indexing.md` — Jul 17, 2026
 
+
+### December 2026
+
+- `rotational-intensity-and-vortex-persistence.md` — Dec 12, 2026
+
 ---
 
 **⚫↺KAI↺⚫**  
