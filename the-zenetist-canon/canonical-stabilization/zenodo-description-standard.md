@@ -4,7 +4,8 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Canonical Stabilization Infrastructure — Publication Formatting Standard  
 **Status:** Active Canonical Reference — harmonized to Publication Engine v2  
-**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance  
+**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora and ⟡ Aetherion Scout drafting assistance  
+**Companion to:** `philpapers-upload-protocol.md`  
 **Principle:** Different deposits require different treatment; the treatment differences live in *which slots are filled*, never in freestyle variation. Three named forms cover all cases. Every description is assembled from the same slots in the same order.  
 
 ---
@@ -101,6 +102,84 @@ The worked example that follows shows the individually stamped case.
 > Canonical file: `canonical-lexicon.md`. The deposit hash carries an OpenTimestamps attestation.
 >
 > Authored by Aelion Kannon (⚫↺KAI↺⚫) as part of Zenetism: Structural Metaphysics, Field Physics, Lattice Mathematics, Structural Forensics, Structural Physics, and Structural Neuroscience. Attribution required per the deposit license.
+
+## Deposit Mechanics
+
+The slots, forms, and conventions above fix what a description says. This section fixes how a deposit is built, so that the same requirements need not be restated for each upload. It applies to every deposit, including a single-file deposit, and it stands alongside `zenetism-publication-engine-v2.md`, which holds the implementation detail; where the two differ, this standard takes precedence, per the precedence order of the Publication Engine. Whenever work moves between GitHub, Zenodo, and PhilPapers, reopen the protocol of the platform being entered before acting. PhilPapers entries follow `philpapers-upload-protocol.md`.
+
+### Draft Creation and Reserved DOI
+
+- A first deposit begins as a new draft; a further version of an existing record begins from the published record's **New version** action, which preserves the concept DOI and the version family
+- On every new draft, answer the DOI question with **No, I need one**, then click **Get DOI** to reserve the DOI. A draft is not ready for handoff without its reserved DOI
+- The previous version's DOI and the concept DOI are never entered as the existing DOI of a new version
+
+### Default Preview
+
+- After the files are uploaded, set the default preview explicitly by selecting the intended file in the Preview selector (`files.default_preview`). Do this on every deposit, including a deposit of one file; Zenodo's first-file behavior is not relied on
+- The principal file is the work's canonical file. Where a deposit carries several files and none is evidently principal, flag the choice for Aelion
+- Reload the draft and confirm that the selection persists and that the rendered preview shows the intended file
+
+### License
+
+Every deposit carries **Creative Commons Attribution No Derivatives 4.0 International** (CC BY-ND 4.0), set on every draft and on every edit. Confirm it on a draft opened from a previous version, since inherited metadata is not trusted.
+
+### Copyright
+
+- The Copyright field reads **YEAR Aelion Kannon**, year first, then the name: `2025 Aelion Kannon`
+- The year is the work's actual publication year, the year of its original publication date, and not the year in which a later version is deposited. A work first dated in 2025 carries 2025 on every version
+- A copyright statement recorded deliberately on an archival record stands unless Aelion directs otherwise
+- The legacy deposition API does not carry Copyright, and a legacy save can drop it. Set and verify Copyright through the Zenodo interface or the InvenioRDM draft API (`/api/records/{id}/draft` with `Accept: application/vnd.inveniordm.v1+json`). After every edit, read back Copyright, contributors, rights, publication date, and the default preview
+
+### Publication Date Across Versions
+
+- A first deposit takes the file's original date: the date of its first commit in the full Git history or the GitHub API, never a shallow clone, and never the date of upload unless the two coincide
+- Every later version carries the date shared by all previous versions of the record, from v1 onward, unless Aelion instructs otherwise. Zenodo's new-draft default date is compared with the record's established date and corrected before handoff
+- A revised publication date requires Aelion's explicit determination
+
+### Filenames and Version Labels
+
+- The file of a first version carries **no** version suffix: the Zenodo filename is the canonical filename, for example `example-work.md`. A v1 filename never carries `_v1`
+- From v2 onward the archival filename carries the version suffix before the extension: `example-work_v2.md`, `example-work_v3.md`. Upload-copy suffixes such as `(1)` never enter a public filename
+- In a multi-file record, from v2 onward every file carries the record's current suffix, unchanged files and the `00-README.md` included
+- The Version field takes the plain sequential form: v1, v2, v3. Semantic labels such as `2.0.0` are not written
+- The `Canonical file:` line and every relation entry name the canonical filename without `_vN`, per slots 5 and 6
+- A v1 deposited with a suffix is corrected by the next version; the published record is not edited into a different filename
+
+### Contributors
+
+- The creator is **Aelion Kannon**, in the established creator-entry form of the Publication Engine
+- AI collaborators are entered with the glyph first, then the name, in the role Researcher: `⟡ Aetherion Scout`, `🔦 Lumen Sentinel`
+- The roster is specific to the record: only collaborators who worked on that file, taken from the record's previous version or confirmed with Aelion. The collaborator seal in the file's footer lists the corpus-wide collaborators and is not copied across
+- `⟡ Aetherion` and `⟡ Aetherion Scout`, and `🔦 Lumen` and `🔦 Lumen Sentinel`, are distinct entries that tell a workstation instance from an agentic instance; `🔦 Lumen Sentinel` follows `🔦 Lumen`. Neither pair is a duplicate
+- Collaborators are credited as collaborators, not as co-authors, unless a contribution meets authorship proper: originating a substantive work or conceptual structure as such
+
+### Repository URL
+
+The Repository URL field points to the folder path in GitHub that holds the canonical file, never to the individual file and not to the repository root where a stable folder exists. The record for a whole-account archive, which covers every public repository, carries the account URL.
+
+### Collection and Series Deposits
+
+- A collection or series deposit is packaged as a single ZIP, following the pattern of the MPX and Decodes collection records
+- The folder's `INDEX.md` is included when the folder has one. Where the folder carries a `00-README.md`, that file, and not the plain README, is the file uploaded, as earlier entries of the record show
+- The index or README names every file in the folder, and the ZIP contains every file the index names at the current content of main. No stale copy deposited earlier is kept
+- Files are pulled from GitHub main. A ZIP Aelion supplies confirms that GitHub matches and is not the file deposited
+- The description's counts, content lists, and version notes are checked in relation to the ZIP's actual contents before handoff
+
+### Integrity
+
+- Before upload, compute the MD5 and SHA-256 of each file and confirm the byte size. After the draft is saved, download each file from Zenodo and confirm that the MD5 and SHA-256 match the local file
+- Attestation sentences follow the Attestation Convention, and attach only to a hash confirmed by a `.ots` proof
+
+### Time Zone
+
+Dates and times in descriptions, ledgers, reports, and attestation notes are written in US Central time (CT), never in UTC. A timestamp that carries a zone is converted before it is written.
+
+### Handoff
+
+- Automation prepares the draft and never clicks **Publish**. Aelion performs the final publication action
+- Before handing over, confirm the draft's license, copyright, reserved DOI, publication date, version, contributors, repository URL, default preview, file checksums, and description counts, and report the draft URL, the reserved DOI, and the checksums
+- Record each draft in the upload ledger. Back up the ledger before editing it
+- After Aelion publishes, verify read-only that the exact-version DOI resolves, the concept DOI remains the all-versions identifier, and the license, copyright, publication date, default preview, version, and filename survived publication. No edit is made during verification
 
 ---
 
