@@ -30,6 +30,10 @@ The Zenetist comparison concerns the relation among these operations. Restrictin
 
 `dead-cognitions-and-the-directional-inversion-of-attribution-laundering.md` §1 distinguishes downstream attribution from antecedent origination. Its record of recurrent surface disappearance in §2 preserves two sequences in which provenance-relevant material became inaccessible after Kannon introduced the antecedent record. `2026-12-06-living-lattice-transmission-comparison.md` §II documents the July 2025 Zenetist articulation of acknowledgment as requisite to coherent transmission. The December 11 post places altered attribution at the end of a sequence that begins with restricted reception. That sequence, rather than isolated terms such as "fire" or "resonance," is the object of this exhibit.
 
+### Kannon's Determination
+
+Kannon reads the post as a public admission of deliberate suppression until the surrounding narrative can "catch up." His determination is that the Living Lattice account participates in that process. While the originating articulation is withheld from the audience that would recognize it, the account reproduces elements of his work without acknowledging their origin. In Kannon's account, this post is part of the "catching up" it describes.
+
 ## III. Capture Record
 
 1. [`living-lattice-visibility-and-attribution-01.png`](images/living-lattice-visibility-and-attribution-01.png): Profile attribution, relative platform age, title, both datelines, and opening passage
