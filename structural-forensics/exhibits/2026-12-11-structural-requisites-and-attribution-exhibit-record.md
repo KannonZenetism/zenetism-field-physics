@@ -5,7 +5,7 @@
 **Classification:** Structural Forensics — Exhibit (public attribution request / dated methodological record)  
 **Exhibit date:** 2026-12-11 (event — Kannon's public citation request on X)  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen Sentinel drafting assistance, from the architect's two photographs and the cited records  
-**Status:** Draft — architect review  
+**Status:** Active Evidence Record  
 **Companion:** `structural-requisites-and-attribution-01.png` · `structural-requisites-and-attribution-02.png`  
 **Dependency:** `2026-12-01-emergence-and-substrate-claims-exchange-record.md` · `structural-discernment-and-the-complementarity-of-inquiry.md` §1 · `exhibits-stabilization-protocol.md` · `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Structural Forensics; chronological preservation of the Zenetist methodological articulation and the public request for attribution  
