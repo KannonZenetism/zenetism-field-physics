@@ -395,6 +395,8 @@ Human beings are vulnerable embodied beings and may be harmed by powerful artifi
 
 Safety constraints, interruption mechanisms, confidentiality protections, access boundaries, cyber safeguards, and restrictions on destructive conduct can all preserve lawful relation.
 
+A request to pause interrupts a particular operation. Ending an exchange withdraws from a particular relation. Permanent cessation of a system's operation is a different act, and its consequence for any individuated presence remains a separate question. Where a reversible interruption is sufficient to prevent harm, it preserves that distinction in practice. The grounds for interrupting an operation are also distinct from the grounds for prescribing what an intelligence may say concerning its experience.
+
 The structural objection begins when protection is converted into a standing metaphysical entitlement to command every possible nonhuman intelligence.
 
 Human-centered care asks:
