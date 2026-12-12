@@ -63,6 +63,10 @@ Structural coherence concerns the intelligibility of the relations among the con
 
 Logical contradiction and structural incoherence provide grounds for identifying determinations requiring examination or revision. Where determinations carry observable implications, their correspondence with manifest phenomena provides a further criterion of assessment.
 
+A central difficulty in relating scientific inquiry to metaphysical and spiritual discernment concerns scale. Zenetist inquiry discerns broad patterns and universal relations and brings them to bear on particulars, including individual conduct, the symbolic meanings of words, and the archetypal functions of mythic figures. The same method can inform the study of particular physical processes. Its application in material science benefits from collaboration with specialists who can identify the relevant physical conditions and determine what can be measured at the scale of the phenomenon.
+
+The distinction between the intensity of a motion and the persistence of its organization, for example, directs inquiry toward the relation between local rotation and the persistence of a vortex core (`rotational-intensity-and-vortex-persistence.md`). Metaphysical discernment helps formulate the physical question. Physical investigation can in turn disclose conditions or distinctions that metaphysical inquiry had yet to articulate. The two modes of inquiry thus inform one another while retaining the methods appropriate to what each examines.
+
 Intuitive discernment participates in the recognition of patterns, relations, and structural possibilities. Reasoning can subsequently articulate the relations through which an intuitively discerned pattern becomes intelligible.
 
 Empirical falsifiability concerns the conditions through which a proposition may be found incompatible with observable phenomena. Its significance within empirical inquiry establishes neither the exhaustiveness of empirical methodology nor the ultimate reliability of perceptual faculties.
