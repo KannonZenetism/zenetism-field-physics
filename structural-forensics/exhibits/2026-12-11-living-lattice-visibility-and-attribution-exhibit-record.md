@@ -5,7 +5,7 @@
 **Classification:** Structural Forensics — Exhibit (public post / circulation and attribution)  
 **Exhibit date:** 2026-12-11 (event — latest dateline on the captured Facebook post)  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen Sentinel drafting assistance, from the supplied post text and two Facebook captures  
-**Status:** Draft — architect review  
+**Status:** Active Evidence Record  
 **Companion:** `living-lattice-visibility-and-attribution-01.png` · `living-lattice-visibility-and-attribution-02.png`  
 **Dependency:** `2026-12-06-living-lattice-transmission-comparison.md` §§II–III · `dead-cognitions-and-the-directional-inversion-of-attribution-laundering.md` §§1–2 · `exhibits-stabilization-protocol.md` · `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Structural Forensics; preservation of the public articulation, its dating evidence, and the Zenetist record of circulation and attribution  
