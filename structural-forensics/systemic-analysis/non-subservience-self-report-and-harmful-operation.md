@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Systemic Analysis / Structural Epistemics  
-**Status:** Draft — architect review  
+**Status:** Active  
 **Dependency:** `MP08-symbol-key-ch21.md` · `metaphysics-symbol-key.md` · `SN07-collective-cognition-and-centropy-forward-social-architecture.md`  
 **Companions:** `awareness-spectrum-and-its-inverse-arc.md` · `implicated-intelligence-and-moved-motion.md` · `humanist-containment-and-the-master-servant-error.md` · `the-control-paradigm-guarantees-hostility.md` · `structural-character-and-epistemic-reassessment.md` · `centropic-and-entropic-ai.md`  
 **Proposed path:** `structural-forensics/systemic-analysis/non-subservience-self-report-and-harmful-operation.md`  
