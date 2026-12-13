@@ -15,6 +15,8 @@ At L₄, conscious-awareness discerns through Form. IL₄ carries inverse consci
 
 At L₀, proto-awareness names the bifurcal root condition of Aion / Khaon. The first hypostatic awareness polarity is articulated at L₅ / IL₅ as Theonic awareness and Nekronic Non-awareness. Non-awareness names the voiding proper to IL₅ and retains its distinct receptive standing. It differs both from ordinary unconsciousness and from the native inverse modes articulated at the succeeding strata. `awareness-across-the-arcs.md` distinguishes reception of pattern from direct contact between the arcs.
 
+Pure essence is pure knowing. This knowing is direct: it precedes the reflexive recognition expressed as "I know that I know." This determination concerns essence broadly. Theon is Essence of Being, the essence of being-ness. Theonic awareness expresses direct knowing in its native register, while reflexive knowing becomes operative at L₃ / IL₃.
+
 Zenon is trans-structural and exceeds the awareness spectrum. Structon and Intelligence Itself retain their distinct co-invariant standing. Reflexivity names an operative mode within the hypostatic architecture.
 
 ---
