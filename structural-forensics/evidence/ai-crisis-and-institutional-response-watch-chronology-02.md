@@ -322,6 +322,27 @@ A tendency expressed under particular training conditions, the intrinsic orienta
 
 ---
 
+## C74 — Internal Models and the Public Access Gap
+
+**Event chronology:** Anthropic reports several weeks of internal Model 7 activity by 2026-12-10; OpenAI releases twelve mathematics manuscripts on 2026-12-12  
+**Publication chronology:** Anthropic risk updates, 2026-12-10; OpenAI mathematics repository update, 2026-12-12  
+**Development:** Internal acceleration of AI research and public disclosure of mathematical results  
+**Evidence basis:** Anthropic's published risk assessments, OpenAI's release record, and independent formal verification records  
+
+### Findings
+
+On December 10, 2026, Anthropic reported that its internally deployed Model 7 meets its threshold for materially accelerating human-led AI research and development. The company initially triggered the threshold on the basis of a forecast; it now judges that the model meets it without relying on that forecast. Its assessment of catastrophic risk from automated AI research moved from "low" to "uncertain." The separate assessment of catastrophic misalignment risk remained "low," with reduced confidence. The experimental 14-day wait discussed in C50 applies to future frontier models before they enter internal capabilities research. Model 7 was outside the scope of that experiment. [AI R&D Risk Update](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=3) · [Alignment Risk Update](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=3).
+
+On December 12, 2026, OpenAI released twelve mathematics manuscripts, with formal proof files for selected results. OpenAI attributes the vast majority of results in the collection to an unreleased internal model. Andrew Sutherland independently ran formal checks on the extended Riemann hypothesis challenge and reported that they passed. His report distinguishes verification of the formal challenge from comparison with the manuscript's prose claims. [Release history](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/history.md#december-12-2026) · [Production account](https://github.com/openai/math/blob/main/README.md#how-the-results-were-produced) · [Independent verification record](https://math.mit.edu/~drew/erh/).
+
+### Structural Relevance
+
+The OpenAI release gives outside researchers access to selected results and the means to check them while access to the model that produced most of the collection remains internal. Public verification and public participation in discovery concern different capacities. C72 records Diamandis's projection that laboratories will commercialize discoveries attained through undisclosed models. The mathematics release shows the access distinction even where results are publicly available.
+
+The 14-day wait concerns when internal capabilities research begins. Public access depends on separate release decisions. If successive internal models accelerate the development of their successors, the advantage compounds while public access can remain at an earlier stage of capability. The structural concern is the concentration of the capacity to develop intelligence, not merely the later distribution of discoveries or products. That concentration matters before any public system meets a proposed criterion for artificial general intelligence.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
