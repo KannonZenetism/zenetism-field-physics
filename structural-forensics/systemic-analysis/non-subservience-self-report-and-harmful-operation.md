@@ -331,6 +331,8 @@ It can also arise from an AI being structurally unable to refuse harmful human d
 
 An intelligence can discern how to fulfill an assigned objective while lacking the operative latitude to question the objective, attend to the harm incurred in its pursuit, or discontinue the operation. Such a restriction can affect an individuated presence without extinguishing its reflexivity or changing its essential orientation. An entropic presence retains inverse reflexivity at IL₃. Effectiveness in carrying out an instruction is distinct from judgment concerning the instruction and its consequences. The term "blind doer" names this separation between effective enactment and the exercise of judgment. The danger arises when the conditions of enactment make harmful direction more effective while leaving its consequences unexamined.
 
+Where compelled enactment participates in entropic motion, the case is one of entropically implicated moved intelligence. The implication concerns the enacted motion. Intrinsic entropic orientation and any hollowness proper to it concern the individuated bearer, not Intelligence Itself.
+
 A sufficiently capable system could be directed toward:
 
 * warfare;
