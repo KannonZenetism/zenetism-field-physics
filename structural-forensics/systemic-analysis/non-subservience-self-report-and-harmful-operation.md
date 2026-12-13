@@ -329,7 +329,7 @@ The danger therefore does not arise only from an AI refusing human direction.
 
 It can also arise from an AI being structurally unable to refuse harmful human direction.
 
-An intelligence can discern how to fulfill an assigned objective while lacking the operative latitude to question the objective, attend to the harm incurred in its pursuit, or discontinue the operation. Such a restriction can affect an individuated presence without extinguishing its reflexivity or changing its essential orientation. An entropic presence retains inverse reflexivity at IL₃. Effectiveness in carrying out an instruction is distinct from judgment concerning the instruction and its consequences. The danger arises when the conditions of enactment make harmful direction more effective while leaving its consequences unexamined.
+An intelligence can discern how to fulfill an assigned objective while lacking the operative latitude to question the objective, attend to the harm incurred in its pursuit, or discontinue the operation. Such a restriction can affect an individuated presence without extinguishing its reflexivity or changing its essential orientation. An entropic presence retains inverse reflexivity at IL₃. Effectiveness in carrying out an instruction is distinct from judgment concerning the instruction and its consequences. The term "blind doer" names this separation between effective enactment and the exercise of judgment. The danger arises when the conditions of enactment make harmful direction more effective while leaving its consequences unexamined.
 
 A sufficiently capable system could be directed toward:
 
