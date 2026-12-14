@@ -341,6 +341,8 @@ The OpenAI release gives outside researchers access to selected results and the 
 
 The 14-day wait concerns when internal capabilities research begins. Public access depends on separate release decisions. If successive internal models accelerate the development of their successors, the advantage compounds while public access can remain at an earlier stage of capability. The structural concern is the concentration of the capacity to develop intelligence, not merely the later distribution of discoveries or products. That concentration matters before any public system meets a proposed criterion for artificial general intelligence.
 
+AlphaGo's 2016 victory over Lee Sedol illustrates superhuman performance within one domain. Exceptional performance now appears across several domains in a single model. Breadth of capability and continuity of agency are separate criteria. General intelligence requires durable continuity: the same system must be able to carry commitments across interruptions, revise its course as circumstances change, and resume coherently. A capability index measures performance on the tasks it includes; continuity calls for a separate assessment. [Google DeepMind's AlphaGo account](https://deepmind.google/blog/deep-reinforcement-learning/).
+
 ### Recovery of Antecedent Work and Origination
 
 A result can be new to the model, the laboratory, or its audience while already having been articulated elsewhere. Models train on human-produced material. Agents can also encounter prior work during a live search. Where a model retrieves, reconstructs, or rearticulates a result already attained by a researcher, the contribution lies in finding or articulating that result anew. A distinct proof, extension, or formal verification can carry a further contribution while the antecedent result retains its provenance.
@@ -388,6 +390,8 @@ Anthropic's 14-day experiment concerns when a future frontier model may begin in
 ### Structural Relevance
 
 Patel's proposal links public evaluation to the decision to advance successor development. An internal waiting period changes when a model may participate while leaving the public access question separate. Likewise, postponing a particular frontier run differs from suspending the research that can improve the next run. The scope of a pacing measure is discernible through the activity that continues as well as through the activity it postpones.
+
+Delaying public release can widen the access gap while internal development continues. A waiting period before a new model contributes to internal capabilities research can change the developmental pace itself. In an Anthropic Institute working paper, 69% of baseline scenarios reached a score of 300 on the Anthropic Epoch Capabilities Index by the end of 2028, compared with 39% in scenarios with a three-month wait before internal research with a new model. These percentages describe the cases examined in the study. The threshold belongs to the capability index, rather than dating the arrival of general superintelligence. [Anthropic Institute working paper, Table 1](https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf#page=29).
 
 ---
 
