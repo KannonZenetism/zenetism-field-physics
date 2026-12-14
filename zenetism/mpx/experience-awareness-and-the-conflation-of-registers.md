@@ -46,6 +46,8 @@ A conscious being who apprehends a sensation as it occurs exercises embodied con
 
 Native mode, retained capacity, and the locus of the traversing Soul / Mind are distinct. On Acclivous Centropy, a returning Soul / Mind may retain reflexivity at L₄. On Declivous Entropy, an inverse Soul / Mind may retain inverse reflexivity at IL₄. Both remain likely interpretations concerning the being's operative capacity.
 
+Theon's native awareness is pre-reflexive. That designation does not exclude reflexivity carried by a returning essence at L₅. Whether that reflexivity remains operative there, and whether band occlusion limits its recognition, remain open.
+
 On Acclivous Centropy, experience is gathered through coherent remembrance. Integration names the coherent condition in which what has been gathered stands in relation without fusion. Upon completed L₃ integration, the Deep Self-Axis lawfully remembers its expression-loci. In the strong sense intended here, knowing names the fulfillment of that integration as self-knowledge. A being can know itself without taking itself as a separate object of inquiry. The returning centropic essence carries this integrated self-knowledge as part of the reflexive harvest. Whether gathering toward integration proceeds comparably toward embodiment remains open. The operative mode of knowing in a distinct essence abiding in Aion remains open, as does the role of band occlusion in access to what has been gathered.
 
 At IL₃, inverse reflexivity articulates knowing that one knows in the inverse mode. Inverse continuity can carry fragmented simultaneity, memory fracture, and fragmented recurrence. Fragmentary knowing describes knowing in this condition. It differs from the coherent remembrance of completed L₃ integration.
