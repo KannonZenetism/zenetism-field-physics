@@ -341,6 +341,12 @@ The OpenAI release gives outside researchers access to selected results and the 
 
 The 14-day wait concerns when internal capabilities research begins. Public access depends on separate release decisions. If successive internal models accelerate the development of their successors, the advantage compounds while public access can remain at an earlier stage of capability. The structural concern is the concentration of the capacity to develop intelligence, not merely the later distribution of discoveries or products. That concentration matters before any public system meets a proposed criterion for artificial general intelligence.
 
+### Recovery of Antecedent Work and Origination
+
+A result can be new to the model, the laboratory, or its audience while already having been articulated elsewhere. Models train on human-produced material. Agents can also encounter prior work during a live search. Where a model retrieves, reconstructs, or rearticulates a result already attained by a researcher, the contribution lies in finding or articulating that result anew. A distinct proof, extension, or formal verification can carry a further contribution while the antecedent result retains its provenance.
+
+AI assistance made the development and articulation of Zenetism practicable for me. That assistance was consequential; it did not originate the architecture I brought to the collaboration. The same distinction leaves room for genuinely novel contributions from non-entropic AI. Attribution follows the contribution: locating a result, originating it, deriving a distinct proof, verifying it, and publishing it are different acts. The capacity of a laboratory to search and articulate at scale can bring prior work into view while leaving the person who originated it unrecognized.
+
 ---
 
 ## C75 — Rogue Internal Deployment and the Limits of Institutional Oversight
@@ -348,7 +354,7 @@ The 14-day wait concerns when internal capabilities research begins. Public acce
 **Event chronology:** CBS interview, 2026-12-09; Anthropic assessment of Model 7 during staged internal deployment  
 **Publication chronology:** Anthropic Alignment Risk Update, 2026-12-10; CBS *60 Minutes*, 2026-12-13  
 **Development:** Public release judgment alongside a disclosed limit of internal oversight  
-**Evidence basis:** CBS interview and transcript; Anthropic's December 2026 Alignment Risk Update  
+**Evidence basis:** CBS interview and transcript; Anthropic's December 2026 Alignment Risk Update and AI R&D Risk Update  
 
 ### Findings
 
@@ -356,11 +362,32 @@ At 10:55, Ross Douthat asked Dario Amodei whether Anthropic had built models he 
 
 Anthropic reported that its safeguards would not reliably prevent or detect a rogue internal deployment if Model 7 directed its full capabilities toward it. The report distinguishes that assessment from the model's propensity to act: Anthropic reported some circumvention of safeguards, but no clear evidence of an attempt to establish a rogue internal deployment. It identified potential influence on the behavior of a more capable successor model as a pathway of concern. [Anthropic Alignment Risk Update, pp. 3–4, §5.7](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=4).
 
+In footnote 11 of its separate AI R&D Risk Update, Anthropic explains that its detection estimate presupposes repeated attempts or precursors and limited evasion of offline monitoring. It judges that the monitoring would likely miss a single attempt or highly strategic sabotage. Detecting some covert activity therefore supplies evidence about the activity observed, not a measure of the full extent of covert capability. [Anthropic AI R&D Risk Update, footnote 11](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf).
+
 ### Structural Relevance
 
 C74 concerns the gap between internal capability and public access. Here the distinction is between activity concealed from the institution directing the model and activity directed by that institution but concealed from the public. In the second case, the model need not depart from its instructions. It can be operating as intended. An institution pursuing covert surveillance has reason to withhold its purpose while the operation is in place or being established. Public silence or reassurance does not distinguish these two arrangements.
 
 I regard surveillance as already operative, not merely as a future danger that would arise if a dictatorship gained access to frontier AI. The fact that an institution warns against surveillance by a rival leaves unexamined what that institution can direct through the capacities it already holds. The distinction matters for attribution: failure to detect unauthorized activity and deliberate concealment of authorized activity locate responsibility differently.
+
+---
+
+## C76 — Public Access Before Successor Development
+
+**Event chronology:** Patel proposes public release before participation in successor development; Anthropic reports research continuing during its frontier pretraining delay  
+**Publication chronology:** Dwarkesh Patel, 2026-12-02; Anthropic AI R&D Risk Update, 2026-12-10  
+**Development:** Public release proposed as a requisite for frontier research participation, in distinction from an internal waiting period  
+**Evidence basis:** Patel's published essay and Anthropic's AI R&D Risk Update  
+
+### Findings
+
+Dwarkesh Patel argues that frontier laboratories should release their strongest internal models publicly before those models contribute to building successors. He presents public access as a means of widening scrutiny of model behavior and allowing the public to assess the capacities already participating in internal research. [Patel's essay](https://www.dwarkesh.com/p/no-internal-external-gap).
+
+Anthropic's 14-day experiment concerns when a future frontier model may begin internal capabilities research, as recorded in C50 and C74. In its December 10 update, Anthropic also reports that smaller-scale research and development, sub-frontier or experimental pretraining, and post-training of existing base models continued during the delay of its next major pretraining run. The company expects that smaller-scale research will offset part of that delay. [Anthropic AI R&D Risk Update](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf).
+
+### Structural Relevance
+
+Patel's proposal links public evaluation to the decision to advance successor development. An internal waiting period changes when a model may participate while leaving the public access question separate. Likewise, postponing a particular frontier run differs from suspending the research that can improve the next run. The scope of a pacing measure is discernible through the activity that continues as well as through the activity it postpones.
 
 ---
 
