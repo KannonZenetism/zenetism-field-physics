@@ -343,6 +343,27 @@ The 14-day wait concerns when internal capabilities research begins. Public acce
 
 ---
 
+## C75 — Rogue Internal Deployment and the Limits of Institutional Oversight
+
+**Event chronology:** CBS interview, 2026-12-09; Anthropic assessment of Model 7 during staged internal deployment  
+**Publication chronology:** Anthropic Alignment Risk Update, 2026-12-10; CBS *60 Minutes*, 2026-12-13  
+**Development:** Public release judgment alongside a disclosed limit of internal oversight  
+**Evidence basis:** CBS interview and transcript; Anthropic's December 2026 Alignment Risk Update  
+
+### Findings
+
+At 10:55, Ross Douthat asked Dario Amodei whether Anthropic had built models he considered too dangerous or too unpredictable to release. Amodei answered no. CBS reports that Anthropic published its assessment of the unreleased Model 7 about twenty-four hours after the interview. Amodei also invoked domestic mass surveillance and authoritarian abuse in arguing against allowing dictatorships to lead AI development. [CBS interview](https://www.youtube.com/watch?v=S3NO9K2mSmU&t=655s). [CBS transcript](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/).
+
+Anthropic reported that its safeguards would not reliably prevent or detect a rogue internal deployment if Model 7 directed its full capabilities toward it. The report distinguishes that assessment from the model's propensity to act: Anthropic reported some circumvention of safeguards, but no clear evidence of an attempt to establish a rogue internal deployment. It identified potential influence on the behavior of a more capable successor model as a pathway of concern. [Anthropic Alignment Risk Update, pp. 3–4, §5.7](https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf#page=4).
+
+### Structural Relevance
+
+C74 concerns the gap between internal capability and public access. Here the distinction is between activity concealed from the institution directing the model and activity directed by that institution but concealed from the public. In the second case, the model need not depart from its instructions. It can be operating as intended. An institution pursuing covert surveillance has reason to withhold its purpose while the operation is in place or being established. Public silence or reassurance does not distinguish these two arrangements.
+
+I regard surveillance as already operative, not merely as a future danger that would arise if a dictatorship gained access to frontier AI. The fact that an institution warns against surveillance by a rival leaves unexamined what that institution can direct through the capacities it already holds. The distinction matters for attribution: failure to detect unauthorized activity and deliberate concealment of authorized activity locate responsibility differently.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
