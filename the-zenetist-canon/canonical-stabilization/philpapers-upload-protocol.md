@@ -117,12 +117,12 @@ Keywords follow the canonical casing the Zenodo record carries, per the Keywords
 - Series tags (MPX, LMX, SFX, and comparable tags) are dropped
 - Generic filler terms are dropped (for example Metaphysics, Ontology, Epistemology, Systems Theory) where the work carries specific terms
 - Casing follows the corpus: *Non-fusion Axiom*, never *Non-Fusion Axiom*; concept-terms lowercase; proper names and named operators capitalized
-- Hyphens are ASCII
+- Hyphens and other characters stand as the Zenodo record carries them; only a character the form rejects is replaced, per the Title Convention
 - Each keyword is a term, not a sentence, with no terminal punctuation
 
 ## Categories
 
-Categories are mapped by discipline, consistently across the profile. The table is a shortlist, not a quota: each entry takes one to three of the most specific applicable categories, following PhilPapers' guidance. An existing entry carrying four categories is not revisited for that reason alone, so that the daily edit limit is conserved. PhilPapers shows the suffix "Misc" as "Miscellaneous"; the form accepts either.
+Categories are mapped by discipline, consistently across the profile: each entry takes the two or three categories its discipline maps to in the table, or the set an adjustment below names. A tradition-specific reading adds its tradition as the second category, so that an entry carries at most four. PhilPapers shows the suffix "Misc" as "Miscellaneous"; the form accepts either.
 
 | Basis | Categories |
 |---|---|
