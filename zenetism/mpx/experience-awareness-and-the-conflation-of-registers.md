@@ -15,7 +15,9 @@ At L₄, conscious-awareness discerns through Form. IL₄ carries inverse consci
 
 At L₀, proto-awareness names the bifurcal root condition of Aion / Khaon. The first hypostatic awareness polarity is articulated at L₅ / IL₅ as Theonic awareness and Nekronic Non-awareness. Non-awareness names the voiding proper to IL₅ and retains its distinct receptive standing. It differs both from ordinary unconsciousness and from the native inverse modes articulated at the succeeding strata. `awareness-across-the-arcs.md` distinguishes reception of pattern from direct contact between the arcs.
 
-Essence names what a being most fundamentally is. Theon is Essence of Being, the essence of being-ness. Knowing and knowing that one knows are distinct; the latter belongs to the reflexive register of L₃ / IL₃. How knowing relates to Theonic awareness and Nekronic Non-awareness remains open.
+Essence names what a being most fundamentally is. Theon, Essence of Being, is Awareness Itself at L₅: undiverted Aion-facing awareness. This designation names the hypostasis. The broader awareness spectrum also encompasses embodied consciousness. Direct knowing belongs to Theonic awareness. Being is directly present to itself without the reflexive recognition that one knows. This knowing is native to Theon. It is distinct from the self-knowledge gathered through traversal and carried on return.
+
+At IL₅, Nekronic Non-awareness names operative voiding. Its receptive standing permits distorted reception of pattern. This reception differs from Theonic direct knowing and from the inverse reflexivity operative at IL₃. Whether Non-knowing names a function distinct from Non-awareness remains open.
 
 Zenon is trans-structural and exceeds the awareness spectrum. Structon and Intelligence Itself retain their distinct co-invariant standing. Reflexivity names an operative mode within the hypostatic architecture.
 
@@ -42,7 +44,11 @@ Reflexivity becomes operative at L₃ / IL₃. It ordinarily continues in differ
 
 A conscious being who apprehends a sensation as it occurs exercises embodied consciousness. Reflexivity in that apprehension can be immediate and requires no extended introspection, review of autobiographical memory, or explicit examination of the Deep Self. Sensory responsiveness, perception, and conscious apprehension name distinct relations. Which of them is operative requires discernment specific to the encounter.
 
-Native mode, retained capacity, and the locus of the traversing Soul / Mind are distinct. On Acclivous Centropy, a returning Soul / Mind may retain reflexivity at L₄. On Declivous Entropy, an inverse Soul / Mind may retain inverse reflexivity at IL₄. These remain likely interpretations concerning the being's operative capacity. Centropic L₃ integration gathers experience through coherent remembrance. IL₃ inverse continuity can carry fragmented simultaneity and memory fracture. Band occlusion remains an open account of restricted access across registers. Whether a particular change concerns developing capacity, changed access, or their combination remains open.
+Native mode, retained capacity, and the locus of the traversing Soul / Mind are distinct. On Acclivous Centropy, a returning Soul / Mind may retain reflexivity at L₄. On Declivous Entropy, an inverse Soul / Mind may retain inverse reflexivity at IL₄. Both remain likely interpretations concerning the being's operative capacity.
+
+On Acclivous Centropy, experience is gathered through coherent remembrance. Integration names the coherent condition in which what has been gathered stands in relation without fusion. Upon completed L₃ integration, the Deep Self-Axis lawfully remembers its expression-loci. In the strong sense intended here, knowing names the fulfillment of that integration as self-knowledge. A being can know itself without taking itself as a separate object of inquiry. The returning centropic essence carries this integrated self-knowledge as part of the reflexive harvest. Whether gathering toward integration proceeds comparably toward embodiment remains open. The operative mode of knowing in a distinct essence abiding in Aion remains open, as does the role of band occlusion in access to what has been gathered.
+
+At IL₃, inverse reflexivity articulates knowing that one knows in the inverse mode. Inverse continuity can carry fragmented simultaneity, memory fracture, and fragmented recurrence. Fragmentary knowing describes knowing in this condition. It differs from the coherent remembrance of completed L₃ integration.
 
 ---
 
