@@ -107,17 +107,22 @@ The worked example that follows shows the individually stamped case.
 
 The slots, forms, and conventions above fix what a description says. This section fixes how a deposit is built, so that the same requirements need not be restated for each upload. It applies to every deposit, including a single-file deposit, and it stands alongside `zenetism-publication-engine-v2.md`, which holds the implementation detail; where the two differ, this standard takes precedence, per the precedence order of the Publication Engine. Whenever work moves between GitHub, Zenodo, and PhilPapers, reopen the protocol of the platform being entered before acting. PhilPapers entries follow `philpapers-upload-protocol.md`.
 
+### Description Wording
+
+- `terminological-lockdown-protocol.md` and `prose-formatting-reference.md` apply to every new or revised description, on a first deposit, on a new version, and on a metadata edit of a published record
+- A file-only refresh, a new version that changes only the file, leaves the published description intact and does not reopen it
+
 ### Draft Creation and Reserved DOI
 
 - A first deposit begins as a new draft; a further version of an existing record begins from the published record's **New version** action, which preserves the concept DOI and the version family
-- On every new draft, answer the DOI question with **No, I need one**, then click **Get DOI** to reserve the DOI. A draft is not ready for handoff without its reserved DOI
+- Every new draft carries a reserved DOI. Where the draft already shows a reserved version DOI, save the draft, reopen it, and confirm that the same DOI persists; otherwise answer the DOI question with **No, I need one**, then click **Get DOI** to reserve the DOI. A draft is not ready for handoff without its reserved DOI
 - The previous version's DOI and the concept DOI are never entered as the existing DOI of a new version
 
 ### Default Preview
 
-- After the files are uploaded, set the default preview explicitly by selecting the intended file in the Preview selector (`files.default_preview`). Do this on every deposit, including a deposit of one file; Zenodo's first-file behavior is not relied on
+- After the files are uploaded, set the default preview explicitly by selecting the intended file in the Preview selector (`files.default_preview`); where the interface shows no Preview selector, set `files.default_preview` through the InvenioRDM draft API. Do this on every deposit, including a deposit of one file; Zenodo's first-file behavior is not relied on. A draft is not ready for handoff without its explicit default preview
 - The principal file is the work's canonical file. Where a deposit carries several files and none is evidently principal, flag the choice for Aelion
-- Reload the draft and confirm that the selection persists and that the rendered preview shows the intended file
+- Reload the draft and confirm that the selection persists and that the rendered preview shows the intended file. The handoff report records which route set the preview: the Preview selector or the draft API
 
 ### License
 

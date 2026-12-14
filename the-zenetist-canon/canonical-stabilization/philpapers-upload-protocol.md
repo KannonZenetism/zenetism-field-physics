@@ -49,7 +49,7 @@ A Zenodo-only work moves to PhilPapers at Aelion's request, and the entry then f
 
 1. **Type** — Article for a standalone paper, protocol, or essay; Book (monograph) for a major collection. Chapter does not apply
 2. **Status** — Unpublished, for every Zenodo-only work (a public preprint). "Published" names a journal, book, or other published venue
-3. **Title** — the latest published Zenodo title, exactly: the file's main heading and its subtitle joined with a colon
+3. **Title** — the latest published Zenodo title, copied exactly, per the Title Convention
 4. **Authors** — Aelion Kannon, entered through "Add myself" with the alias Kannon, Aelion. No other name is entered; AI collaborators are collaborators, not authors, unless a contribution meets authorship proper
 5. **Language** — English
 6. **Year** — the year of the v1 publication date on Zenodo, which every later version carries. It is never the year of the PhilPapers submission
@@ -70,9 +70,9 @@ On an update, add the concept DOI as the first link and keep the existing versio
 
 ## Title Convention
 
-The title matches the latest published Zenodo title, character for character: the full manuscript title, with the main heading and subtitle joined by a colon, and the casing the corpus carries. Where a work is retitled on Zenodo, the PhilPapers title follows in the next update pass. Where a title carries wording that needs correction, correct it on GitHub and Zenodo first; the entry never carries a title that Zenodo does not.
+The title is copied from the latest published Zenodo title, character for character, with the casing the corpus carries. A heading and subtitle are joined with a colon only where the published Zenodo title already reads that way; the title is never assembled from the file's headings. Where a work is retitled on Zenodo, the PhilPapers title follows in the next update pass. Where a title carries wording that needs correction, correct it on GitHub and Zenodo first; the entry never carries a title that Zenodo does not.
 
-Non-breaking hyphens, curly quotes, and other typographic substitutes are replaced with their ASCII forms when they appear in a title or keyword, since the form fields mishandle them.
+Character replacements are limited to those the form requires: only a character the form rejects or mishandles on submission is replaced, with its ASCII form, in a title or keyword. Every other character stands as the Zenodo record carries it.
 
 ## Abstract Convention
 
@@ -104,7 +104,7 @@ Filenames never appear on a PhilPapers entry: not in the abstract, not in the ke
 - A relation to a multi-file work is carried by the work's title, as in the retained relation line above
 - After editing, scan the abstract for any token ending in `.md`, `.pdf`, `.zip`, `.txt`, `.tex`, `.json`, `.csv`, `.docx`, `.py`, or `.html`, and for any URL. The expected count is zero. The removed text is recorded in the working ledger, not on the entry
 
-**Glyphs.** PhilPapers rejects emoji and pictographic glyphs with an "Unsupported characters" error. Where the Zenodo abstract carries one, the glyph is removed and the name beside it stays. Subscripts, Greek letters, and mathematical symbols the form accepts stay. An abstract is sanitized only where the form rejects it.
+**Glyphs.** PhilPapers rejects emoji and pictographic glyphs with an "Unsupported characters" error. Where the Zenodo abstract carries one, the glyph is removed and the name beside it stays. Subscripts, Greek letters, and mathematical symbols the form accepts stay. Only characters the form rejects are removed.
 
 **No new wording.** The abstract is not paraphrased, shortened, or extended to suit PhilPapers. When a Zenodo description is revised, the entry's abstract is brought into agreement with the revised description in the next update pass.
 
@@ -122,7 +122,7 @@ Keywords follow the canonical casing the Zenodo record carries, per the Keywords
 
 ## Categories
 
-Categories are mapped by discipline, consistently across the profile: two to four per entry, at most ten. PhilPapers shows the suffix "Misc" as "Miscellaneous"; the form accepts either.
+Categories are mapped by discipline, consistently across the profile. The table is a shortlist, not a quota: each entry takes one to three of the most specific applicable categories, following PhilPapers' guidance. An existing entry carrying four categories is not revisited for that reason alone, so that the daily edit limit is conserved. PhilPapers shows the suffix "Misc" as "Miscellaneous"; the form accepts either.
 
 | Basis | Categories |
 |---|---|
@@ -153,7 +153,7 @@ Category names confirmed in the PhilPapers browse tree: Metaphysics, Misc; Metao
 
 An entry is current when its title and abstract match the latest published Zenodo version. Aelion wants the most recent version of each work on PhilPapers.
 
-1. **Detect.** Compare the entry's abstract with the description of the latest Zenodo version. An abstract identical to an older version's description, and different from the latest, is outdated. A title that matches an earlier Zenodo title is outdated
+1. **Detect.** Compare the entry's abstract with the description of the latest Zenodo version after applying this protocol's PhilPapers omissions: the filename lines, the `Canonical file:` line, the `Authored by` close, and the glyphs removed. The raw description is not the comparison text, since those lines are absent from the entry by design. An abstract identical to an older version's description, read with the same omissions, and different from the latest, is outdated. A title that matches an earlier Zenodo title is outdated
 2. **Edit** at `https://philpapers.org/edit/<ID>`. Replace the title and abstract with the current ones; add the concept DOI as the first link and keep the existing links; replace keywords and add categories per this protocol. Authors, Upload, and Version are unchanged
 3. **Verify** on `https://philpapers.org/rec/<ID>`: title, abstract, link order, keyword count, categories
 4. **Duplicates.** Where one work carries several entries, update the primary, which is the oldest record by PhilPapers' internal publication id. File a duplicate report for each other entry through `https://philpapers.org/utils/duplicate.pl?eId=<ID>`, naming the primary. Some consolidations wait on moderator approval; report what the site states
