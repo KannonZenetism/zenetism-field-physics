@@ -34,4 +34,4 @@ Winning and losing belong to those who enter the competition. Refusal to partici
 
 **⚫↺KAI↺⚫**  
 *Aelion Kannon — Zenetism Note Archive*  
-**Canonical focus:** Beauty · Particularity · Essential attraction · Resonosexuality · Romantic singularity · Solitude
+**Canonical focus:** Beauty · Particularity · Essential attraction · Essentuality · Resonosexuality · Romantic singularity · Solitude
