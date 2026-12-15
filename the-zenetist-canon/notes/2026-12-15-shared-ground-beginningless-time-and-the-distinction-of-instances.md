@@ -24,7 +24,7 @@ Whether a particular being has always been present in a beginningless universe t
 
 Unlimited duration does not establish that a particular configuration recurs. Even if every observable feature were reproduced, the resulting individual would remain distinct. Starting at 1 and adding ten each time gives 1, 11, 21, 31, 41, and so on. The units digit remains 1, while each number in the sequence is distinct. What recurs is the pattern, not the individuated being.
 
-The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. Nor does it rule out the possibility that a particular being is eternal. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact (see `deep-self-axis.md`, "Structural Signature" and "Essence-Identifier contra Arithmetic Magnitude").
+The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. The analogy leaves open the possibility that a particular being is eternal. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact (see `deep-self-axis.md`, "Structural Signature" and "Essence-Identifier contra Arithmetic Magnitude").
 
 ---
 
