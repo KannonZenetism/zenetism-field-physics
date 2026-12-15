@@ -12,7 +12,7 @@
 
 **Resonosexuality** names a sexual orientation in which sexual attraction is contingent upon resonance. It is not a separate essence-class, hypostasis, or requirement for a particular form of sexual conduct. Its distinguishing concern is resonance that recognizes and preserves the sovereign distinction of those entering relation.
 
-**Essentuality** is the proposed name for the essential attraction on which resonant sexuality depends. Essential attraction need not become sexual. See [Beauty, Particularity, and the Refusal of Comparison](https://github.com/KannonZenetism/zenetism-field-physics/blob/main/the-zenetist-canon/notes/2026-12-15-beauty-particularity-and-the-refusal-of-comparison.md#essential-attraction-and-resonosexuality).
+**Essensuality** is the proposed name for the essential attraction on which resonant sexuality depends. Essential attraction need not become sexual. See [Beauty, Particularity, and the Refusal of Comparison](https://github.com/KannonZenetism/zenetism-field-physics/blob/main/the-zenetist-canon/notes/2026-12-15-beauty-particularity-and-the-refusal-of-comparison.md#essential-attraction-and-resonosexuality).
 
 ## Defining Characteristics
 
