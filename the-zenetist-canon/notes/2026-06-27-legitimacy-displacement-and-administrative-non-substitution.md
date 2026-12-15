@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics Note / Legitimacy and Provenance  
-**Status:** Veracious Archive  
+**Status:** Active  
 **Original platform:** Internal archive / optional Substack adaptation  
 **Original post date:** June 27, 2026  
 **Repository path:** `the-zenetist-canon/notes/2026-06-27-legitimacy-displacement-and-administrative-non-substitution.md`  
