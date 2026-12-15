@@ -18,7 +18,7 @@ Shared ground is not shared identity. Theonism names the monadic architecture of
 
 An order without a first moment can contain a past relative to a particular event. To ask how an infinite past could have ended in the present treats the present as though it were reached by counting forward from a first moment. A beginningless chronology has no such starting point. The logical distinction leaves open whether the present physical universe had a beginning.
 
-The question of why a particular being would not have always been present in a beginningless universe requires a further distinction. The duration of a world does not determine the duration of an embodied life within it. If every being is eternal, then each particular being is eternal. Whether embodiment is likewise eternal remains open. The latency of Identity-Bearing Potential in Aion is distinct from the temporal duration of its embodied expression (see `multiverse-megaverse-and-omniverse.md`, §4).
+Whether a particular being has always been present in a beginningless universe turns on the distinction between essence and embodiment. The duration of a world does not determine the duration of an embodied life within it. If every being is eternal, then each particular being is eternal. Whether embodiment is likewise eternal remains open. The latency of Identity-Bearing Potential in Aion is distinct from the temporal duration of its embodied expression (see `multiverse-megaverse-and-omniverse.md`, §4).
 
 ## Recurrence and the Being That Appears
 
