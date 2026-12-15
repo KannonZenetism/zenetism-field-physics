@@ -12,19 +12,19 @@
 
 Distinct beings can share one quality or many without becoming the same being. Even a quality common to everything that exists would establish a common qualification, not that everything is made of a single substance. A shared ground raises a further question: what does that ground admit or sustain? It may admit a plurality of beings whose distinctions are real. Common qualification, common ground, and numerical identity are distinct claims.
 
-Shared ground is not shared identity. This distinction allows for Coherence in Diversity. Theonism names a monadic architecture in which coherent relation preserves the distinction of the beings entering it, as articulated in `monism-and-inverse-monism.md`, §§1 and 3.
+Shared ground is not shared identity. Theonism names the monadic architecture of Coherence in Diversity, in which coherent relation preserves the distinction of the beings entering it (see `monism-and-inverse-monism.md`, §§1 and 3).
 
 ## Beginninglessness and a Particular Past
 
 An order without a first moment can contain a past relative to a particular event. To ask how an infinite past could have ended in the present treats the present as though it were reached by counting forward from a first moment. A beginningless chronology has no such starting point. The logical distinction leaves open whether the present physical universe had a beginning.
 
-The question of why a particular being would not have always been present in a beginningless universe requires a further distinction. The duration of a world does not determine the duration of an embodied life within it. Whether and in what sense an essence can be called beginningless is a separate question. The latency of Identity-Bearing Potential in Aion is distinct from the temporal duration of its embodied expression (see `multiverse-megaverse-and-omniverse.md`, §4).
+The question of why a particular being would not have always been present in a beginningless universe requires a further distinction. The duration of a world does not determine the duration of an embodied life within it. If every being is eternal, then each particular being is eternal. Whether embodiment is likewise eternal remains open. The latency of Identity-Bearing Potential in Aion is distinct from the temporal duration of its embodied expression (see `multiverse-megaverse-and-omniverse.md`, §4).
 
 ## Recurrence and the Being That Appears
 
 Unlimited duration does not establish that a particular configuration recurs. Even if every observable feature were reproduced, the resulting individual would remain distinct. The digit 1 recurs in 11 and 21 in the same place, and the numbers are ten apart, but 11 is not 21. What recurs is the pattern, not the individuated being.
 
-The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact (see `deep-self-axis.md`, "Structural Signature" and "Essence-Identifier contra Arithmetic Magnitude").
+The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. Nor does it rule out the possibility that a particular being is eternal. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact (see `deep-self-axis.md`, "Structural Signature" and "Essence-Identifier contra Arithmetic Magnitude").
 
 ---
 
