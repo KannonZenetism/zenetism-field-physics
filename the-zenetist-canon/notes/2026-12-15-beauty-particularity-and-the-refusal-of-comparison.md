@@ -20,6 +20,8 @@ I propose **Essentuality** as a name for the essential attraction on which reson
 
 I understand genuine romantic love as singular. It concerns this particular being. Beauty may participate in the relation, but when a partner is continually measured against possible replacements, the relation is sustained only so long as that person compares favorably. The same condition can arise when status, money, or social standing determines whether the relation continues.
 
+The attractive qualities of a person may recur in another. The particular being in whom those qualities are encountered remains irreplaceable. Even the complete reproduction of those qualities would leave the distinction between the two beings intact.
+
 Perceiving beauty in another person differs from cultivating the desire to pursue intimacy with that person while sustaining a singular commitment. The distinction is structural. An involuntary impression and a desire entertained as a possible course of action do not orient the relation in the same way.
 
 ## The Refusal to Compete
