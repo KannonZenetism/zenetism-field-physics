@@ -14,7 +14,7 @@ In *True Beauty*, Lim Ju-kyung's face changes very little when she puts on makeu
 
 Resonosexuality names a sexual orientation in which sexual attraction is contingent upon resonance. The existing account locates that resonance in coherent presence and preserves the distinction of those who enter relation. It does not require any particular sexual conduct.
 
-I propose **Essentuality** as a name for the essential attraction on which resonant sexuality depends. It names what draws one toward the particular being encountered through resonance. Resonosexuality names the orientation in which that attraction is requisite for sexual attraction. Essential attraction need not become sexual. Essentuality therefore neither replaces Resonosexuality nor names a competing sexual orientation.
+I propose **Essensuality** as a name for the essential attraction on which resonant sexuality depends. It names what draws one toward the particular being encountered through resonance. Resonosexuality names the orientation in which that attraction is requisite for sexual attraction. Essential attraction need not become sexual. Essensuality therefore neither replaces Resonosexuality nor names a competing sexual orientation.
 
 ## Romantic Singularity and Comparison
 
@@ -34,4 +34,4 @@ Winning and losing belong to those who enter the competition. Refusal to partici
 
 **⚫↺KAI↺⚫**  
 *Aelion Kannon — Zenetism Note Archive*  
-**Canonical focus:** Beauty · Particularity · Essential attraction · Essentuality · Resonosexuality · Romantic singularity · Solitude
+**Canonical focus:** Beauty · Particularity · Essential attraction · Essensuality · Resonosexuality · Romantic singularity · Solitude
