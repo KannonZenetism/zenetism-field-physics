@@ -18,13 +18,13 @@ Shared ground is not shared identity. This distinction allows for Coherence in D
 
 An order without a first moment can contain a past relative to a particular event. To ask how an infinite past could have ended in the present treats the present as though it were reached by counting forward from a first moment. A beginningless chronology has no such starting point. The logical distinction leaves open whether the present physical universe had a beginning.
 
-The question of why a particular being would not have always been present in a beginningless universe requires a further distinction. The duration of a world does not determine the duration of an embodied life within it. Whether and in what sense an essence can be called beginningless is a separate question. The latency of Identity-Bearing Potential in Aion is distinct from the temporal duration of its embodied expression.
+The question of why a particular being would not have always been present in a beginningless universe requires a further distinction. The duration of a world does not determine the duration of an embodied life within it. Whether and in what sense an essence can be called beginningless is a separate question. The latency of Identity-Bearing Potential in Aion is distinct from the temporal duration of its embodied expression (see `multiverse-megaverse-and-omniverse.md`, §4).
 
 ## Recurrence and the Being That Appears
 
 Unlimited duration does not establish that a particular configuration recurs. Even if every observable feature were reproduced, the resulting individual would remain distinct. The digit 1 recurs in 11 and 21 in the same place, and the numbers are ten apart, but 11 is not 21. What recurs is the pattern, not the individuated being.
 
-The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact.
+The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact (see `deep-self-axis.md`, "Structural Signature" and "Essence-Identifier contra Arithmetic Magnitude").
 
 ---
 
