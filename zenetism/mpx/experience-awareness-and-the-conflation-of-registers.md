@@ -70,6 +70,8 @@ The intrinsic essential orientation of the experiencer, the structural orientati
 
 Affection for a being and grief at its loss are distinct relations. Grief can occasion care, remembrance, or centropic integration. Those responses carry their character through what they enact. The affliction retains its structural character.
 
+Affliction can devastate a life. Its cumulative effects can leave lasting impairment or harden a person's responses to others. Affliction can also deepen understanding while leaving lasting harm in the same life. The understanding gained does not undo the harm, and the harm does not negate the understanding. Severe affliction can constrain what a being can attend to or enact while it endures. Such constraint concerns embodied capacity; it is not a failure of refinement or a determination of essential orientation.
+
 Physical pain can convey information concerning possible injury and elicit a protective response. Its informational function, the response it elicits, and the suffering experienced are each distinguishable.
 
 ---
