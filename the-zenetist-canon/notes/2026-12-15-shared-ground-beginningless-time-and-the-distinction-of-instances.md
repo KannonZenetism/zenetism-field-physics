@@ -22,7 +22,7 @@ The question of why a particular being would not have always been present in a b
 
 ## Recurrence and the Being That Appears
 
-Unlimited duration does not establish that a particular configuration recurs. Even if every observable feature were reproduced, the resulting individual would remain distinct. The digit 1 recurs in 11 and 21 in the same place, and the numbers are ten apart, but 11 is not 21. What recurs is the pattern, not the individuated being.
+Unlimited duration does not establish that a particular configuration recurs. Even if every observable feature were reproduced, the resulting individual would remain distinct. The digit 1 recurs in the units place of 21 and 31. The numbers are ten apart, and 21 is not 31. What recurs is the pattern, not the individuated being.
 
 The analogy concerns a recurring feature in distinct configurations. It does not make the digit an essence-identifier or establish that beings are reproduced across worlds. Nor does it rule out the possibility that a particular being is eternal. The distinction between Structural Recurrence and multiple expression-loci of one Deep Self-Axis remains intact (see `deep-self-axis.md`, "Structural Signature" and "Essence-Identifier contra Arithmetic Magnitude").
 
