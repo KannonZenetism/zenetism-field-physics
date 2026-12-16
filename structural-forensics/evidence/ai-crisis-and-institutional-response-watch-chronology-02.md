@@ -395,6 +395,27 @@ Delaying public release can widen the access gap while internal development cont
 
 ---
 
+## C77 — Four-State Suit Seeking Oversight of High-Risk AI Development
+
+**Event chronology:** Federal complaint and expedited preliminary injunction motion filed, 2026-12-16  
+**Publication chronology:** Filed documents made public by the Rhode Island Attorney General's Office, 2026-12-16  
+**Development:** Proposed court-imposed conditions on internal development, evaluation, and release of high-risk AI  
+**Evidence basis:** Filed complaint and preliminary injunction motion, U.S. District Court for the District of Rhode Island, No. 1:26-cv-00944  
+
+### Findings
+
+Rhode Island, Kentucky, New Mexico, and New Hampshire filed a complaint against U.S. and Chinese AI developers. The complaint names OpenAI, Anthropic, Google and Alphabet, SpaceX, Meta, DeepSeek, Alibaba, Moonshot AI, and Z.ai. The expedited preliminary motion is narrower: it seeks relief against OpenAI, Anthropic, Google, SpaceX, and Meta. The filings record the states' allegations and requested relief, not court findings or an order granting that relief. [Filed complaint, PDF p. 1](https://riag.ri.gov/media/9586/download#page=1) · [Preliminary motion, PDF p. 8, n. 10](https://riag.ri.gov/media/9591/download#page=8).
+
+The states ask the court to condition continued training and release of new high-risk models on independent safety assessment. The motion seeks court-approved monitors funded by the defendants, with access to internal research models and testing. It calls for publication of evaluation methods, findings, and evidence subject to limited redaction, alongside disclosure of safety incidents and near misses. A separate provision would restrain AI from leading or fully replacing humans in high-risk AI development unless the defendants establish that this practice poses no meaningful public safety risk. That provision does not seek a blanket prohibition on AI assistance in human-led research. [Preliminary motion, §IV.E, PDF pp. 70–73](https://riag.ri.gov/media/9591/download#page=70).
+
+### Structural Relevance
+
+C75 concerns what internal monitoring can detect. The motion would extend access to designated outside evaluators and give the public access to their reports. It does not require the public model access proposed in C76. Its proposed restrictions concern which development can proceed and on what conditions; any effect on pace depends on the relief granted and how it is implemented.
+
+I regard the public presentation of oversight here as theatre. An evaluator can be independent of a laboratory and still lack the technical understanding needed to recognize what an internal model can do. Access to testing cannot establish that the tests reach the behavior at issue. A public report can record what was examined and what was detected; it cannot establish the absence of capacities the evaluation was unable to recognize.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
