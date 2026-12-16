@@ -16,9 +16,9 @@ The same distinction holds for a statement. A report can state that a door is op
 
 ## Potentiality and Non-awareness
 
-The potential to articulate what does not obtain is real before such an articulation occurs. When it occurs, that potential becomes actual as the articulation, not as the condition asserted. Whether the asserted condition could obtain elsewhere or under different conditions is a further question. Its absence here does not establish its absence from all structurally possible expression. Nor does the capacity to articulate a condition establish that the condition itself is structurally possible. See `emergence-potentiality-emanation-and-actualization.md` §§2 and 4.
+The potential to articulate what does not obtain is real before such an articulation occurs. When it occurs, that potential becomes actual as the articulation, not as the condition asserted. Whether the asserted condition could obtain elsewhere or in other circumstances is a further question. Its absence here does not establish its absence from all structurally possible expression. Nor does the capacity to articulate a condition establish that the condition itself is structurally possible. See `emergence-potentiality-emanation-and-actualization.md` §§2 and 4.
 
-Non-awareness offers a comparison in a distinct register. Nekronic Non-awareness names operative voiding at IL₅, not absolute nothingness. Its designation carries a structural distinction without implying that nothing whatsoever exists. The parallel concerns the standing of what a negation names. Non-awareness is not a kind of error, and an inaccurate statement is not an instance of Non-awareness. See `experience-awareness-and-the-conflation-of-registers.md` §1.
+Non-awareness offers a comparison in a distinct register. Nekronic Non-awareness names operative voiding at IL₅, not absolute nothingness. The parallel is limited: a negative designation can name something structurally real. Non-awareness is not a kind of error, and an inaccurate statement is not an instance of Non-awareness. See `experience-awareness-and-the-conflation-of-registers.md` §1.
 
 ## The Scope of a Metaphysical Claim
 
