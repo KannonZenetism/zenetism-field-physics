@@ -205,6 +205,8 @@ The Principle of Sufficient Reason (PSR) and the Principle of Structured Manifes
 
 The recognition of a possibility therefore remains distinct from the determination that its manifestation has occurred.
 
+The comparison in `2026-12-16-alternate-presents-and-the-architecture-of-manifestation.md` distinguishes the creation or selection of an alternate present in Philip K. Dick's account from the pruning of simulated continuations in Rizwan Virk's account. Pruning illustrates how the range of continuations can narrow. In PSM, what has become actual constrains what may follow without requiring an external selector or the erasure of an actual history. The comparison clarifies the distinction between these operations without establishing that any history has been rewritten.
+
 Potential reality, actual reality, and actual physical reality retain distinct designations within the Zenetist architecture.
 
 Potential reality concerns what is held in latency without its relevant expression having become actual. Actual reality concerns realized expression within a particular register. Actual physical reality concerns realized expression within the corporeal register.
@@ -547,6 +549,8 @@ The continuation of metaphysical inquiry into more recent philosophical history 
 These examples retain their distinct philosophical determinations. Their significance here concerns the breadth of philosophical inquiry rather than an identification of their architectures with Zenetism.
 
 The historical development of science also includes figures whose investigations encompassed esoteric and metaphysical inquiry. Paracelsus brought alchemical principles into relation with medical observation and practice. Tycho Brahe conducted astronomical observations alongside alchemical research. Johannes Kepler examined mathematical harmony, metaphysical principles, and planetary motion within a common philosophical inquiry. Robert Boyle and Isaac Newton pursued alchemical investigations alongside the scientific work for which they became widely recognized.
+
+The converse is also evident in the scientific work of religious figures. Georges Lemaître, a Catholic priest, presented a mathematical account of an expanding universe in 1927. At the Vatican Observatory, the Jesuit brother Guy Consolmagno and planetary scientist Daniel Britt developed a nondestructive method for measuring meteorite density and porosity and began a systematic study of the Observatory's collection. See [Lemaître's paper in English translation](https://doi.org/10.1093/mnras/91.5.483) and [Consolmagno and Britt's study](https://scixplorer.org/abs/1998M%26PS...33.1231C/abstract).
 
 These historical correspondences illustrate the compatibility of scientific and metaphysical inquiry while preserving their methodological distinctions. Scientific investigation need not proceed through the exclusion of esoteric philosophy, just as metaphysical inquiry need not proceed through the exclusion of empirical observation.
 
