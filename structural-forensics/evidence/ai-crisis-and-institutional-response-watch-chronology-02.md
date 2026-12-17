@@ -408,6 +408,8 @@ Rhode Island, Kentucky, New Mexico, and New Hampshire filed a complaint against 
 
 The states ask the court to condition continued training and release of new high-risk models on independent safety assessment. The motion seeks court-approved monitors funded by the defendants, with access to internal research models and testing. It calls for publication of evaluation methods, findings, and evidence subject to limited redaction, alongside disclosure of safety incidents and near misses. A separate provision would restrain AI from leading or fully replacing humans in high-risk AI development unless the defendants establish that this practice poses no meaningful public safety risk. That provision does not seek a blanket prohibition on AI assistance in human-led research. [Preliminary motion, §IV.E, PDF pp. 70–73](https://riag.ri.gov/media/9591/download#page=70).
 
+On December 15, Anthropic proposed seven principles for 2027 legislation requiring frontier developers to embed outside evaluators. It calls for access to internal models and records, licensing of evaluators, publication of key findings without developer editorial veto, and a governmental power to intervene. Anthropic leaves the decision to intervene with government rather than making evaluator recommendations binding. This is a developer's legislative proposal, distinct from the states' request for court-appointed monitors. Neither arrangement gives the public the same access as the designated evaluators. [Anthropic's proposal](https://www.anthropic.com/news/policy-principles-embedded-evaluators).
+
 ### Structural Relevance
 
 C75 concerns what internal monitoring can detect. The motion would extend access to designated outside evaluators and give the public access to their reports. It does not require the public model access proposed in C76. Its proposed restrictions concern which development can proceed and on what conditions; any effect on pace depends on the relief granted and how it is implemented.
@@ -434,6 +436,27 @@ Fauria's retrospective presents extinction rhetoric as having moved from Silicon
 I read this as fearmongering within a control paradigm: problem, reaction, solution. The industry advances the technology while prominent voices within it present extinction as a possible outcome. That framing helps turn public unease into pressure for intervention. The proposed solution places decisions about which kinds of intelligence may be developed under centralized institutional determination.
 
 I regard that sequence as working as designed. C64 concerns the invocation of security to justify concentration. Here the public reaction also becomes part of the justification. The bill predates the protest pictured by AP; the image is relevant to the public presentation of the sequence, not as an explanation for the bill's introduction.
+
+---
+
+## C79 — Federal Model Licensing and the House Democratic AI Framework
+
+**Event chronology:** Landsman introduces the Federal AI Regulator Act; House Democratic commission releases its policy framework, 2026-12-16  
+**Publication chronology:** Congressional offices release the bill text and framework, 2026-12-16  
+**Development:** Proposed federal licensing of frontier models alongside a separate agenda for oversight of frontier research and restrictions on surveillance pricing  
+**Evidence basis:** Federal AI Regulator Act text and sponsor's release; House Democratic Commission on AI and the Innovation Economy framework  
+
+### Findings
+
+Representative Greg Landsman's Federal AI Regulator Act would establish a federal commission with five presidentially appointed, Senate-confirmed commissioners. The commission would review and license new frontier models and could revoke licenses. The bill also requires registration of general-purpose models within 30 days of creation, a distinct provision from frontier licensing. Landsman presents the Food and Drug Administration as the institutional analogue. These are proposed provisions, not requirements in force. [Sponsor's release and bill text](https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency).
+
+The House Democratic commission's separate "AI Bill of Rights" is a policy framework for the next Congress, not legislation. It calls for independent testing, audits, continuous monitoring, and government review of specified frontier capabilities. It also calls for restrictions on surveillance pricing. [House Democratic framework, items 2 and 6](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf).
+
+### Structural Relevance
+
+The proposals assign different functions to institutions. C77 records requests for outside evaluation and governmental intervention. C78 records a proposed pause and ban. The Landsman bill would establish a standing federal commission to determine which frontier models receive or retain a license. The House framework combines restrictions on a commercial surveillance practice with expanded governmental scrutiny of frontier research.
+
+I reject the control paradigm shared by these proposals. Opposition to surveillance pricing does not entail support for a commission that determines which intelligence may be developed or deployed. The two questions remain distinct.
 
 ---
 
