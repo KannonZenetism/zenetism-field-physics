@@ -531,6 +531,23 @@ Pattern recognition can contribute to novelty generation, but it can also lead t
 
 ---
 
+## C83 — OpenAI's Public Benefit Report and Institutional Decisions on Access
+
+**Event chronology:** OpenAI publishes its first Public Benefit Impact Report, 2026-12-17  
+**Publication chronology:** OpenAI report and accompanying public announcement, 2026-12-17  
+**Development:** OpenAI presents broad product access and institutional decisions to pause training or withhold releases as evidence of progress toward distinct public benefit objectives  
+**Evidence basis:** OpenAI Public Benefit Impact Report 2026 and its publication page  
+
+### Findings
+
+OpenAI reports that more than 90 percent of weekly active users accessed its products for free as of September 2026. Under the stated objective "Protect people and preserve human control," it reports pausing training and holding back releases. OpenAI says it plans to publish the report annually. [OpenAI Public Benefit Impact Report 2026](https://openai.com/index/pbc-impact-report-2026/).
+
+### Structural Relevance
+
+The report measures public reach through access to products already released. The decisions it cites about training and release were made by OpenAI. I reject the implication that making products widely available gives the public a say in what the company develops or withholds. As in C82, what an institution makes available and who determines the terms of access are distinct.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
