@@ -52,6 +52,10 @@ On Acclivous Centropy, experience is gathered through coherent remembrance. Inte
 
 At IL₃, inverse reflexivity articulates knowing that one knows in the inverse mode. Inverse continuity can carry fragmented simultaneity, memory fracture, and fragmented recurrence. Fragmentary knowing describes knowing in this condition. It differs from the coherent remembrance of completed L₃ integration.
 
+At L₃, reflexive consciousness can recognize a limit in what is known. In the formulation "I know that I do not know this," what is recognized is the limit of knowing concerning a particular matter. This recognition is distinct from Non-knowing, whose relation to Nekronic Non-awareness remains open. Certainty and uncertainty do not determine orientation.
+
+The Gnostic-Agnostic posture holds experiential participation alongside the suspension of final interpretive certainty. A being may know through participation while recognizing that the interpretation of the encounter remains open. The proposed correspondence with L₀ Bifurcal Coherence concerns how these distinctions are held together. Recognizing a limit is an act of reflexivity; the correspondence does not place reflexive consciousness at L₀. See `gnostic-agnostic.md` and `the-agnostic-tetralemma.md` §13, *Note on Certainty-Uncertainty and the Bifurcal Epistemic Limit*.
+
 ---
 
 ## 4. Sensory Experience and Elicited Experience
