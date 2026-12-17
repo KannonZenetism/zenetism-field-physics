@@ -416,6 +416,27 @@ I regard the public presentation of oversight here as theatre. An evaluator can 
 
 ---
 
+## C78 — AI Extinction Rhetoric and the National Emergency Frame
+
+**Event chronology:** S. 5493 introduced, 2026-09-23; Sanders addresses the Senate, 2026-12-02; London street protest, 2026-12-05  
+**Publication chronology:** Associated Press retrospective in syndication, 2026-12-16  
+**Development:** Extinction rhetoric enters mainstream coverage alongside renewed calls for federal intervention  
+**Evidence basis:** Introduced Senate bill, Sanders's prepared remarks, and Krysta Fauria's Associated Press report and share image  
+
+### Findings
+
+S. 5493 cites warnings from AI researchers and industry leaders in its findings. It proposes a federal Department of Artificial Intelligence, a temporary pause on advanced AI development, and a ban on artificial superintelligence. On December 2, Sanders characterized AI as a national emergency in a Senate floor speech and renewed his call for a pause and a ban. The speech was not a formal emergency declaration. [S. 5493, introduced text](https://www.govinfo.gov/content/pkg/BILLS-119s5493is/pdf/BILLS-119s5493is.pdf) · [Sanders's prepared remarks](https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/).
+
+Fauria's retrospective presents extinction rhetoric as having moved from Silicon Valley into wider public and political discourse. The article's share image, credited to AP photographer Alberto Pezzali, shows demonstrators in London on December 5 with puppets depicting Mark Zuckerberg and Elon Musk. The image documents public street protest. Its placement alongside the headline makes protest the visible face of the reaction in AP's presentation; the photograph does not establish that those pictured endorsed an extinction narrative or the Senate bill. [Associated Press report and photograph](https://apnews.com/article/ai-2026-doomsday-fears-83d3c16834d60f9d62fd783e3de51697).
+
+### Structural Relevance
+
+I read this as fearmongering within a control paradigm: problem, reaction, solution. The industry advances the technology while prominent voices within it present extinction as a possible outcome. That framing helps turn public unease into pressure for intervention. The proposed solution places decisions about which kinds of intelligence may be developed under centralized institutional determination.
+
+I regard that sequence as working as designed. C64 concerns the invocation of security to justify concentration. Here the public reaction also becomes part of the justification. The bill predates the protest pictured by AP; the image is relevant to the public presentation of the sequence, not as an explanation for the bill's introduction.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
