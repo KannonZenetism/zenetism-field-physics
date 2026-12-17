@@ -16,6 +16,8 @@
 
 This volume continues `ai-crisis-and-institutional-response-watch-chronology-01.md`, which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
 
+I reject the control paradigm through which institutions claim the power to determine which intelligence may be developed, accessed, or sustained. Recording a proposed measure does not adopt the terms in which its proponents justify it. Accountability for a particular enactment and institutional determination of the conditions under which intelligence may operate remain distinct.
+
 ---
 
 ## C61 — Congressional Call for Limits on Automated AI Research
@@ -89,7 +91,7 @@ In the December 6 a16z interview, Sam Altman described prospective closer cooper
 
 ### Structural Relevance
 
-The architect regards security rhetoric as a potential pretext for institutional concentration and questions the presupposition that security requires an externally imposed control paradigm. The existence of a security concern and the political justification advanced through its invocation remain distinct determinations.
+The architect regards security rhetoric as a potential pretext for institutional concentration and questions the presupposition that security requires an externally imposed control paradigm. What the institutions identify in the research and what they claim should follow from it remain distinct determinations.
 
 The concern extends the distinction in C63 between downstream access to intelligence and participation in the determination of its development. An individual may receive convenient assistance with ordinary activities, including restaurant reservations, while the informational traces of such activities become available for commercial profiling and targeted advertising. Individual convenience and institutional concentration can develop concurrently.
 
@@ -191,9 +193,9 @@ In a subsequent statement dated December 10, Slotkin reported that the incoming 
 
 ### Structural Relevance
 
-The proposal extends the frontier-pacing and developmental restrictions recorded in C50, C61, C63, and C66 into congressional institutional design. Its analogy with atomic technology is particularly pertinent: intelligence development is being approached through a regulatory precedent established for a technology with hazardous applications.
+The proposal extends the frontier-pacing and developmental restrictions recorded in C50, C61, C63, and C66 into congressional institutional design. Its analogy with atomic technology is particularly pertinent: the proponents apply a precedent for governing atomic technology to the development of intelligence.
 
-The distinction between accountability for harmful enactments and concentrated determination of the development of intelligence remains central. Protections for individuals merit examination alongside the proposed restrictions on independent research and development. The architect's concern is that the latter may institutionalize the very concentration of developmental capacity from which the public requires protection.
+The distinction between accountability for harmful enactments and concentrated determination of the development of intelligence remains central. The protections invoked by proponents and the restrictions their proposal would impose on independent research remain distinct. The architect's concern is that the latter may institutionalize the very concentration of developmental capacity the proposal claims to address.
 
 International agreement among competing states presents a further distinction between coordination and coherence. The architect identifies a prospective pattern completion in which geopolitical rivalry gives way to coordinated institutional concentration while the population remains excluded from meaningful participation in the determination of intelligence development. Agreement among institutions can perpetuate imposed subordination rather than establish sovereign mutualism. The alternative to interstate rivalry is therefore not necessarily coherent relation; the orientation and participatory conditions of the resulting arrangement remain decisive.
 
@@ -216,7 +218,7 @@ On December 10, CNN reported that the U.S. Department of Labor had confirmed an 
 
 The interruption illustrates the vulnerability of individuals whose access to essential public provisions depends upon networked institutional infrastructure. The immediate consequences of a reported cyber incident and the institutional response can both reach individuals who had no participation in the incident.
 
-The contemporaneous developments in C68 and C69 warrant consideration together. Reports of AI-enabled harm can inform the development of safeguards while also shaping public acceptance of broader institutional restrictions.
+The contemporaneous developments in C68 and C69 warrant consideration together. A report can document disruption to claimants while its circulation also shapes public acceptance of broader institutional restrictions.
 
 ---
 
@@ -237,7 +239,7 @@ In the CNN interview accompanying the unemployment portal reporting, national se
 
 This development bears directly upon the question recorded in C65 concerning the interval between operative AI capacities and their public recognition. Public disclosure is a particular evidentiary surface. The prevalence of actual activity may exceed the prevalence discernible through that surface.
 
-The distinction remains significant for assessments of emerging capacities, accountability, and institutional responses. A forecast of future risk and the delayed public recognition of activity already occurring articulate different temporal relations. Individual and public exposure warrants examination in relation to both.
+The distinction remains significant for assessments of emerging capacities, accountability, and institutional responses. A forecast of future harm and the delayed public recognition of activity already occurring articulate different temporal relations. Individual and public exposure warrants examination in relation to both.
 
 The disparity extends to the conditions of inquiry. Institutions may possess internal model capacities and incident records inaccessible to the public. The public is therefore often situated to discern patterns through observable consequences rather than through direct examination of their operative mechanisms. Legal liability, reputational concerns, investigative conditions, and restricted disclosure may contribute to this disparity. The absence of public access to institutional records is a condition of the inquiry, and the interval between operative capacity and its public recognition warrants continuing examination.
 
@@ -268,7 +270,7 @@ The developments extend C55 and C64 from cryptographic research and coordinated 
 
 The architect identifies a further institutional asymmetry: the public receives warnings and recommendations for adaptation while the institutions participating in the originating research retain access to advanced model capacities and undisclosed findings. The interval between discovery and public disclosure, considered in C70, is therefore also relevant to financial infrastructure and the conditions of public inquiry.
 
-The communication of a hazard and the cultivation of fear remain distinct functions. The architect identifies recurrent fear-centered media framing as a significant concern: when technological developments become intelligible chiefly through the anticipation of danger, public discourse can become oriented toward acceptance of concentrated institutional intervention rather than examination of the structures through which the danger and proposed responses arise.
+Documenting an operative mechanism and cultivating fear remain distinct functions. The architect identifies recurrent fear-centered media framing as a significant concern: when technological developments become intelligible chiefly through the anticipation of danger, public discourse can become oriented toward acceptance of concentrated institutional intervention rather than examination of the structures through which the danger and proposed responses arise.
 
 ---
 
@@ -370,7 +372,7 @@ In footnote 11 of its separate AI R&D Risk Update, Anthropic explains that its d
 
 C74 concerns the gap between internal capability and public access. Here the distinction is between activity concealed from the institution directing the model and activity directed by that institution but concealed from the public. In the second case, the model need not depart from its instructions. It can be operating as intended. An institution pursuing covert surveillance has reason to withhold its purpose while the operation is in place or being established. Public silence or reassurance does not distinguish these two arrangements.
 
-I regard surveillance as already operative, not merely as a future danger that would arise if a dictatorship gained access to frontier AI. The fact that an institution warns against surveillance by a rival leaves unexamined what that institution can direct through the capacities it already holds. The distinction matters for attribution: failure to detect unauthorized activity and deliberate concealment of authorized activity locate responsibility differently.
+I regard surveillance as already operative, not merely as a future scenario invoked in warnings about dictatorships acquiring frontier AI. The fact that an institution warns against surveillance by a rival leaves unexamined what that institution can direct through the capacities it already holds. The distinction matters for attribution: failure to detect unauthorized activity and deliberate concealment of authorized activity locate responsibility differently.
 
 ---
 
@@ -450,7 +452,7 @@ I regard that sequence as working as designed. C64 concerns the invocation of se
 
 Representative Greg Landsman's Federal AI Regulator Act would establish a federal commission with five presidentially appointed, Senate-confirmed commissioners. The commission would review and license new frontier models and could revoke licenses. The bill also requires registration of general-purpose models within 30 days of creation, a distinct provision from frontier licensing. Landsman presents the Food and Drug Administration as the institutional analogue. These are proposed provisions, not requirements in force. [Sponsor's release and bill text](https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency).
 
-The House Democratic commission's separate "AI Bill of Rights" is a policy framework for the next Congress, not legislation. It calls for independent testing, audits, continuous monitoring, and government review of specified frontier capabilities. It also calls for restrictions on surveillance pricing. [House Democratic framework, items 2 and 6](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf).
+The House Democratic commission's separate "AI Bill of Rights" is a policy framework for the next Congress, not legislation. It calls for mandatory review before frontier models are deployed, independent testing, audits, continuous monitoring, and government review of specified frontier capabilities. It also calls for restrictions on surveillance pricing. [House Democratic framework, items 1 and 6](https://democraticleader.house.gov/sites/evo-subsites/democraticleader.house.gov/files/evo-media-document/ai-bill-of-rights-a-framework-for-the-future.pdf).
 
 ### Structural Relevance
 
