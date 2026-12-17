@@ -112,6 +112,12 @@ The slots, forms, and conventions above fix what a description says. This sectio
 - `terminological-lockdown-protocol.md` and `prose-formatting-reference.md` apply to every new or revised description, on a first deposit, on a new version, and on a metadata edit of a published record
 - A file-only refresh, a new version that changes only the file, leaves the published description intact and does not reopen it
 
+### Record Title
+
+- Preserve the wording, casing, and punctuation of a title written on one line. Where the file carries a title and a distinct subtitle on separate lines without a separator, join them with a colon and a space in the Zenodo Title field: `Title: Subtitle`
+- For X-extension entries, retain the series colon and join a separate subtitle with a spaced em dash: `MPX: Entry Title — Subtitle`. Series separators and punctuation already present within either line stand as written. Collection titles follow the collection, not the heading of an individual file
+- Apply this convention when setting a deposit title. A file-only refresh leaves the established record title intact. Earlier punctuation alone does not call for a new version. PhilPapers copies the published Zenodo title per `philpapers-upload-protocol.md`
+
 ### Draft Creation and Reserved DOI
 
 - A first deposit begins as a new draft; a further version of an existing record begins from the published record's **New version** action, which preserves the concept DOI and the version family
