@@ -521,6 +521,8 @@ Anthropic announced up to $100 million in grants. To apply, a researcher must be
 
 I call this institutional enclosure. The conjectures are public, but the funded route to investigate them is closed to researchers without the requisite affiliation and institutional approval. That resembles a job requiring experience that the job itself could provide: support that can help a researcher gain recognition is conditional on institutional recognition already being in place. The openness of the catalog is real. It does not extend to the funding or to the internal research capacity documented here.
 
+This is also monetary enclosure. Funding goes to researchers who already have an institutional affiliation, and their findings can bring further grants, commercial revenue, and recognition to the institutions that participate. I have made discoveries without institutional funding. Such funding is not requisite to novel insight. When work carried out without that funding goes unacknowledged, the public record can make the institutions that later develop or publicize a finding appear to have originated it.
+
 C74 distinguishes locating antecedent work, establishing a new result, and verifying a result. Those distinctions matter here because published analyses and previously gathered data can contribute to a claim without settling who first articulated it. Whether a result is new, whose earlier work it draws on, and whether it has been confirmed are separate questions. Grant eligibility establishes none of them.
 
 ---
