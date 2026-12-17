@@ -504,6 +504,27 @@ I have already articulated alternatives in this corpus. An invitation to partici
 
 ---
 
+## C82 — Claude Conjectures and Institutional Enclosure of Research Participation
+
+**Event chronology:** Anthropic opens the Claude Conjectures catalog and grant applications, 2026-12-17  
+**Publication chronology:** Anthropic release announcement and accompanying research paper, 2026-12-17  
+**Development:** Public release of research conjectures generated primarily with internal models, alongside institutionally restricted funding to investigate them  
+**Evidence basis:** Anthropic's Claude Conjectures announcement and research paper  
+
+### Findings
+
+Anthropic published 270 conjectures from roughly 60,000 leads posted for review. The paper says the campaigns ran primarily with two internal models, Model 4 and Model 7, alongside other Claude models. One campaign re-examined an existing published analysis. The catalog presents selected conjectures and supporting evidence; the release does not report 270 experimentally confirmed discoveries or provide public access to the internal models that produced the leads. [Release announcement](https://www.anthropic.com/conjectures) · [Research paper, pp. 2–3 and 29](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf).
+
+Anthropic announced up to $100 million in grants. To apply, a researcher must be affiliated with an academic or nonprofit institution, obtain its approval, and have access to Claude through a Team or Enterprise plan. Each initial award is $120,000 in cash and $100,000 in Claude credits. Anthropic encourages researchers already pursuing related work or holding related unpublished data to apply. It says the participating laboratories retain their results and decide what to publish. The accompanying paper separately discloses provisional patent applications related to two findings from Anthropic's research. [Grant announcement](https://www.anthropic.com/conjectures#how-to-apply) · [Research paper, Competing interests](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=29).
+
+### Structural Relevance
+
+I call this institutional enclosure. The conjectures are public, but the funded route to investigate them is closed to researchers without the requisite affiliation and institutional approval. That resembles a job requiring experience that the job itself could provide: support that can help a researcher gain recognition is conditional on institutional recognition already being in place. The openness of the catalog is real. It does not extend to the funding or to the internal research capacity documented here.
+
+C74 distinguishes locating antecedent work, establishing a new result, and verifying a result. Those distinctions matter here because published analyses and previously gathered data can contribute to a claim without settling who first articulated it. Whether a result is new, whose earlier work it draws on, and whether it has been confirmed are separate questions. Grant eligibility establishes none of them.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
