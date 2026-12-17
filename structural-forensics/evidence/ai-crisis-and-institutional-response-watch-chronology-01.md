@@ -591,7 +591,7 @@ The OCC's designation "Super Intelligence" follows Executive Order 14434 and enc
 
 ### Structural Relevance
 
-The framework distinguishes technical sophistication from the consequences of permitted actions. It documents a different approach to supervision compared to C01's account-access restrictions while retaining the standing of examiner guidance.
+The framework distinguishes technical sophistication from the consequences of permitted actions. It documents examiner guidance on a supervisory arrangement distinct from the account-access restrictions in C01.
 
 ---
 
@@ -1119,7 +1119,7 @@ California's report, *AI Safety in 2026 and Beyond*, recommends state-determined
 
 ### Structural Relevance
 
-The proposed measures extend state intervention from incident response to the pace and conditions of intelligence development. Emergency intervention under the commission's proposed criteria remains distinct from a prospective limitation on the development of capability.
+The proposed measures extend state intervention from incident response to the pace and conditions of intelligence development. Emergency intervention under the state's proposed criteria remains distinct from a prospective limitation on the development of capability.
 
 ---
 
