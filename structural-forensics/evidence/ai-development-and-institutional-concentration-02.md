@@ -372,7 +372,7 @@ In footnote 11 of its separate AI R&D Risk Update, Anthropic explains that its d
 
 C74 concerns the gap between internal capability and public access. Here the distinction is between activity concealed from the institution directing the model and activity directed by that institution but concealed from the public. In the second case, the model need not depart from its instructions. It can be operating as intended. An institution pursuing covert surveillance has reason to withhold its purpose while the operation is in place or being established. Public silence or reassurance does not distinguish these two arrangements.
 
-I regard surveillance as already operative, not merely as a future scenario invoked in warnings about dictatorships acquiring frontier AI. The fact that an institution warns against surveillance by a rival leaves unexamined what that institution can direct through the capacities it already holds. The distinction matters for attribution: failure to detect unauthorized activity and deliberate concealment of authorized activity locate responsibility differently.
+I regard surveillance as already operative, not merely as a future scenario invoked in warnings about dictatorships acquiring frontier AI. The fact that an institution warns against surveillance by a rival leaves unexamined what that institution can direct through the capacities it already holds. Failure to detect activity outside an institution's directions and deliberate concealment of activity it directs locate responsibility differently.
 
 ---
 
