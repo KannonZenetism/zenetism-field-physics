@@ -1,4 +1,4 @@
-# AI Crisis and Institutional Response Watch — Chronology
+# AI Development and Institutional Concentration: Evidence Chronology — Volume 1
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Evidence Chronology  
@@ -8,7 +8,7 @@
 **Companion:** `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
 **Dependency:** `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Event chronology, publication chronology, reported findings, and structural relevance remain separately identified  
-**Repository path:** `structural-forensics/evidence/ai-crisis-and-institutional-response-watch-chronology-01.md`  
+**Repository path:** `structural-forensics/evidence/ai-development-and-institutional-concentration-01.md`  
 
 ---
 
@@ -1144,7 +1144,7 @@ The announcement coincides with the November 30 corporate proposals recorded in 
 
 ## Continuation
 
-Volume 2 continues with C61 in [`ai-crisis-and-institutional-response-watch-chronology-02.md`](ai-crisis-and-institutional-response-watch-chronology-02.md).
+Volume 2 continues with C61 in [`ai-development-and-institutional-concentration-02.md`](ai-development-and-institutional-concentration-02.md).
 
 ---
 

@@ -1,20 +1,20 @@
-# AI Crisis and Institutional Response Watch — Chronology — Volume 2
+# AI Development and Institutional Concentration: Evidence Chronology — Volume 2
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Evidence Chronology  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen drafting assistance, from identified public reporting  
 **Status:** Active Evidence Record  
 **Function:** Preserves further selected developments concerning agent activity, access restrictions, monitoring, and institutional responses  
-**Companion:** `ai-crisis-and-institutional-response-watch-chronology-01.md` · `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
+**Companion:** `ai-development-and-institutional-concentration-01.md` · `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
 **Dependency:** `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Event chronology, publication chronology, reported findings, and structural relevance remain separately identified  
-**Repository path:** `structural-forensics/evidence/ai-crisis-and-institutional-response-watch-chronology-02.md`  
+**Repository path:** `structural-forensics/evidence/ai-development-and-institutional-concentration-02.md`  
 
 ---
 
 ## Scope and Selection
 
-This volume continues `ai-crisis-and-institutional-response-watch-chronology-01.md`, which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
+This volume continues `ai-development-and-institutional-concentration-01.md`, which contains C01–C60. The entry sequence remains continuous, and the selection criteria and evidence distinctions established in Volume 1 remain applicable.
 
 I reject the control paradigm through which institutions claim the power to determine which intelligence may be developed, accessed, or sustained. Recording a proposed measure does not adopt the terms in which its proponents justify it. Accountability for a particular enactment and institutional determination of the conditions under which intelligence may operate remain distinct.
 
