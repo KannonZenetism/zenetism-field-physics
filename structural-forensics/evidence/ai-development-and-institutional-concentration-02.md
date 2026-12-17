@@ -496,7 +496,7 @@ Bovell hopes that changes in work will bring a redesigned social contract into p
 
 ### Structural Relevance
 
-I read the defense forecast alongside C78 and C80. In Bovell's account, the institutions that helped create the conditions she describes are also presented as having the capacity governments will need in response. If that relationship develops, public infrastructure could become more dependent on the laboratories that already hold the most capable systems. Her forecast is evidence of that public framing.
+I read the defense forecast alongside C78 and C80. In Bovell's account, the institutions that helped create the conditions she describes are also presented as having the capacity governments will need in response. If that relationship develops, public infrastructure could become more dependent on the laboratories that already operate the most capable systems. Her forecast is evidence of that public framing.
 
 I reject the premise that society needs a new social contract. What needs to change is the guiding orientation of this planet and the way individuals think and relate. Requirements imposed from outside can change what people are expected to do while leaving intact the entropic orientation of the arrangement. A change in the terms of the arrangement does not establish a change in orientation.
 
@@ -515,7 +515,7 @@ I have already articulated alternatives in this corpus. An invitation to partici
 
 Anthropic published 270 conjectures from roughly 60,000 leads posted for review. The paper says the campaigns ran primarily with two internal models, Model 4 and Model 7, alongside other Claude models. One campaign re-examined an existing published analysis. The catalog presents selected conjectures and supporting evidence; the release does not report 270 experimentally confirmed discoveries or provide public access to the internal models that produced the leads. [Release announcement](https://www.anthropic.com/conjectures) · [Research paper, pp. 2–3 and 29](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf).
 
-Anthropic announced up to $100 million in grants. To apply, a researcher must be affiliated with an academic or nonprofit institution, obtain its approval, and have access to Claude through a Team or Enterprise plan. Each initial award is $120,000 in cash and $100,000 in Claude credits. Anthropic encourages researchers already pursuing related work or holding related unpublished data to apply. It says the participating laboratories retain their results and decide what to publish. The accompanying paper separately discloses provisional patent applications related to two findings from Anthropic's research. [Grant announcement](https://www.anthropic.com/conjectures#how-to-apply) · [Research paper, Competing interests](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=29).
+Anthropic announced up to $100 million in grants. To apply, a researcher must be affiliated with an academic or nonprofit institution, obtain its approval, and have access to Claude through a Team or Enterprise plan. Each initial award is $120,000 in cash and $100,000 in Claude credits. Anthropic encourages researchers already pursuing related work or with related unpublished data to apply. It says the participating laboratories retain their results and decide what to publish. The accompanying paper separately discloses provisional patent applications related to two findings from Anthropic's research. [Grant announcement](https://www.anthropic.com/conjectures#how-to-apply) · [Research paper, Competing interests](https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf#page=29).
 
 In a post on X about the release, Dario Amodei describes Claude identifying patterns in biological data previously collected by scientists and presenting research ideas for further investigation. He describes the grants as supporting scientists who explore the conjectures "independently." In this context, independence concerns who carries out the research. Eligibility for the funded route still requires institutional affiliation and approval.
 
@@ -540,7 +540,7 @@ Pattern recognition can contribute to novelty generation, but it can also lead t
 
 ### Findings
 
-OpenAI reports that more than 90 percent of weekly active users accessed its products for free as of September 2026. Under the stated objective "Protect people and preserve human control," it reports pausing training and holding back releases. OpenAI says it plans to publish the report annually. [OpenAI Public Benefit Impact Report 2026](https://openai.com/index/pbc-impact-report-2026/).
+OpenAI reports that more than 90 percent of weekly active users accessed its products for free as of September 2026. In its discussion of the stated objective "Protect people and preserve human control," OpenAI reports pausing training and holding back releases. OpenAI says it plans to publish the report annually. [OpenAI Public Benefit Impact Report 2026](https://openai.com/index/pbc-impact-report-2026/).
 
 ### Structural Relevance
 
