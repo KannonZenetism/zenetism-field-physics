@@ -462,6 +462,25 @@ I reject the control paradigm shared by these proposals. Opposition to surveilla
 
 ---
 
+## C80 — Brad Smith on Legislative Timing and Public Model Release
+
+**Event chronology:** Smith publishes Microsoft's proposal, 2026-12-08; NPR interview airs, 2026-12-15; BBC News publishes its interview segment, 2026-12-16  
+**Publication chronology:** Microsoft, NPR, and BBC News, 2026-12-08 through 2026-12-16  
+**Development:** Public advocacy for federal intervention in frontier model releases and Smith's account of what lawmakers expected to pass before or after a calamity  
+**Evidence basis:** Smith's published Microsoft statement, NPR interview transcript, and BBC News video  
+
+### Findings
+
+In the December 8 statement cited in C65, Microsoft President Brad Smith called for federal evaluations before public release at what Microsoft designates the frontier. He proposed giving the government statutory power to halt or delay a release and require changes before public availability. This is a proposal concerning public release, distinct from a suspension of internal development. [Smith's Microsoft statement](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/).
+
+In his December 15 NPR interview, Smith said that lawmakers he met after the midterms told him privately that more ambitious legislation might not pass until after an accident or catastrophe. He said he initially suggested drafting two bills: one that could pass at the time and another for the day after an accident. He then reconsidered and argued for acting sooner. The exchange records Smith's account of the private discussions. In the BBC segment, a cyberattack on a city's water supply is presented as a possible scenario, not as an incident reported to have occurred. [NPR interview transcript](https://www.wboi.org/2026-12-15/microsoft-president-discusses-his-warning-of-ai-risks) · [BBC News interview](https://www.youtube.com/watch?v=mDmetGGlRQg).
+
+### Structural Relevance
+
+I read this alongside C78's problem, reaction, solution sequence. The distinction Smith reports is between what lawmakers expect to pass before an event and what they expect to pass in its aftermath. Invoking a prospective calamity also makes it part of the case for intervention before it occurs. I reject the control paradigm in which that appeal becomes a justification for institutions to determine which intelligence may become publicly available. A restriction on release leaves open what the same institutions can continue to develop and access internally, the distinction recorded in C74 and C76.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
