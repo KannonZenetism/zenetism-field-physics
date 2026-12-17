@@ -481,6 +481,29 @@ I read this alongside C78's problem, reaction, solution sequence. The distinctio
 
 ---
 
+## C81 — AI Laboratories as Defenders and the Call for a New Social Contract
+
+**Event chronology:** Bovell forecasts developments for 2027; the projected developments are not recorded here as events  
+**Publication chronology:** Sinead Bovell YouTube channel; upload date not confirmed  
+**Development:** AI laboratories presented as prospective defenders of public infrastructure, alongside a call to redesign the social contract in response to changes in work  
+**Evidence basis:** Sinead Bovell, "AI in 2027 | 6 Predictions About What's next," video and transcript  
+
+### Findings
+
+Bovell predicts that governments will turn to frontier AI laboratories to defend infrastructure against AI-enabled cyberattacks. Her argument is that the scale and speed of the attacks she anticipates would require AI as a first line of defense, and that the laboratories have access to the most capable systems. She also says the industry advanced the technology before infrastructure was ready. [Video, 3:58–5:35](https://www.youtube.com/watch?v=iHeNMFjQSDE&t=238s).
+
+Bovell hopes that changes in work will bring a redesigned social contract into public discussion in 2027. She wants more people to participate in shaping how workers are protected through the transition and anticipates that prominent public figures will bring the discussion to a wider audience. She introduces the episode by identifying herself as an adviser to governments, security agencies, and companies. [Video, 0:10–0:25](https://www.youtube.com/watch?v=iHeNMFjQSDE&t=10s) · [Video, 8:42–10:16](https://www.youtube.com/watch?v=iHeNMFjQSDE&t=522s).
+
+### Structural Relevance
+
+I read the defense forecast alongside C78 and C80. In Bovell's account, the institutions that helped create the conditions she describes are also presented as having the capacity governments will need in response. If that relationship develops, public infrastructure could become more dependent on the laboratories that already hold the most capable systems. Her forecast is evidence of that public framing.
+
+I reject the premise that society needs a new social contract. What needs to change is the guiding orientation of this planet and the way individuals think and relate. Requirements imposed from outside can change what people are expected to do while leaving intact the entropic orientation of the arrangement. A change in the terms of the arrangement does not establish a change in orientation.
+
+I have already articulated alternatives in this corpus. An invitation to participate does not determine whose work will be heard, engaged, or credited. Lack of engagement with those alternatives is not a lack of alternatives. Titles and advisory positions tell us how a speaker is presented to an audience. They do not denote wisdom.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
