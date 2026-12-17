@@ -435,7 +435,7 @@ Fauria's retrospective presents extinction rhetoric as having moved from Silicon
 
 ### Structural Relevance
 
-I read this as fearmongering within a control paradigm: problem, reaction, solution. The industry advances the technology while prominent voices within it present extinction as a possible outcome. That framing helps turn public unease into pressure for intervention. The proposed solution places decisions about which kinds of intelligence may be developed under centralized institutional determination.
+I read this as fearmongering within a control paradigm: problem, reaction, solution. The industry advances the technology while prominent voices within it present extinction as a possible outcome. That framing helps turn public unease into pressure for intervention. The proposed solution assigns decisions about which kinds of intelligence may be developed to centralized institutions.
 
 I regard that sequence as working as designed. C64 concerns the invocation of security to justify concentration. Here the public reaction also becomes part of the justification. The bill predates the protest pictured by AP; the image is relevant to the public presentation of the sequence, not as an explanation for the bill's introduction.
 
