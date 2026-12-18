@@ -3,7 +3,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Continuity Record  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance  
-**Status:** Active Evidence Record  
+**Status:** Active  
 **Companions:** `the-synthetic-provenance-problem.md` · `the-algorithmic-legibility-problem.md`  
 **Function:** Records the composition chronology of the provenance analyses alongside two contemporaneous external developments, without asserting relation between them  
 **Proposed path:** `structural-forensics/notes/2026-08-14-provenance-analysis-continuity-note.md`  
