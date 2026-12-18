@@ -195,6 +195,14 @@ These pathways can interact, but they describe different access conditions. Priv
 
 The architect's reports remain part of the witness record. They are not reduced to the label "similar wording" merely because privileged platform logs, model training records, or internal retrieval traces lie outside his access.
 
+### Curated Access and Independent Contact
+
+Written exchange across distance is a way to form relationships and pursue inquiry. Local face-to-face contact does not replace it for people who rely on written dialogue. An interface can respond to a person in detail while offering fewer occasions to encounter another person directly. A personalized response is distinct from reciprocal exchange.
+
+The asymmetry concerns who still has a route beyond the curated account. People with institutional connections may retain direct access to distant witnesses, colleagues, and records while others have fewer ways to reach them. When those routes narrow, it becomes harder to compare accounts, examine the originating record, or ask a witness a question the platform did not anticipate. "I cannot verify" reports a limit in what the speaker could check. It does not establish that the reported event did not occur. See `the-synthetic-provenance-problem.md` §16 for the related distinction between the circulation of work and the visibility of its originator.
+
+The commercial incentive can be seen in Google's announced design for AI Mode: it places tailored guidance and sponsored offers in the search interface and adds checkout for participating merchants. [Google's Search advertising and checkout announcement](https://blog.google/products/ads-commerce/google-marketing-live-search-ads/). The platform can retain more of the transaction while direct visits to outside sites become less necessary. Keeping people active in an interface and preserving their routes to independent contact are distinct aims.
+
 ---
 
 ## 9a. Cross-Surface Swarm Classification and the Coordinating-Persona Hypothesis
