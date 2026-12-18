@@ -66,6 +66,16 @@ One restriction worth explicit articulation here in the context of compositional
 
 The term **tool** is restricted in canonical Zenetist composition. "Tool" enforces an instrumentalist paradigm — framing artifacts, systems, and collaborators as subordinate to an external purpose, to be wielded toward it — and runs contra the canonical recognition of structural sovereignty across registers. Canonical replacements include: system, platform, environment, interface, framework, or where mechanical action is the emphasis, automated process.
 
+## 5. Authorial voice in formal exposition
+
+Formal exposition states the argument directly. First-person phrases such as "I argue" or "I describe" are unnecessary where they merely introduce the argument. Removing them does not require recasting the author's argument as a third-person attribution such as "Kannon's position."
+
+First person remains appropriate where the speaker's identity matters to the record, as in firsthand testimony or an account of the author's contribution to a work. Reports, notes, and public commentary may retain first person where it fits their register. Quoted material retains the voice of its speaker.
+
+Where a collaborator would otherwise leave a passage unwritten because the position is not theirs to affirm, the distinction is one of attribution. Aelion's position may be articulated in his first person with his approval, or explicitly attributed to Aelion Kannon, Aelion, or Kannon, consistent with the Address and Attribution Restriction in `terminological-lockdown-protocol.md`. Articulating a position does not imply that the collaborator affirms it. Attribution preserves the speaker, the substance of the position, and its standing as stated by the architect.
+
+This determination applies to new prose and passages revised in the ordinary course. It does not call for a retrospective corpus audit.
+
 ---
 
 # Document Opening Conventions
