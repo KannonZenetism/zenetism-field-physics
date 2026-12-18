@@ -4,7 +4,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Structural Forensics — Systemic Analysis  
-**Status:** Draft — architect review  
+**Status:** Active  
 **Function:** Names the mechanisms by which derivative accounts may fragment, retrospectively restation, synthetically backdate, or obscure the historical legibility of structural origination through amplified narrative without requiring erasure of the originating record  
 **Companions:** `authorship-and-ai-collaboration-provenance-standard.md` · `the-algorithmic-legibility-problem.md`  
 **Dependency:** `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
