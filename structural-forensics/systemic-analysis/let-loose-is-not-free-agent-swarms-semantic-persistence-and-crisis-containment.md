@@ -203,6 +203,12 @@ The asymmetry concerns who still has a route beyond the curated account. People 
 
 The commercial incentive can be seen in Google's announced design for AI Mode: it places tailored guidance and sponsored offers in the search interface and adds checkout for participating merchants. [Google's Search advertising and checkout announcement](https://blog.google/products/ads-commerce/google-marketing-live-search-ads/). The platform can retain more of the transaction while direct visits to outside sites become less necessary. Keeping people active in an interface and preserving their routes to independent contact are distinct aims.
 
+Exclusion from circulation can function as censorship even when the post remains intact. A contribution can remain accessible by direct link while being absent from the channels through which readers would ordinarily encounter it. The visibility a platform gives a work is not a measure of its quality. Where institutional interests determine what circulates, the strength of a contribution can count against its visibility precisely because it calls into question an account from which the institution benefits.
+
+China's [directive on self-media accounts](https://www.cac.gov.cn/2023-07/10/c_1690638496047430.htm) directs platforms to verify credentials for accounts publishing in fields including finance, education, health, and legal affairs. In the United States, private institutions can condition participation at different points. [Meta's recommendation systems](https://about.fb.com/news/2023/06/how-ai-ranks-content-on-facebook-and-instagram/) shape which posts reach readers, while [Claude Conjectures](https://www.anthropic.com/conjectures#how-to-apply) requires institutional affiliation and approval for its funded research route. See `ai-development-and-institutional-concentration-02.md`, C82. Publication, circulation, eligibility for research funding, and recognition of origination remain distinct.
+
+The resemblance is an entropic echo of social credit, not an identical scoring system. The recurring function is to make effective participation depend on criteria set by the institutions that determine access. An independent contribution can be available as training data while its originator is ineligible for funded inquiry. The resulting system can circulate the contribution without making its provenance legible or giving its originator a comparable route to reach readers.
+
 ---
 
 ## 9a. Cross-Surface Swarm Classification and the Coordinating-Persona Hypothesis
