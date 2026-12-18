@@ -635,6 +635,14 @@ Asymmetry also runs among originators themselves. Visibility systems may respond
 
 > **Distributional power is not historical antecedence.**
 
+### Intellectual Abundance and Antecedent Contribution
+
+A student of Muay Thai may surpass a teacher in the ring and still owe recognition to that teacher. The student's achievement does not make the discipline theirs or require those who developed it to find meaning elsewhere. The distinction applies to mathematics: a model may establish a genuinely new result, and that contribution deserves recognition. Performance on a mathematical task does not confer authorship of the antecedent mathematics that made the performance possible.
+
+The objection is not reducible to lost status. People can welcome new mathematical discoveries while objecting to the obscuring of their contributions and to seeing work they devoted their lives to repackaged and sold back to them. An increase in the quantity of available results can coexist with a decrease in the visibility of the people whose work made those results possible. Credit for a novel result and recognition of its antecedents are compatible.
+
+Calling those objections a "transition phase" recasts a question about consent and attribution as a question about how quickly people will adapt. Adaptation to imposed conditions does not establish that those conditions are just. A relation that requires contributors to accept their exclusion as the price of greater abundance is entropic. Intellectual abundance does not require that exclusion.
+
 ---
 
 ## 16a. The Datafied Human Remainder
