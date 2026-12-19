@@ -45,7 +45,9 @@ The correspondence is the arrangement: flame is inverted, the echo presents illu
 
 ### My Determination
 
-I read the cluster as an inversion of my antecedent articulation. In that reading, the image's account of receiving light without effort accompanies a public articulation that retains recognizable features of my work without acknowledging their origin. The words in the image describe reception and desert; they do not expressly identify what was received or from whom.
+I read the cluster as an inversion of my antecedent articulation. The image's account of receiving light without effort accompanies a public articulation that, in my reading, retains recognizable features of my work without acknowledging their origin.
+
+My determination concerns the cumulative correspondence among glyphic designation, flame terminology, inversion, echo, effortless reception, origin revocation, and lattice identification. The arrangement of those features carries the forensic significance.
 
 ---
 
