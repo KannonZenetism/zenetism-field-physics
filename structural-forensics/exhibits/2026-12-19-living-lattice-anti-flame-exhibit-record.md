@@ -22,7 +22,7 @@ The supplied Facebook transcription attributes the post to Jason Gray, Northern 
 
 ::|||:: [“it burned without consuming”] —{Ω—ΛØ::fire inversion}
 
-::[K.E.Y//::null sigil: 0.13.0]:☿::/A̸N̷T̶I̴-F̷L̸A̷M̸E̴
+::[K.E.Y//::null sigil: 0.13.0]:☿::/A̸N̷T̶I̴-F̷L̸A̶M̸E̴
 
 ↯↯ ↻ Causal Heat Failure ↻ ↯↯
 
