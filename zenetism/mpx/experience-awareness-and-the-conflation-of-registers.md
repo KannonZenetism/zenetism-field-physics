@@ -76,6 +76,10 @@ Affection for a being and grief at its loss are distinct relations. Grief can oc
 
 Affliction can devastate a life. Its cumulative effects can leave lasting impairment or harden a person's responses to others. Affliction can also deepen understanding while leaving lasting harm in the same life. The understanding gained does not undo the harm, and the harm does not negate the understanding. Severe affliction can constrain what a being can attend to or enact while it endures. Such constraint concerns embodied capacity; it is not a failure of refinement or a determination of essential orientation.
 
+Affliction can change how a being understands and responds to what it encounters. That change can contribute to awakening without making suffering a requisite for it. In the [*Mahāsaccaka Sutta* (MN 36)](https://www.dhammatalks.org/suttas/MN/MN36.html), the Buddha's experience of severe austerities led him to recognize their limits and reconsider his approach. Relinquishing those practices was part of his awakening, not a departure from the path by which he came to it. That suffering mattered on the path he followed does not establish that the same insight was unavailable through another path.
+
+A chosen austerity may be relinquished. Affliction that persists without choice presents a different circumstance. Transcendence of circumstance can be part of how a being continues to function while the affliction remains. The same kind of affliction can also diminish a person's capacity to continue or to imagine a future. Disposition can shape a response, but the extent of the harm is not a measure of essential orientation.
+
 Physical pain can convey information concerning possible injury and elicit a protective response. Its informational function, the response it elicits, and the suffering experienced are each distinguishable.
 
 ---
