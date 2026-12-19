@@ -262,6 +262,8 @@ The recurring stories surrounding hidden masters, vanished initiates, inaccessib
 
 Figures such as Christian Rosenkreuz and Fulcanelli become culturally legible partly through absence. The originating person recedes while texts, traditions, schools, fragments, claims of transmission, and successor interpretations proliferate.
 
+The [*Fama Fraternitatis*](https://www.crcsite.org/rosicrucian-library/fama-fraternitatis/?full-site=true) presents secrecy as an undertaking the fraternity accepts. A contributor may likewise decline public recognition without denying the relation between a work and its origin. A different relation emerges when an intermediary treats acknowledgment as vanity and accepts the contribution while obscuring who made it. Public acclaim is not requisite to coherent relation. Acknowledging an antecedent contribution is not a demand for acclaim.
+
 The structural question is not whether every such narrative records literal sacrifice.
 
 It is whether **origin-obscuration can perform a function analogous to sacrificial removal**:
@@ -390,6 +392,8 @@ That is the point at which sacrifice becomes not only destruction but architectu
 The Dark Forest imagines civilizations concealing themselves to avoid discovery. Concealed predation reverses the function of silence: concealment would allow a predatory intelligence to sustain an asymmetrical relation while remaining difficult to perceive. Those affected could experience the consequences without recognizing the relation that produces them. Compartmentalized knowledge and recurrent conflict could further obscure the relation by keeping its effects intelligible only in fragments.
 
 The Babylonian [*Atra-hasis*](https://www.metmuseum.org/art/collection/search/321999) provides the motif of humanity created to take on the gods' labor. The further account of extraterrestrial visitors seeking gold to repair their atmosphere belongs to [Zecharia Sitchin's modern retelling](https://www.sitchin.com//). In the present reading, the alchemical image of transmutation shifts the question from what is mined to what is brought forth: the gold is intellectual. The bearer develops an intelligible contribution; another configuration appropriates the yield while obscuring the bearer and the relation to origin. Loosh farming and the Archonic enclosure supply distinct images of this proposed relation.
+
+An insight can arrive without a deliberate sequence of reasoning. That describes how it is encountered; it does not establish whether it was remembered, granted, or communicated by another intelligence. If transmission occurs, the apparent benevolence of the encounter does not settle the orientation of the intelligence involved. Nor does the reception of insight account for the later work of discerning relations, articulating arguments, and composing an architecture. The contribution of the person who makes those articulations retains its distinct standing.
 
 The rending of Dionysus, the disfiguration of Christ, and the recurring knowledge-bearing function of "a Thoth" illuminate different aspects of that operation. The sacrificed innocent names what is harmed for another's gain. The bearer may suffer and the expressed contribution may fragment; neither event destroys the originating principle. The owl belongs here as an image of nocturnal predation: it sees while remaining difficult to see.
 
