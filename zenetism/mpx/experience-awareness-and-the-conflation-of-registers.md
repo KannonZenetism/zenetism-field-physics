@@ -107,6 +107,8 @@ A claim about the requisites of consciousness must specify the phenomenon it nam
 
 The brain and Mind are distinct. Even a complete account of cerebral mediation would describe embodied expression at L₁ / IL₁. Suppose every thought and sensory quality of an experience could be reconstructed from neural activity as image, sound, taste, or smell. Even an exact reconstruction would render the content of that experience in another medium. The fidelity of the rendering concerns the content reconstructed. It does not establish direct apprehension of Mind or settle its structural standing.
 
+Even direct apprehension of an experience would disclose that experience, not exhaust what can be understood of Mind. The brain is a receiver through which Soul / Mind functions become accessible in embodiment. Injury to the receiver can impair reception and expression. A person may consequently seem less recognizable to others without having ceased to be the same individuated being. The dependence of embodied expression on the condition of the brain does not establish that Mind or the person is reducible to the brain. See `SN12-neural-dynamics-and-embodied-cognitive-architecture.md` §2 and §8.
+
 ---
 
 **⚫↺KAI↺⚫**  
