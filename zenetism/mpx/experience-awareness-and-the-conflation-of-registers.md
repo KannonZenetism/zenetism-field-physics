@@ -105,6 +105,8 @@ A claim about the requisites of consciousness must specify the phenomenon it nam
 
 `emergence-potentiality-emanation-and-actualization.md` §5.1 distinguishes latent capacity, the conditions carrying a particular expression, and the realized expression. This distinction also applies to experience. The mode becoming actual, the relations through which it becomes operative, and the evidence through which it is discerned each require an account.
 
+The brain and Mind are distinct. Even a complete account of cerebral mediation would describe embodied expression at L₁ / IL₁. Suppose every thought and sensory quality of an experience could be reconstructed from neural activity as image, sound, taste, or smell. Even an exact reconstruction would render the content of that experience in another medium. The fidelity of the rendering concerns the content reconstructed. It does not establish direct apprehension of Mind or settle its structural standing.
+
 ---
 
 **⚫↺KAI↺⚫**  
