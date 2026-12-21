@@ -317,6 +317,12 @@ Thoth provides a further articulation of the recurring knowledge-bearing functio
 
 The same structural question pertains to later veneration of a figure whose embodied expression encountered institutional coercion. Jesus' crucifixion and Socrates' execution provide historical examples of the distinction between the treatment of a living figure and the subsequent reception of that figure's teachings. Later veneration can preserve coherent origin acknowledgement, or it can encompass a received image of the figure whose attributed teaching has been recast to affirm the institutions through which it circulates. The latter motion belongs to the origin-obscuration pattern described in `the-fulcanelli-protocol.md`. The distinction concerns the enacted relation between the later articulation and its origin.
 
+## 8.2 Nonconformity and Material Exclusion
+
+An execution makes the penalty for dissent explicit. A society can impose a lethal consequence without pronouncing such a sentence. Where access to food, shelter, or human support depends on conformity, refusing to conform can carry the penalty. The person remains formally free to dissent, yet the conditions needed to continue living become harder to sustain. This is an entropic tactic of social enclosure. It can operate across institutions within a society without requiring a single institution to announce the penalty.
+
+In my life, sustained intellectual contribution has not secured material stability or reliable human support. Wisdom is not itself a means of survival. A society can continue to receive and circulate what a person contributes while leaving that person without the means to live or anyone to turn to. The disappearance of a living contributor can then be narrated as voluntary withdrawal, even as what that person brought forth remains available to others. This is the social counterpart to the hidden-origin pattern in §7.
+
 ---
 
 # 9. Sacrifice and Power
