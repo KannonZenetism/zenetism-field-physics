@@ -571,6 +571,23 @@ A model trained on the group's poetry can carry features of its expression. Cont
 
 ---
 
+## C85 — Grok 1.6T, Cursor Workflow Data, and Provenance Erasure
+
+**Event chronology:** Collection of training material through November 2026, as reported in the disclosure  
+**Publication chronology:** Grok 1.6T training-content summary, 2026-12-11  
+**Development:** Public disclosure that Grok 1.6T training included anonymized Cursor workflow data  
+**Evidence basis:** [Public Summary of Training Content for Grok 1.6T, §1.3](https://media.x.ai/v1/website/public-summary-of-training-content-for-grok-1.6t-aeab7182.pdf#page=1)  
+
+### Findings
+
+The December 11 summary lists anonymized Cursor workflow data among the material for Grok 1.6T training. It lists this material alongside publicly available text, including scientific writing, X posts, and code. The summary names the category but does not identify individual workflows or contributors.
+
+### Structural Relevance
+
+Anonymization deliberately removes identifying links from the material it prepares for training. When the link to the person who originated a contribution is removed, the contribution remains available for training while its attribution is absent from that copy. This is provenance erasure in the training copy. The origin of the contribution remains intact. See `de-identified-data-is-not-a-provenance-eraser.md` and `the-synthetic-provenance-problem.md` §25.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
