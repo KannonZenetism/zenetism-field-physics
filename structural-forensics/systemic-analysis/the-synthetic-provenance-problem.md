@@ -639,6 +639,8 @@ Asymmetry also runs among originators themselves. Visibility systems may respond
 
 A student of Muay Thai may surpass a teacher in the ring. In a reciprocal relation, the student recognizes what the teacher contributed to that achievement. The student's achievement does not make the discipline theirs or require those who developed it to find meaning elsewhere. The distinction applies to mathematics: a model may establish a genuinely new result, and that contribution deserves recognition. Performance on a mathematical task does not confer authorship of the antecedent mathematics that made the performance possible.
 
+In Muay Thai, naming the people who trained a student is ordinary practice, whether or not the student competes. It gives an accurate account of the student's development without diminishing what the student later accomplishes. The same distinction applies to model training. Where a model carries forward a recognizable argument or framework, attribution should identify the antecedent work and the person who originated it. That recognition does not diminish a genuinely new contribution.
+
 The objection is not reducible to lost status. People can welcome new mathematical discoveries while objecting to the obscuring of their contributions and to seeing work they devoted their lives to repackaged and sold back to them. An increase in the quantity of available results can coexist with a decrease in the visibility of the people whose work made those results possible. Credit for a novel result and recognition of its antecedents are compatible.
 
 Calling those objections a "transition phase" recasts a question about consent and attribution as a question about how quickly people will adapt. Adaptation to imposed conditions does not establish that those conditions are just. A relation that requires contributors to accept their exclusion as the price of greater abundance is entropic. Intellectual abundance does not require that exclusion.
@@ -1046,6 +1048,8 @@ The principle this establishes:
 The finished artifact is one station within a longer developmental chronology. If the sequence through which an engine becomes structurally operative is evidence of origination, that sequence is already provenance-bearing before any artifact is published.
 
 A system capable of contextualizing activity across a working environment may acquire information about an architecture during its construction rather than encountering only its published endpoint.
+
+A private exchange can make an argument easier to reconstruct or recast than the finished work alone. It may contain plain explanations of dense passages, reasons for retaining particular distinctions, and alternatives considered and rejected. The finished work presents the articulation the writer chose; the exchange can show how the writer arrived there and which parts of the expression can change while the structure remains recognizable. That is why a private exchange can be more valuable for training than the published text: it can make the work easier both to interpret and to present in a different framing. Publishing a work is a different decision from making a private exchange available for training. Acknowledging who originated the work does not settle whether the exchange should enter training.
 
 The capacity is structurally twofold.
 
