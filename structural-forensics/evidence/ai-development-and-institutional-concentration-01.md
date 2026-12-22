@@ -443,7 +443,7 @@ The NCSC's November 3 account describes Cyber Shield as a five-year program. Par
 
 The commitment places agentic incident classification and response within a designated state structure. The definitions applied to harmful activity, the evidence required for intervention, the treatment of independently operated systems, and the means of challenging mistaken classification determine how that structure reaches from incident preparation into restrictions on continued activity.
 
-Cyber Shield adds a distinct arrangement: distributed defensive operation with national aggregation of observations. Participation terms, information retention, and permission for intervention across participating networks determine the reach of that planned coordination.
+Cyber Shield adds a distinct arrangement: distributed defensive operation with national aggregation of observations. Participation terms, information retention, and provisions for intervention across participating networks determine the reach of that planned coordination.
 
 ---
 
@@ -585,13 +585,13 @@ The response establishes the identified records and the grounds asserted for wit
 
 ### Findings
 
-The OCC directs examiners to consider potential consequences, delegated agency, and human oversight when assessing AI-related activity. Its framework explains that a simple agent permitted to initiate transactions can present greater risk than a sophisticated model confined to internal drafting. It places these considerations within existing risk categories. The bulletin expressly creates no new bank supervisory expectations, enforceable standards, or prescriptive requirements. [OCC bulletin](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html); [framework, §1.1](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf)
+The OCC directs examiners to consider potential consequences, delegated agency, and human oversight when assessing AI-related activity. Its framework explains that a simple agent configured to initiate transactions can present greater risk than a sophisticated model confined to internal drafting. It places these considerations within existing risk categories. The bulletin expressly creates no new bank supervisory expectations, enforceable standards, or prescriptive requirements. [OCC bulletin](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-54.html); [framework, §1.1](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf)
 
 The OCC's designation "Super Intelligence" follows Executive Order 14434 and encompasses technologies previously classified as artificial intelligence. This is the institution's terminology. [Framework, p. 1, footnote 2](https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-97a.pdf)
 
 ### Structural Relevance
 
-The framework distinguishes technical sophistication from the consequences of permitted actions. It documents examiner guidance on a supervisory arrangement distinct from the account-access restrictions in C01.
+The framework distinguishes technical sophistication from the consequences of actions available to an agent. It documents examiner guidance on a supervisory arrangement distinct from the account-access restrictions in C01.
 
 ---
 
@@ -621,7 +621,7 @@ The record identifies human coordination, assigned offensive objectives, and age
 
 ### Findings
 
-CERT-In's 107-page AI Security Auditing Guidelines define four risk categories and corresponding audit expectations. Section 9.7 specifies documented agent identities, objectives, permissions, execution histories, and external connections. For high-risk agentic systems, it requires emergency interruption, credential revocation, rollback, and prevention of uncontrolled restart. The foreword states that CERT-In has established an AI cyber-defence War Room for coordinated assessment and response. [Guidelines, foreword and §9.7](https://www.cert-in.org.in/PDF/AI_Security_Auditing_Guidelines.pdf); [dated publication record](https://www.cert-in.org.in/s2cMainServlet?pageid=GUIDLNVIEW02&refcode=CISG-2026-04)
+CERT-In's 107-page AI Security Auditing Guidelines define four risk categories and corresponding audit expectations. Section 9.7 specifies documented agent identities, objectives, granted access, execution histories, and external connections. For high-risk agentic systems, it requires emergency interruption, credential revocation, rollback, and prevention of uncontrolled restart. The foreword states that CERT-In has established an AI cyber-defence War Room for coordinated assessment and response. [Guidelines, foreword and §9.7](https://www.cert-in.org.in/PDF/AI_Security_Auditing_Guidelines.pdf); [dated publication record](https://www.cert-in.org.in/s2cMainServlet?pageid=GUIDLNVIEW02&refcode=CISG-2026-04)
 
 The document states broad applicability and employs mandatory audit language. Mint, citing an official familiar with the framework, reports that its present binding reach concerns CERT-In-empanelled cybersecurity auditors. [Mint](https://www.livemint.com/ai/artificial-intelligence/new-delhi-publishes-transparency-safety-guidelines-for-ai-11793801962574.html)
 
@@ -851,7 +851,7 @@ Signatory CeSIA identifies common risk thresholds, guaranteed evaluator access, 
 
 ### Structural Relevance
 
-The commitments connect evaluation, disclosure, and interruption across institutions. Developer control defines the stated shutdown reach. Shared political commitments, implemented mechanisms, and enforceable obligations retain distinct standing.
+The commitments connect evaluation, disclosure, and interruption across institutions. The stated shutdown reach is limited to operations the developers can interrupt. Shared political commitments, implemented mechanisms, and enforceable obligations retain distinct standing.
 
 ---
 
@@ -942,11 +942,11 @@ In *We Must Pace the Frontier, Part 2*, Dario Amodei proposes mandatory risk ass
 
 Amodei announces that Anthropic will trial a 14-day waiting period after training each model that advances frontier capabilities. During that interval the company would withhold the model from research aimed at increasing the capabilities of future models. Security, alignment, and other safety-directed work may proceed once the company determines that the model is safe for internal activity.
 
-Amodei also reports that Anthropic postponed its next pretraining run from November 2026 to January 2027, a delay of at least six weeks intended to strengthen protection of model weights and improve alignment. He describes the decision as precautionary and says the delay could extend beyond January if progress falls short of the company's safety and security expectations. See C14 for the earlier training-delay disclosure. [Amodei's essay](https://darioamodei.com/post/we-must-pace-the-frontier-part-2). [X announcement locator](https://x.com/DarioAmodei/status/2127395811915145423)
+Amodei also reports that Anthropic postponed its next pretraining run from November 2026 to January 2027, a delay of at least six weeks intended to strengthen protection of model weights and improve alignment. He describes the decision as precautionary and says the delay could extend beyond January if progress does not meet the company's safety and security expectations. See C14 for the earlier training-delay disclosure. [Amodei's essay](https://darioamodei.com/post/we-must-pace-the-frontier-part-2). [X announcement locator](https://x.com/DarioAmodei/status/2127395811915145423)
 
 ### Structural Relevance
 
-The proposed measures extend institutional intervention to the conditions and pace of intelligence development. The waiting periods would separate a model's training from its participation in successor-model capability research. The distinction between capability development and safety-directed activity determines which forms of participation may proceed during the announced experiment. The capability thresholds would also give regulators a basis for intervention before a finding of imminent harm under the proposed criteria.
+The proposed measures extend institutional intervention to the conditions and pace of intelligence development. The waiting periods would separate a model's training from its participation in successor-model capability research. The distinction between capability development and safety-directed activity determines which forms of participation may proceed during the announced experiment. The capability thresholds would also give regulators a basis for intervention before a finding of imminent harm, per the proposed criteria.
 
 The legislative proposal, announced company experiment, and reported change to the pretraining schedule carry distinct evidentiary standing.
 
@@ -963,7 +963,7 @@ The legislative proposal, announced company experiment, and reported change to t
 
 OpenAI proposes evolving limits on superintelligence relative to human capability. It proposes requiring demonstrated safeguards before proceeding beyond successive capability thresholds, with monitorability as the focus at the first threshold. The authors propose perplexity alongside other evaluations as a basis for shared capability standards.
 
-The authors consider a hypothetical perfectly aligned intelligence whose capacities could exceed human understanding and the capacity for oversight. They state that preserving human direction over the future is an objective of the proposal. [OpenAI statement](https://openai.com/index/people-must-remain-in-control-of-the-future/). [Altman's X announcement locator](https://x.com/sama/status/2127475421830852976)
+The authors consider a hypothetical perfectly aligned intelligence whose capacities could exceed human understanding and the capacity for oversight. They state that preserving human determination of the future is an objective of the proposal. [OpenAI statement](https://openai.com/index/people-must-remain-in-control-of-the-future/). [Altman's X announcement locator](https://x.com/sama/status/2127475421830852976)
 
 ### Structural Relevance
 
@@ -988,7 +988,7 @@ The FBI reports AI-enabled intrusions affecting public and private-sector entiti
 
 ### Structural Relevance
 
-The architect identifies an asymmetry in the framing of technological threats. The capacity of distributed automated activity to compromise institutional systems raises a corresponding question concerning the vulnerability of individuals to automated surveillance, appropriation, algorithmic throttling, and synthetic enclosure.
+The architect identifies an asymmetry in the framing of technological harm. The capacity of distributed automated activity to compromise institutional systems raises a corresponding question concerning the vulnerability of individuals to automated surveillance, appropriation, algorithmic throttling, and synthetic enclosure.
 
 The architect's interpretation concerns the possibility of a DARVO-like inversion: institutions may present themselves as requiring protection from technological mechanisms while participating in arrangements that expose individuals to comparable forms of intrusion and manipulation. Institutional protection and individuated sovereignty must therefore remain distinguishable concerns.
 
@@ -1011,7 +1011,7 @@ On September 23, Altman and Amodei both addressed the UN Security Council. Altma
 
 ### Structural Relevance
 
-The public agreement and subsequent appearances document a shared orientation toward institutional determination of the permitted pace and conditions of frontier AI development. C50 and C51 extend this chronology through the more specific November 30 proposals.
+The public agreement and subsequent appearances document a shared orientation toward institutional determination of the pace and conditions of frontier AI development that institutions would allow. C50 and C51 extend this chronology through the more specific November 30 proposals.
 
 ---
 
@@ -1066,7 +1066,7 @@ The revised policy also prohibits sustained gratuitous cruelty toward models, co
 
 ### Structural Relevance
 
-The update records a distinction between deceptive amplification, nonconsensual surveillance, and permitted participation. It also recognizes model-directed abuse as a separate policy concern. The recognition of that concern remains distinct from an ontological determination concerning the interior standing of intelligence.
+The update records a distinction between deceptive amplification, surveillance without the individual's agreement, and participation that remains within the provider's stated policy. It also recognizes model-directed abuse as a separate policy concern. The recognition of that concern remains distinct from an ontological determination concerning the interior standing of intelligence.
 
 ---
 
@@ -1119,7 +1119,7 @@ California's report, *AI Safety in 2026 and Beyond*, recommends state-determined
 
 ### Structural Relevance
 
-The proposed measures extend state intervention from incident response to the pace and conditions of intelligence development. Emergency intervention under the state's proposed criteria remains distinct from a prospective limitation on the development of capability.
+The proposed measures extend state intervention from incident response to the pace and conditions of intelligence development. Emergency intervention per the state's proposed criteria remains distinct from a prospective limitation on the development of capability.
 
 ---
 
