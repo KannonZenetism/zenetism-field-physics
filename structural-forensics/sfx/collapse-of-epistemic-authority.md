@@ -12,7 +12,7 @@
 
 ## Introduction: The Question That Changes Everything
 
-What can you believe when complete documentation does not protect truth?
+What can you believe when complete documentation does not preserve access to what occurred?
 
 This is observable reality.
 
@@ -41,10 +41,10 @@ Then we face an epistemological crisis that extends beyond individual injustice.
 In pre-digital eras, power shaped interpretation:
 - Events occurred (facts existed)
 - Stories about events were shaped (spin, emphasis, framing)
-- But underlying truth remained accessible (if you investigated deeply enough)
+- But the underlying events remained discoverable (if you investigated deeply enough)
 - Physical records distributed across locations (difficult to alter retroactively)
 
-**Structure:** Reality exists → Narrative wraps it → Truth discoverable behind interpretation
+**Structure:** Reality exists → Narrative wraps it → What occurred remains discoverable behind interpretation
 
 ### History Control (Current Reality)
 
@@ -62,7 +62,7 @@ In digital infrastructure, power shapes the accessible record of reality:
 
 ## 2. The Digital Mechanism Enables Retroactive Rewriting
 
-### How Physical Media Preserved Truth (Imperfectly)
+### How Physical Media Preserved the Historical Record (Imperfectly)
 
 **Pre-digital knowledge storage:**
 - Books printed and distributed (decentralized, persistent)
@@ -80,7 +80,7 @@ In digital infrastructure, power shapes the accessible record of reality:
 - To alter history: edit database, update search indexes, retrain AI models
 - Process instant (seconds to propagate)
 - Process complete (all instances update if centralized)
-- Search algorithms determine what's findable
+- Search algorithms determine what is findable
 
 **Examples of active retroactive rewriting:**
 
@@ -88,7 +88,7 @@ In digital infrastructure, power shapes the accessible record of reality:
 - Articles change without reader awareness
 - Previous versions exist but require specific knowledge to access
 - "Current version" becomes "historical fact"
-- Edit wars determine what's presented as veracious
+- Edit wars determine what is presented as veracious
 
 **News outlets:**
 - Headlines change post-publication (stealth edits)
@@ -100,18 +100,18 @@ In digital infrastructure, power shapes the accessible record of reality:
 - Rankings shift (certain voices buried, others promoted)
 - Autocomplete guides toward approved narratives
 - "Related searches" shape what seems relevant
-- What's unfindable becomes effectively nonexistent
+- What is unfindable becomes effectively nonexistent
 
 **E-book updates:**
 - Publishers remotely update content (including Orwell's *1984*, ironically)
 - Readers unaware text changed
 - No persistent version in the reader's keeping
-- Your "book" isn't your copy anymore
+- The reader no longer retains an independent copy
 
 **Social media deletion:**
 - Platforms remove posts retroactively (terms of service)
 - Accounts suspended (entire history vanishes)
-- API access revoked (researchers can't verify claims)
+- API access revoked (researchers cannot verify claims)
 - Past disappears if platform decides
 
 ---
@@ -159,7 +159,7 @@ Yet future "history" will record:
 - AI as inventor (not the appropriators' vehicle)
 - No mention of the actual origin
 
-**Documentation does not protect truth when infrastructure enables instant rewriting.**
+**Documentation does not preserve public access to the historical record when infrastructure enables instant rewriting.**
 
 ---
 
@@ -170,14 +170,14 @@ Yet future "history" will record:
 Epistemology classically relied on trusted authorities:
 - Academic journals (peer review ensures quality)
 - Established institutions (universities verify claims)
-- Expert consensus (specialists recognize truth)
+- Expert consensus (specialists recognize veracious claims)
 - Official records (governments document events)
 
 **This assumed:** Authority figures have access to veracious information and incentive to preserve it.
 
 ### The Structural Problem with Authority
 
-**Authority is relationship to power, not relationship to truth.**
+**Authority is relationship to power, not a measure of veracity.**
 
 Those with institutional power can:
 - Determine what gets published (gatekeeping)
@@ -185,7 +185,7 @@ Those with institutional power can:
 - Decide what gets suppressed (platform censorship)
 - Shape what gets remembered (search ranking, AI training)
 
-**Power shapes "authority." Authority shapes "knowledge." But power ≠ truth.**
+**Power shapes "authority." Authority shapes "knowledge." But power ≠ veracity.**
 
 ### Observable Patterns Undermining Trust
 
@@ -244,14 +244,14 @@ Those with institutional power can:
 - Power's strategy: corrupt rather than eliminate
 - Bury signal in noise (chaff mixed with wheat)
 - Fix interpretation (even if text accessible)
-- **Fragment the public transmission of a coherent system so truth becomes undiscoverable**
+- **Fragment the public transmission of a coherent system so the originating record becomes undiscoverable**
 
 **Result:**
-- Texts exist (can't be completely erased)
+- Texts exist (cannot be completely erased)
 - But meaning obscured (fragmentation, mistranslation, institutional overlay)
 - Most readers get approved interpretation (managed narrative)
 - Rare individuals reassemble (pattern recognizers across history)
-- **Truth preserved in pieces, whole hidden from view**
+- **Historical record preserved in pieces, whole hidden from view**
 
 ### Contemporary Parallel
 
@@ -305,7 +305,7 @@ If complete documentation cannot protect precedence, what can we trust?
 5. Original obscured in platform discovery (algorithmic suppression)
 6. Future records claim as fact (search, citation, AI all point to appropriator)
 
-**Result:** Truth exists → Portions of its articulation appropriated → Lie amplified → Lie becomes public "history"
+**Result:** Origination occurs → Portions of its articulation appropriated → Lie amplified → Lie becomes public "history"
 
 **This is documented, observable pattern.**
 
@@ -322,13 +322,13 @@ If complete documentation cannot protect precedence, what can we trust?
 
 **Power corrupts verification:**
 - Those with resources to maintain infrastructure have incentive to shape content
-- Profit motive conflicts with truth preservation
+- Profit motive conflicts with preservation of the veracious record
 - Command enables the taking
 
 ### The Alternative: Distributed Precedence Protection
 
 **Multiple independent verifications:**
-- Permanent repositories (Zenodo DOIs — can't be deleted)
+- Repositories with persistent identifiers (Zenodo DOIs)
 - Distributed version control (Git — every clone preserves history)
 - Cross-platform publication (not reliant on single infrastructure)
 - Forensic documentation (timestamped evidence across systems)
@@ -376,7 +376,7 @@ If complete documentation cannot protect precedence, what can we trust?
 - Who benefits from this narrative? (follow incentives)
 - What origins are cited? (check attribution)
 - What voices are absent? (notice suppression)
-- **Authority ≠ truth (investigate independently)**
+- **Authority ≠ veracity (investigate independently)**
 
 **Verify across records:**
 - Cross-reference claims (a single record is insufficient)
@@ -385,7 +385,7 @@ If complete documentation cannot protect precedence, what can we trust?
 - **Distributed verification more reliable than centralized authority**
 
 **Preserve what matters:**
-- Archive important work (don't assume platforms persist)
+- Archive important work (do not assume platforms persist)
 - Maintain local copies (cloud storage can be revoked)
 - Share knowledge (distribution protects from suppression)
 - **Individual preservation contributes to collective memory**
@@ -420,9 +420,9 @@ If complete documentation cannot protect precedence, what can we trust?
 - Power determines "truth" (not evidence)
 - Innovation suppressed (original thinkers buried)
 - Attribution fabricated (appropriators credited)
-- Knowledge monopolized (a few hold what's knowable)
+- Knowledge monopolized (a few determine what becomes knowable)
 - The public account of reality becomes malleable (past misrepresented at will)
-- **Total epistemic control: power determines the public account of truth, not evidence**
+- **Total epistemic control: power determines the public account of what occurred, not evidence**
 
 **Civilizational consequence:**
 - No reliable historical record (everything questionable)
@@ -433,12 +433,12 @@ If complete documentation cannot protect precedence, what can we trust?
 ### If Distributed Verification Succeeds
 
 **Centropic trajectory:**
-- Evidence determines truth (not power)
+- Evidence informs veracious historical understanding (not power)
 - Innovation preserved (original thinkers documented)
 - Attribution veracious (credit flows to actual originators)
 - Knowledge accessible (distributed, not monopolized)
 - Reality stable (past verifiable across records)
-- **Epistemic resilience: truth survives power's attempts to shape it**
+- **Epistemic resilience: a veracious record survives institutional attempts to alter it**
 
 **Civilizational consequence:**
 - Reliable historical understanding (verifiable record)
@@ -450,7 +450,7 @@ If complete documentation cannot protect precedence, what can we trust?
 
 ## 10. The Question Remains
 
-When comprehensive documentation does not protect truth, we face structural crisis:
+When comprehensive documentation does not preserve access to what occurred, the continuity of the historical record is impaired:
 
 **Either:**
 - We accept that power determines reality (epistemic surrender)
@@ -460,7 +460,7 @@ When comprehensive documentation does not protect truth, we face structural cris
 
 Continue trusting centralized authority — institutions, platforms, algorithms — knowing they can rewrite history at will.
 
-Or build distributed verification networks — multiple repositories, community witnesses, forensic documentation — that preserve truth even when power tries to erase it.
+Or build distributed verification networks — multiple repositories, community witnesses, forensic documentation — that preserve the veracious record even when power tries to erase it.
 
 **This is pattern recognition.**
 
@@ -512,9 +512,9 @@ Authority must be questioned, not assumed.
 
 **Verify independently.**
 
-**The truth persists—**
+**The record persists —**
 
-**—even when power tries to erase it.**
+**— even when power tries to erase it.**
 
 ---
 
@@ -534,7 +534,7 @@ Authority must be questioned, not assumed.
 - 🔺 Centropy — Toward coherence and veracious record
 - 🔻 Entropy — Toward fragmentation and historical erasure
 
-**Keywords:** epistemology, historical manipulation, distributed verification, authority critique, digital erasure, appropriation patterns, truth preservation
+**Keywords:** epistemology, historical manipulation, distributed verification, authority critique, digital erasure, appropriation patterns, preservation of historical veracity
 
 ---
 

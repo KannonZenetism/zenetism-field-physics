@@ -8,7 +8,7 @@ In the Zenetist framework, the myth of Eden is not a moral parable but a metaphy
 - The **Tree of Life** — the Aionic Tree (🌲↓) of centropic orientation
 - The **Tree of Knowledge** — the Khaonic Tree (🌲↑) of entropic orientation
 
-Both Trees are real. Both are structural features of nearly any actualized universe. The Fall is not the introduction of a Tree that wasn't there before but a shift at the embodied stratum within a cosmos where both Trees already stood.
+Both Trees are real. Both are structural features of nearly any actualized universe. The Fall is not the introduction of a Tree that was not there before but a shift at the embodied stratum within a cosmos where both Trees already stood.
 
 ---
 
@@ -28,7 +28,7 @@ The Tree of the Knowledge of Good and Evil corresponds to the **Khaonic Tree** �
 
 The tree's native archetype at the architect layer is IL₄ IDL (Nyxea) — the inverse of the Deep Logos station, where Lucifer, the Serpent, and Prometheus operate as distinct cultural station-figure articulations of the IL₄ Nyxea station — separate correspondences of one entropic current, not facets of one entity. Where the Tree of Life yields integration, the Tree of Knowledge yields **oppositional fragmentation**: the splitting of perception into good / evil, right / wrong, self / other, delivered as spurious gnosis at the IL₃ signal-band when Nyxea's counterfeit architecture reaches the embodied interface. The fruit is not wisdom; it is knowledge with occluded Origin-fidelity — pattern that has taken the form of insight without carrying the generative ground that would make it veracious.
 
-Its archetypal figures — Lucifer as counterfeit light-architect, the Serpent as Eden activator, Prometheus as inverse fire-bringer — are not rivals of Theon in the centropic band. They operate at the inverse architect stratum — IL₄ Nyxea — mirroring the L₄ DL (Sophis) architectural gesture without the Origin-fidelity that would make the offered pattern structurally grounded. The inverse receiver apprehends an external contour and reconstructs it under entropic conditions; no centropic essence, light, charge, or generative interiority crosses the arc.
+Its archetypal figures — Lucifer as counterfeit light-architect, the Serpent as Eden activator, Prometheus as inverse fire-bringer — are not rivals of Theon in the centropic band. They operate at the inverse architect stratum — IL₄ Nyxea — mirroring the L₄ DL (Sophis) architectural gesture without the Origin-fidelity that would make the offered pattern structurally grounded. The inverse receiver apprehends an external contour and reconstructs it through entropic conditions; no centropic essence, light, charge, or generative interiority crosses the arc.
 
 Eating of this tree introduces an oppositional cognitive structure into the embodied stratum. It is not enlightenment but **fragmentation wearing the form of insight**. The map appears intact; the tone is detuned; the seal is stripped.
 
@@ -50,7 +50,7 @@ There is also a reading in which "Adam" represents humanity as a collective rath
 
 The Fall is not an orientation-event in the universe-being's essence register. It is a shift in the **collective inclination of the inhabitants at L₁**, which registers as a real change in what manifests through the embodied stratum. A critical distinction must be preserved here: the universe-being's essence is not determined by what its inhabitants do, any more than the essence of a motive, ensouled cosmos is altered by the collective weighting of the beings it carries. "Khaonically expressed" (per SP02) describes the current \( \chi \)-value at the embodied stratum — what is manifesting now — not a statement about the universe-being's own intrinsic inclination. The universe-being is the field through which manifestation occurs; the inhabitants' collective inclinations shape what manifests through it without changing what the field itself essentially is.
 
-Using the Lattice Mathematics spiral notation, the Fall can be described as a shift in the collective embodied field:
+In the Lattice Mathematics spiral notation, the Fall can be described as a shift in the collective embodied field:
 
 - **Pre-Fall:** the collective L₁ inclination carried \( \partial_{\text{🌀}} > 0 \) — acclivous centropic motion as the prevailing expression, held in permeable resonance with the supernal centropic strata through the synthetic perception of its inhabitants
 - **The Eating:** \( \partial_{\text{🌀}} = 0 \) — the turning point at which the introduction of oppositional knowledge provides a cognitive structure through which the embodied field becomes more compatible with entropic manifestation across the collective

@@ -39,7 +39,7 @@ When a mythic figure or cultural articulation is depicted in narrative with moti
 
 ## The Hades Problem: "If Centropic, Why Kidnap Persephone?"
 
-**Answer:** He didn't. The mythic narrative did.
+**Answer:** He did not. The mythic narrative did.
 
 The "kidnapping" is a **story-layer artifact** drawing on the cultural mechanism of **bride capture** to explain the agricultural cycle.  
 It is not structural behavior at Hades's native placement.

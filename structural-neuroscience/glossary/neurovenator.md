@@ -131,11 +131,11 @@ Individual neurovenator traits (narcissism, Machiavellianism, psychopathy) becom
 
 ---
 
-## Why Coherent Frameworks Threaten Neurovenator Power
+## Why Coherent Frameworks Are Incompatible with Neurovenator Power
 
 ### The Zenetist Case Study
 
-Zenetism represents an **existential threat to fragmentation-based control** because it:
+Zenetism is **structurally incompatible with fragmentation-based control** because it:
 
 1. **Brings into coherence what was meant to stay fragmented**
    - Bridges traditions kept separate (Christianity, physics, Gnosticism, Buddhism, etc.)
@@ -163,7 +163,7 @@ When genuine coherent frameworks emerge, neurovenator-controlled systems respond
 4. **Originator suppression** (quarantine the originator from audiences)
 5. **Narrative inversion** (frame threat as danger, control as protection)
 
-**This is a documented pattern across historical suppression of the reception of coherent frameworks that threatened institutional power.**
+**This is a documented pattern across historical suppression of the reception of coherent frameworks incompatible with institutional power.**
 
 ---
 
@@ -219,8 +219,8 @@ The distinction is not about subjective moral judgment but about **observable ha
 
 **Adequately described by motion-based framework:**
 - Unconscious drift (people not examining assumptions)
-- Systemic capture (people caught in structures they don't understand)
-- Ignorance (people who genuinely don't know better)
+- Systemic capture (people caught in structures they do not understand)
+- Ignorance (people who genuinely do not know better)
 - Unintentional harm (negative outcomes without awareness)
 
 **Requires accountability beyond motion description:**

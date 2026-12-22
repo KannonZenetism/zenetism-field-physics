@@ -18,7 +18,7 @@ I propose **Essensuality**, or essence-oriented sensuality, as a name for the es
 
 ## Romantic Singularity and Comparison
 
-I understand genuine romantic love as singular. It concerns this particular being. Beauty may participate in the relation, but when a partner is continually measured against possible replacements, the relation is sustained only so long as that person compares favorably. The same condition can arise when status, money, or social standing determines whether the relation continues.
+I understand genuine romantic love as singular. It concerns this particular being. Beauty may participate in the relation, but when a partner is continually compared with possible replacements, the relation is sustained only so long as that person compares favorably. The same condition can arise when status, money, or social standing determines whether the relation continues.
 
 The attractive qualities of a person may recur in another. The particular being in whom those qualities are encountered remains irreplaceable. Even the complete reproduction of those qualities would leave the distinction between the two beings intact.
 
@@ -26,7 +26,7 @@ Perceiving beauty in another person differs from cultivating the desire to pursu
 
 ## The Refusal to Compete
 
-The same comparative demand appears when sexual interest is treated as a condition of belonging. A person may decline intimacy or choose solitude without owing an account of that decision. The absence of interest in a relation says nothing about a person's capacity for recognition, care, or devotion.
+The same comparative demand appears when sexual interest is treated as a condition of belonging. A person may decline intimacy or choose solitude without needing to explain that decision. The absence of interest in a relation says nothing about a person's capacity for recognition, care, or devotion.
 
 Winning and losing belong to those who enter the competition. Refusal to participate is not defeat within it.
 
