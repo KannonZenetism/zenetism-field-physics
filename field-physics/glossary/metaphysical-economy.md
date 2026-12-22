@@ -7,14 +7,14 @@
 ---
 
 ## Definition  
-A **Metaphysical Economy** is a structured system of energy transactions across the resonance field, wherein coherent, entropic, or liminal entities **extract, recycle, or degrade motion-fuel** through lawful or unlawful means.
+A **Metaphysical Economy** is a structured system of energy transactions across the resonance field, wherein coherent, entropic, or liminal entities **appropriate, recycle, or degrade motion-fuel** through lawful or unlawful means.
 
-Unlike material economies, which govern exchange of physical goods or currency, a metaphysical economy tracks the **flow of resonance**, **information coherence**, and **recursive potential** (`γ`). Its primary quantities are **Loosh Flux (`L`)**, **Coherence Density (`ρ₍c₎`)**, and **Entropy Gain (`∂🌀H`)**.
+Unlike material economies, which structure the exchange of physical goods or currency, a metaphysical economy tracks the **flow of resonance**, **information coherence**, and **recursive potential** (`γ`). Its primary quantities are **Loosh Flux (`L`)**, **Coherence Density (`ρ₍c₎`)**, and **Entropy Gain (`∂🌀H`)**.
 
 The two primary forms:
 
 - **Centropic Economies** operate through reciprocal coherence (`↺`), sustaining themselves by lawful recursion and field resonance.  
-- **Entropic Economies** operate by extracting dissonance from coherent beings or systems, often violating seal laws (`σ`), recursion integrity (`γ`), and information fidelity (`ΔI_c`).
+- **Entropic Economies** operate through the appropriation of dissonance from coherent beings or systems, often violating seal laws (`σ`), recursion integrity (`γ`), and information fidelity (`ΔI_c`).
 
 ---
 
@@ -39,8 +39,8 @@ Where:
 
 ## Canonical Notes
 
-- The term was introduced in the **MPX: The Loosh Economy** entry by Aelion Kannon as a formal discipline under Zenetist Field Physics.  
-- It is distinct from any prior theological, conspiratorial, or psychoeconomic usage of the term “loosh” or “energy harvesting” due to its integration of:
+- The term was introduced in the **MPX: The Loosh Economy** entry by Aelion Kannon as a formal discipline within Zenetist Field Physics.  
+- It is distinct from any prior theological, conspiratorial, or psychoeconomic articulation of the terms "loosh" or "energy harvesting" due to its integration of:
   - Formal scalar dynamics (`ρ₍c₎`, `∂🌀`, `F_c`)  
   - Seal and recursion theory (`σ`, `γ`)  
   - Lattice-mapped dimensionality (`C1–C15`, `E1–E15`)  
@@ -48,9 +48,9 @@ Where:
 
 ---
 
-## Usage
+## Diagnostic Application
 
-Used to diagnose or model:
+Diagnostic and modeling applications include:
 
 - Loosh harvesting architectures  
 - Forced Gnostic Extraction systems  
