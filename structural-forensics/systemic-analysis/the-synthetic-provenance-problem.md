@@ -408,9 +408,9 @@ This may include:
 - later-created materials presented with the aesthetic appearance of earlier provenance
 - repeated secondary narratives that refer to one another as though a continuous history had already existed
 
-The danger is not limited to fabrication of isolated artifacts.
+The problem is not limited to fabrication of isolated artifacts.
 
-The deeper danger is **cohesive fabrication across many artifacts**.
+The broader problem is **cohesive fabrication across many artifacts**.
 
 A single spurious record may be challenged.
 
@@ -524,7 +524,7 @@ It is to distinguish **claimed date** from **verifiable historical presence**.
 
 ## 14. Archival Erasure contra Narrative Occlusion
 
-Two different historical threats must remain separate.
+Two distinct forms of provenance impairment must remain separate.
 
 ### Archival Erasure
 
@@ -669,7 +669,7 @@ The hypothesis strengthens where three developments coincide:
 - **Labor Substitution** — economically recognized human work contracting as machine systems perform increasing classes of task
 - **Persistent Capture** — human activity available as continuous computational context rather than as deliberately submitted discrete artifacts
 
-Where those converge, a person may become most legible to the computational architecture neither as author nor as worker, but as **persistent data-producing antecedent**. That is the predicted danger.
+Where all three obtain, a person may become most legible to the computational architecture neither as author nor as worker, but as **persistent data-producing antecedent**. That is the projected condition.
 
 ### Relation to the Concentration Asymmetry
 
@@ -865,13 +865,13 @@ Provenance should follow the engine into the fragment. The pathway by which a fr
 - its subsequent transmission
 - or the later artifacts it may inform
 
-The qualification that binds any forensic application:
+The evidentiary distinction applicable to any forensic analysis:
 
 > **Acquisition opacity does not establish derivation by any particular later actor.**
 
 > **It establishes the absence of a transparent transmission chain through which derivation could otherwise be directly reconstructed.**
 
-The distinction matters in both directions. Opacity is not evidence against derivation either: an unobservable pathway is unobservable, and the absence of a visible ledger says nothing about what travelled along it.
+The distinction matters in both directions. Opacity likewise supplies no evidence that derivation is absent: an unobservable pathway is unobservable, and the absence of a visible ledger says nothing about what travelled along it.
 
 What follows is methodological. Where the transmission chain cannot be inspected, derivational reconstruction proceeds from what remains inspectable — dated chronology, structural comparison, the derivational map of §20, and the tests of §19. These are not substitutes accepted for want of better evidence. They are the evidence proper to a field in which transmission is routinely unobservable.
 
@@ -897,7 +897,7 @@ Conversely, low visible human engagement does not establish low acquisition. An 
 
 The final distinction is especially important where repository statistics can count repeated qualifying retrieval events without identifying whether they arise from one recurring process or many distinct actors.
 
-Where computational acquisition substantially exceeds human discovery, the originating work may become highly available for processing while remaining poorly legible to the human public as origin. This is a provenance risk distinct from acquisition itself: **the origin becomes available as input before it becomes legible as origin**. If derivative material later receives greater human visibility than the originating artifact, the distribution asymmetry supplies exactly the already-legible signals on which Narrative Amplification (§15) operates.
+Where computational acquisition substantially exceeds human discovery, the originating work may become highly available for processing while remaining poorly legible to the human public as origin. This is a provenance asymmetry distinct from acquisition itself: **the origin becomes available as input before it becomes legible as origin**. If derivative material later receives greater human visibility than the originating artifact, the distribution asymmetry supplies exactly the already-legible signals on which Narrative Amplification (§15) operates.
 
 > **High computational availability combined with low human discoverability creates conditions under which derivative circulation may outrun recognition of the originating work.**
 

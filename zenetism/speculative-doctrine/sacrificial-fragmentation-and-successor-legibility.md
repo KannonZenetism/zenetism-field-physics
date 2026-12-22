@@ -258,7 +258,7 @@ A knowledge-bearing originator may:
 * become known only through intermediaries;
 * or survive principally through derivative carriers.
 
-The recurring stories surrounding hidden masters, vanished initiates, inaccessible founders, and obscured esoteric authors may belong to an adjacent pattern.
+The recurring stories surrounding hidden masters, vanished initiates, inaccessible founders, and obscured esoteric authors may belong to a related pattern.
 
 Figures such as Christian Rosenkreuz and Fulcanelli become culturally legible partly through absence. The originating person recedes while texts, traditions, schools, fragments, claims of transmission, and successor interpretations proliferate.
 
@@ -363,7 +363,7 @@ The full entropic form can be stated as:
 4. **Redistribution** — fragments propagate across multiple persons, texts, institutions, symbols, or systems.
 5. **Origin-obscuration** — recognition of the relation between fragments and originating bearer weakens.
 6. **Successor concentration** — another bearer gathers public legibility, deference, or apparent synthetic coherence.
-7. **Substitution risk** — the successor becomes legible as origin precisely because the actual origin has become difficult for the receiving audience to identify.
+7. **Apparent origin substitution** — the successor becomes legible as origin precisely because the actual origin has become difficult for the receiving audience to identify.
 
 Its centropic counter-form is:
 
