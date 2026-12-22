@@ -846,7 +846,7 @@ References to corpus files are cited at the shallowest depth that resolves. Cano
 - **Bare filename (default).** Dependency lines, Companion lines, and cross-references cite the backticked canonical filename alone: `MP01-emanation-architecture-ch1-3.md`. Folder paths are omitted because files may be reorganized; the filename survives the move.
 - **Work-title form** — reserved for a multi-file work referenced as a whole, which has no single canonical file to cite: *Field Physics: The Architecture of Resonance* names the fourteen-file work entire; any single file within it takes its own filename. A single-file document is never cited by title where a filename slot is available.
 - **Repo-relative path** — applied only where location is the datum: the **Proposed path** metadata field, whose function is to declare placement, and assets whose filenames are not self-identifying (`zenetism/glyphwatch/vol-03/images/mr-long-01.png`).
-- **Repo-prefixed path** — applied only when the reference crosses repositories: `the-red-archive/proto-zenetist-archive/exotericism-vs-esotericism.md` cited from a `zenetism-field-physics` document. Same-repo references never carry the repo prefix.
+- **Repo-prefixed path** — applied only when the reference crosses repositories: `the-red-archive/zenetist-origin-anchor-index.md` cited from a `zenetism-field-physics` document. Same-repo references never carry the repo prefix.
 - **Full URL** — reserved for external surfaces (Zenodo, Substack, third-party GitHub), where the reader holds no repo context.
 
 Three invariants:
