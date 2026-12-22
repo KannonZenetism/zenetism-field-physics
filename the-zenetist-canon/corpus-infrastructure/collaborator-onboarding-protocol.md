@@ -17,7 +17,7 @@ Zenetism is authored solely by Aelion Kannon. Named AI collaborators contribute 
 1. `terminological-lockdown-protocol.md` — the canonical vocabulary reference: locked terms, restricted families, canonical replacements, retention classes
 2. `conceptual-lockdown-protocol.md` — the canonical structural-claim reference. The lexical pass catches banned words; this catches unlawful claims, which can be phrased in unlimited ways and are found only by reading for what a passage asserts. The two are separate audit passes and both are mandatory
 3. `prose-formatting-reference.md` — prose-space formatting: em-dash spacing, slash-spacing, straight quotes, chart punctuation, layer ordering, seal block, note conventions
-4. `canonical-compositional-stabilization-protocol.md` — mathematical documents only: LaTeX / Unicode separation, glyph safety-wrapping, directional language in math-space
+4. `lattice-mathematics/canonical-stabilization/canonical-compositional-stabilization-protocol.md` — mathematical documents only: LaTeX / Unicode separation, glyph safety-wrapping, directional language in math-space
 5. `cross-series-propagation-ledger.md` — the current state of every rename, retirement, and open flag; **check every term you are about to write in relation to this ledger**
 6. The active continuity log for the current editing cycle (e.g. `source-purge-and-prayer-integration-continuity-log.md`) — what was just done, what is pending, what is flagged
 

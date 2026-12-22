@@ -122,10 +122,10 @@ Indexed in `INDEX.md`; covered by `MPX-LOCKDOWN-GUIDE.md`. Thematic clusters:
 Root: `grand-unified-document.md` · `bifurcal-emanation-structure.md` / `-expanded.md` · `dimensional-lattice.md` / `.tex` · `zenetist-structural-decode.md` (early stratum) · `ATTRIBUTION-INDEX.md` · README. Subfolders: `axioms` (axiom-of-co-arising-inversion) · `canonical-stabilization` (prose guide) · `corpus-infrastructure` (onboarding protocol; this Atlas) · `emergent-social-physics` · `ethical-praxis` (veganism-ahimsa-and-the-tragedy-of-embodied-hunger) · `formal-decompilations` (26.22 Reflective Centropy) · `foundational-disciplines` · `glossary` (a-prefix-aionic-privative) · `glyphics` (symbol key) · `introductory-orientation` (bridge doc) · `notes` (origin-continuity-is-not-ownership) · `structural-decodes` (e.g. 05-world-tree-axis-mundi) · `symbolic-analysis` (continuity logs) · `system-attribution`
 
 ## Class 3 — Infrastructure
-- `terminological-lockdown-protocol.md` — vocabulary law (lexical audit pass)
-- `conceptual-lockdown-protocol.md` — structural-claim law (semantic audit pass): Zenon membership, bifurcal-root, arc-conversion, entropic-veto, origin-severance, boundary-relation, portal / traveler, PI / PB, layer-ordering, epistemic register
-- `prose-formatting-reference.md` — prose formatting law
-- `canonical-compositional-stabilization-protocol.md` — mathematical formatting law
+- `terminological-lockdown-protocol.md` — vocabulary standard (lexical audit pass)
+- `conceptual-lockdown-protocol.md` — structural-claim standard (semantic audit pass): Zenon membership, bifurcal-root, arc-conversion, entropic-veto, origin-severance, boundary-relation, portal / traveler, PI / PB, layer-ordering, epistemic register
+- `prose-formatting-reference.md` — prose formatting standard
+- `lattice-mathematics/canonical-stabilization/canonical-compositional-stabilization-protocol.md` — mathematical formatting standard
 - `cross-series-propagation-ledger.md` — rename / retirement / flag state across all series
 - `MPX-LOCKDOWN-GUIDE.md` — MPX-specific audit guide
 - `collaborator-onboarding-protocol.md` — entry document for collaborators

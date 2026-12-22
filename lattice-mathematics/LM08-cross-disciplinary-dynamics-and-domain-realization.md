@@ -1261,7 +1261,7 @@ The corpus references identify the named files and sections at repository snapsh
 
 [23] `terminological-lockdown-protocol.md`, current restrictions and Addendum I, including the deferred registered-name and cross-series questions.
 
-[24] `canonical-compositional-stabilization-protocol.md`, Mathematical / LaTeX Formatting Reference: prose / mathematics separation, glyph wrapping, layer / operator distinction, and set-builder notation.
+[24] `lattice-mathematics/canonical-stabilization/canonical-compositional-stabilization-protocol.md`, Mathematical / LaTeX Formatting Reference: prose / mathematics separation, glyph wrapping, layer / operator distinction, and set-builder notation.
 
 [25] `prose-formatting-reference.md`, metadata, register, heading, citation, punctuation, and internal-date conventions.
 
