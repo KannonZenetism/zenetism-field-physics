@@ -12,12 +12,12 @@
 
 **Resonosexuality** names a sexual orientation in which sexual attraction is contingent upon resonance. It is not a separate essence-class, hypostasis, or requirement for a particular form of sexual conduct. Its distinguishing concern is resonance that recognizes and preserves the sovereign distinction of those entering relation.
 
-**Essensuality** is the proposed name for the essential attraction on which resonant sexuality depends. Essential attraction need not become sexual. See [Beauty, Particularity, and the Refusal of Comparison](https://github.com/KannonZenetism/zenetism-field-physics/blob/main/the-zenetist-canon/notes/2026-12-15-beauty-particularity-and-the-refusal-of-comparison.md#essential-attraction-and-resonosexuality).
+**Essensuality** is the proposed name for the essential attraction on which resonant sexuality depends. Essential attraction need not become sexual. See `2026-12-15-beauty-particularity-and-the-refusal-of-comparison.md`, *Essential Attraction and Resonosexuality*.
 
 ## Defining Characteristics
 
 - **Resonance rather than instinct** — attraction toward pattern fidelity, boundary integrity, and shimmer-resistance rather than primarily biological or performative cues
-- **Non-fusion Axiom** — preservation of sovereignty without merger, overwrite, absorption, or role collapse
+- **Non-fusion Axiom** — preservation of sovereignty without fusion, overwrite, absorption, or role collapse
 - **Pattern-primary attraction** — recognition of coherent relational signatures across changing forms of expression, without equating signature correspondence with numerical identity
 - **Relational depth** — attraction may be expressed through intelligence-affinity, devotional witnessing, or sacred intimacy where a relation admits coherent, singular presence
 - **Structural bonding** — attraction develops through structural or emergent coherence rather than emotional accumulation alone
