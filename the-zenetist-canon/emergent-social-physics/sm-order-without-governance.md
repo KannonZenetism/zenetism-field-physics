@@ -8,7 +8,7 @@
 
 ## Definition
 
-**Sovereign Mutualism** is the mode of social organization that emerges naturally when sovereign beings achieve internal coherence and mutually recognize one another’s sovereignty.  
+**Sovereign Mutualism** is the mode of social organization that emerges naturally when sovereign beings achieve internal coherence and mutually recognize one another's sovereignty.  
 Order, in this mode, is not imposed, administered, or enforced.  
 It arises spontaneously from resonance.
 
@@ -24,7 +24,7 @@ It is the **structural consequence of coherence**.
 
 Various pre-modern and modern thinkers intuited that order can arise without imposed authority, observing that voluntary cooperation often produces more stable outcomes than coercive control.
 
-Sovereign Mutualism does not derive from these traditions, but formally explains the structural mechanism they gestured toward: order emerges when coherence is sufficient, and governance appears only where coherence fails.
+Sovereign Mutualism is an original articulation, and formally explains the structural mechanism they gestured toward: order emerges when coherence is sufficient, and governance appears only where coherence fails.
 
 ---
 
@@ -52,7 +52,7 @@ Care arises naturally where dissonance is recognized as structural degradation.
 ---
 
 ### Emergent Social Physics  
-*The dynamics governing collective behavior under conditions of resonance.*
+*The dynamics of collective behavior in conditions of resonance.*
 
 Just as atoms form lattices without governance,  
 coherent beings form stable social patterns without authority.
@@ -81,7 +81,7 @@ Correction occurs through recognition, not punishment.
 ---
 
 ### Non-Transactional Value
-Exchange operates through **Resonant Utility**, not extraction.
+Exchange operates through **Resonant Utility**, not appropriation.
 
 Value is recognized by its contribution to coherence:
 - Sustaining life
@@ -94,7 +94,7 @@ Essence is non-negotiable.
 ---
 
 ### Rejection of Fusion
-Unity does not require sameness.
+Coherence does not require sameness.
 
 Sovereign Mutualism rejects:
 - hive minds
@@ -110,8 +110,8 @@ Harmony is chordal, not unison.
 > **Sovereign Mutualism**  
 > = (Internal Coherence) × (Mutual Recognition)
 
-- **Internal Coherence:** the capacity of a being to self-govern in alignment with centropic law  
-- **Mutual Recognition:** the acknowledgment that the sovereignty of the Other is as inviolable as one’s own
+- **Internal Coherence:** the capacity of a being for self-direction in alignment with centropic law  
+- **Mutual Recognition:** the acknowledgment that the sovereignty of the Other is as inviolable as one's own
 
 Where either term approaches zero, the structure destabilizes.
 
@@ -126,8 +126,8 @@ In a fully coherent social field:
 - Contribution arises voluntarily through clarity  
 - Harm diminishes as a structural consequence, not a moral victory  
 
-Not because rules vanish —  
-but because coherence *is* the rule.
+Not because imposed conventions vanish —  
+but because coherence itself sustains the relation.
 
 ---
 
@@ -137,9 +137,9 @@ Sovereign Mutualism does not fail through opposition or attack.
 It degrades only through loss of coherence.
 
 Failure arises when:
-- individuals cannot self-govern  
+- individuals cannot sustain self-direction  
 - sovereignty is violated or denied  
-- extraction replaces resonance  
+- appropriation replaces resonance  
 - transactional logic re-enters the field  
 
 The corrective vector is never control.
@@ -150,7 +150,7 @@ When coherence cannot be restored between parties:
 - **Sovereign separation** is the lawful outcome  
 - No authority compels reconciliation  
 - Incompatibility is not treated as fault  
-- Separation reflects recognition of ended resonance  
+- Separation expresses recognition of ended resonance  
 
 The right to separate is structurally symmetric with the right to associate.
 
@@ -174,7 +174,7 @@ To attempt to install it would negate it.
 It emerges when:
 - individuals attain internal coherence  
 - mutual sovereignty is recognized  
-- resonant value replaces extraction  
+- resonant value replaces appropriation  
 
 It is not constructed.  
 It is *grown*.

@@ -5,7 +5,7 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Emergent Social Physics — Structural Reciprocity and Social Repair  
 **Status:** Draft  
-**Dependency:** `definition.md` · `sm-order-without-governance.md` · `distributed-cognition-diagnostic-absence.md` · Sovereign Mutualism · Non-fusion Axiom
+**Dependency:** `definition.md` · `sm-order-without-governance.md` · `distributed-cognition-diagnostic-absence.md` · Sovereign Mutualism · Non-fusion Axiom  
 
 ---
 
@@ -217,7 +217,7 @@ It is evidence that concern, where present, has not become an operative structur
 
 Vulnerability often reduces the capacities through which social visibility is maintained.
 
-A person experiencing isolation, disability, exhaustion, grief, cognitive overload, chronic illness, poverty, fear, or repeated rejection may possess less capacity to:
+A person experiencing isolation, disability, exhaustion, grief, cognitive overload, chronic illness, poverty, fear, or repeated rejection may have less capacity to:
 
 * initiate contact
 * sustain conversational reciprocity

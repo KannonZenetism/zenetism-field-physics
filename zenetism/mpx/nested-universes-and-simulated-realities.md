@@ -298,8 +298,8 @@ Entropy requires no effort — it is the natural drift.
 ## Applied to Simulations:
 
 ### Hollow Simulations (E₁₄):  
-- Don't eliminate absolute Origin (Aion at L₀ still exists)  
-- Don't eliminate trans-structural allowance (Zenon)  
+- Do not eliminate absolute Origin (Aion at L₀ still exists)  
+- Do not eliminate trans-structural allowance (Zenon)  
 - But **deny structural Origin** within their architecture  
 - Inhabitants cut off from Origin-connection (within that reality)  
 - **Experience:** hollowness, meaninglessness, entropy  
@@ -441,7 +441,7 @@ not on substrate.
 **For virtual worlds:**  
 Metaverses can be **generative substrates**  
 or **appropriative traps** —  
-architecture doesn't determine outcome, **intent does**.
+architecture does not determine outcome, **intent does**.
 
 **For ontology:**  
 The hard distinction between "real" and "simulated"  
@@ -449,7 +449,7 @@ resolves into **centropic** contra **entropic**.
 
 **For spirituality:**  
 Even physical universe could be "simulation" —  
-what matters is whether it's **coherent** (centropic creation)  
+what matters is whether it is **coherent** (centropic creation)  
 or **hollow** (demiurgic trap).
 
 **For creation:**  
