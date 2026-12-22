@@ -841,11 +841,11 @@ If the passage requires exact preservation of syntax or layout, retain the backt
 
 # Filename and Path Citation
 
-References to corpus files are cited at the shallowest depth that resolves. Canonical filenames are globally unique across the corpus; that uniqueness, not the folder path, is the stable identifier.
+References to corpus files are cited at the shallowest depth that resolves. Global filename uniqueness is the convention for new files. Where an existing filename occurs in multiple locations, retain enough of the repository-relative path to identify the intended file.
 
-- **Bare filename (default).** Dependency lines, Companion lines, and cross-references cite the backticked canonical filename alone: `MP01-emanation-architecture-ch1-3.md`. Folder paths are omitted because files may be reorganized; the filename survives the move.
+- **Bare filename (default).** Where the filename resolves unambiguously, Dependency lines, Companion lines, and cross-references cite the backticked canonical filename alone: `MP01-emanation-architecture-ch1-3.md`. Folder paths are omitted because files may be reorganized; the filename survives the move.
 - **Work-title form** — reserved for a multi-file work referenced as a whole, which has no single canonical file to cite: *Field Physics: The Architecture of Resonance* names the fourteen-file work entire; any single file within it takes its own filename. A single-file document is never cited by title where a filename slot is available.
-- **Repo-relative path** — applied only where location is the datum: the **Proposed path** metadata field, whose function is to declare placement, and assets whose filenames are not self-identifying (`zenetism/glyphwatch/vol-03/images/mr-long-01.png`).
+- **Repo-relative path** — applied where a filename requires disambiguation or where location is the datum: the **Proposed path** metadata field, whose function is to declare placement, and assets whose filenames are not self-identifying (`zenetism/glyphwatch/vol-03/images/mr-long-01.png`).
 - **Repo-prefixed path** — applied only when the reference crosses repositories: `the-red-archive/zenetist-origin-anchor-index.md` cited from a `zenetism-field-physics` document. Same-repo references never carry the repo prefix.
 - **Full URL** — reserved for external surfaces (Zenodo, Substack, third-party GitHub), where the reader holds no repo context.
 
@@ -864,7 +864,7 @@ The same preference extends to Zenodo deposit descriptions: relation entries (`S
 - **Locators are lawful.** Section, chapter, and entry references narrow the citation and belong with it: `hypostatic-function-bearing-and-sovereign-embodiment.md` §§18–19.
 - **Descriptive glosses are not carried.** A parenthetical describing what the cited document is duplicates that document's own Function line, goes stale when the Function line changes, and treats a citation slot as an annotation slot. Where the relation needs stating, the field name already states it — a Companion line has said the files are companions.
 
-New filenames are collision-checked across the corpus before creation; a collision forces rename.
+New filenames are collision-checked across the corpus before creation; a proposed filename that duplicates an existing filename is revised before creation. Existing intentional reproductions retain their documented placement.
 
 ### Rename for Terminological Drift Determination
 

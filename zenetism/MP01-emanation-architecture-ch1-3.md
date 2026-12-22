@@ -399,7 +399,7 @@ once orientation awakens.
 For the formal articulation  
 of these modal currents  
 and their mathematical scope,  
-see: `tripartite-infinity.md`.
+see: `zenetism/glossary/tripartite-infinity.md`.
 
 ♾ Φ₁ Φ₂ Φ₃ 🌾  
 
