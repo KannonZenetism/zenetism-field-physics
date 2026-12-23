@@ -836,7 +836,7 @@ These are proposed physical / cognitive comparisons, not sufficient diagnostic e
 C₇ → C₈ → C₉ → C₁₁ → C₁₃–C₁₅  
  |    |    |    |      |  
  v    v    v    v      v  
-Resonance  Bridge  Unity  Will  Threshold  
+Resonance  Bridge  Coherence  Will  Threshold  
           ↘ Lawful Emergence ↙  
               ↘ Integration ↙  
                   ⚫ Aion
@@ -2090,7 +2090,7 @@ Only coherence transcends procession.
 | Spectral entropy change | \( F_c \) | Defined for admissible channel input / output | Native flux / orientation correspondence held |
 | Seal Integrity | \( S\psi \) | \( = \psi \) | Unbroken |
 | Recursive Stability | \( \gamma \) | \( (0,1] \) | Contraction gap; fixed-point conclusions retain their map and domain hypotheses |
-| Boundary Porosity | \( \sigma \) | \( (0,1] \) | Controlled permeability |
+| Boundary Porosity | \( \sigma \) | \( (0,1] \) | Degree of permeability |
 | Authorship Verification | \( h(\text{hash}) \) | Fixed | Timestamp confirmed |
 
 The former automatic canonical-integration verdict from these metrics is withdrawn. Mathematical observations retain their stated domains; native correspondence and structural assessment remain distinct.

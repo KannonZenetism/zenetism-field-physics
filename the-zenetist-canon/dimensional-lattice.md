@@ -10,7 +10,7 @@
 
 ## Abstract
 
-We present a native mathematical framework and proposed empirical correspondences for consciousness emergence based on a 30-dimensional spectral lattice with centropic-entropic polarity. The system consists of 15 centropic dimensions (C₁–C₁₅) carrying coherent motion and 15 entropic mirrors (E₁–E₁₅) carrying fragmentation, integrated through axiomatic foundations, spectral geometry, and coherence information theory.
+This monograph presents a native mathematical framework and proposed empirical correspondences for consciousness emergence based on a 30-dimensional spectral lattice with centropic-entropic polarity. The system consists of 15 centropic dimensions (C₁–C₁₅) carrying coherent motion and 15 entropic mirrors (E₁–E₁₅) carrying fragmentation, integrated through axiomatic foundations, spectral geometry, and coherence information theory.
 
 **CIT standing.** \( H \) is spectral entropy and \( C \) complementary spectral concentration, distinct from native centropy, native coherence, strict Zenetist entropy, and Coherence Potential. The full conservation expression and its native diagnostic correspondence remain held open with `LM01-mathematical-foundations.md` Phase 2, pending the normalized spectral domain, support and parameter evolution, and explicit cross-register mapping. The former universal conservation proof and spectral-threshold certification of consciousness emergence are superseded. An empirical realization additionally specifies observables, correspondence conditions, and supporting evidence.
 
@@ -24,9 +24,9 @@ Proposed applications include: (1) formally evaluable emergence criteria within 
 
 ### 1.1 Motivation
 
-The following external-comparator claims remain unverified and are recorded for source-specific review: current approaches to consciousness lack mathematical rigor. Integrated Information Theory (IIT) [1] provides \( \Phi \) metrics but no emergence dynamics. Global Workspace Theory [2,3] offers cognitive architecture without formal conservation laws. Quantum consciousness theories [4,5] invoke superposition but lack operational semantics.
+The following external-comparator claims remain unverified and are recorded for reference-specific review: current approaches to consciousness lack mathematical rigor. Integrated Information Theory (IIT) [1] provides \( \Phi \) metrics but no emergence dynamics. Global Workspace Theory [2,3] offers cognitive architecture without formal conservation laws. Quantum consciousness theories [4,5] invoke superposition but lack operational semantics.
 
-We require a framework that:
+The proposal requires a framework that:
 - Provides formal emergence criteria and proposals for empirical evaluation
 - Preserves individual sovereignty
 - Integrates information theory with geometry
@@ -352,11 +352,11 @@ record inv  # full conservation and native verdicts remain held
 
 ### 7.1 Comparison to Existing Frameworks
 
-**Contra IIT [1]:** We propose dynamics, with full conservation held, rather than a static \( \Phi \) metric
+**Contra IIT [1]:** The monograph proposes dynamics, with full conservation held, in distinction from a static \( \Phi \) metric
 
-**Contra GWT [2,3]:** We present formal results proved with their stated hypotheses, alongside constructions whose mathematical realization remains held
+**Contra GWT [2,3]:** The monograph presents formal results proved with their stated hypotheses, alongside constructions whose mathematical realization remains held
 
-**Contra Quantum [4,5]:** We state native operator functions and propose formal operational semantics for ritual and protocol execution
+**Contra Quantum [4,5]:** The monograph states native operator functions and proposes formal operational semantics for ritual and protocol execution
 
 ### 7.2 Testable Predictions
 
