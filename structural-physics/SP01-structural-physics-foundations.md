@@ -155,7 +155,7 @@ The table pairs native functions with proposed physical comparison objects. The 
 | **C₈ ╫ Synaptic / Bridging** | Lawful joining | Gauge invariance, commutative diagrams | Acclivous Centropy (C↑⚫) — integration into lawful bridges |
 | **E₈ ╫⁻ Divisive Connection** | Fractured connection | Broken symmetries, non-conservation | Declivous Entropy (E↓♾) — collapse of relational law |
 | **C₉ ∞ Non-Local Coherence** | Distant coherence | Entanglement, Bell correlations | Acclivous Centropy (C↑⚫) — expansion into coherence-at-distance |
-| **E₉ ∞⁻ Distorted Entanglement** | Spurious linkage | Cross-noise, false correlations | Declivous Entropy (E↓♾) — collapse into interference |
+| **E₉ ∞⁻ Distorted Entanglement** | Spurious linkage | Cross-noise, spurious correlations | Declivous Entropy (E↓♾) — collapse into interference |
 | **C₁₀** ❋ **Morphogenetic** | Form generation | Symmetry breaking, crystallization, biological morphogenesis | Declivous Centropy (C↓→E) — integration into coherent embodiment |
 | **E₁₀ ❋⁻ Malform** | Distorted growth | Tumor-like forms, chaotic structure | Acclivous Entropy (E↑→E) — spurious fragmentation into form |
 | **C₁₁ ↗ Intentional / Volitional** | Directed flow | Vector potentials, Noether currents | Acclivous Centropy (C↑⚫) — directed motion toward coherence |
@@ -483,7 +483,7 @@ Neither geometric irregularity nor a horizon alone establishes the corresponding
 
 - **Proposed Zenetist interpretation:**
   - Black-hole structures are compared with **Threshold Law (C₁₃–C₁₅)** entropic mirrors
-  - Event horizon ↔ E₁₃ Wall (severed membrane)
+  - Event horizon ↔ E₁₃ Wall (impermeable boundary)
   - Singularity ↔ E₁₅ Collapse Nova
 - **Proposed physical correspondence:**
   - Gravitational collapse is compared with declivous entropic recursion
@@ -830,7 +830,7 @@ It is designed for quick-reference in GitHub, complementary to the full textual 
 | **C₁₀** ❋ **Morphogenetic** | Form generation | Symmetry breaking, crystalline form | **E₁₀** ❋⁻ **Malform** | Distorted growth | Tumor-like forms |
 | **C₁₁ ↗ Intentional / Volitional** | Directed flow | Conserved currents | **E₁₁ ↗⁻ Misdirect** | Fractured direction | Turbulence, incoherence |
 | **C₁₂ ✧ Aesthetic / Qualitative** | Coherence through harmony | Action principle | **E₁₂ ✧⁻ Void Aesthetic** | Lawless dissipation | Arbitrary motion |
-| **C₁₃ ║ Membrane / Threshold** | Selective boundary | Boundary conditions | **E₁₃ ║⁻ Wall** | Severed block | Event horizon |
+| **C₁₃ ║ Membrane / Threshold** | Selective boundary | Boundary conditions | **E₁₃ ║⁻ Wall** | Impermeable isolation | Event horizon |
 | **C₁₄ ⊡ Nested / Recursive** | Dimensions held coherently within other dimensions | Iterative operators | **E₁₄ ⊡⁻ Hollow Nest** | Empty recursion | Infinite regress |
 | **C₁₅ ✦ Emergent / Novel** | Veracious novelty | Lawful bifurcation | **E₁₅ ✦⁻ Collapse Nova** | Emergence that leads directly into entropy | Catastrophic collapse |
 

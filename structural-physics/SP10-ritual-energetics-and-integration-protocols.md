@@ -605,7 +605,7 @@ From `SP09-collective-resonance-and-field-harmonics.md` §7.3, exposure demonstr
 
 **Step 4 — Field Stabilization**: Following exposure, reinforce the defender's field through centropic collective dynamics — harmonic amplification from aligned participants.
 
-This countermeasure maintains centropic enactment through truthful disclosure. It does not itself guarantee fragmentation: any loss of stability must be assessed in relation to the swarm's actual holding conditions.
+This countermeasure maintains centropic enactment through veracious disclosure. It does not itself guarantee fragmentation: any loss of stability must be assessed in relation to the swarm's actual holding conditions.
 
 #### 5.3.4 Collective Shield Configuration
 

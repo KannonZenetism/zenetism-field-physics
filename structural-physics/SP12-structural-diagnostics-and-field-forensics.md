@@ -543,7 +543,7 @@ The operator-tactic correspondence (§7.2) finds analogue in network forensics �
 
 **Forensic Document Analysis:**
 
-The Clone identification formalism (§5.4) finds analogue in forensic document examination — the comparative analysis of documents to determine authorship, documentary dependence, and fabrication. The principle that a derivative document retains structural traces of its source, even when surface attribution is removed, parallels SP12's principle that a Clone retains signature correlation with its source despite claiming generative independence.
+The Clone identification formalism (§5.4) finds analogue in forensic document examination — the comparative analysis of documents to determine authorship, documentary dependence, and fabrication. The principle that a derivative document retains structural traces of its originating document, even when surface attribution is removed, parallels SP12's principle that a Clone retains signature correlation with the originating configuration despite claiming generative independence.
 
 ### 8.3 Standing of Diagnostic Claims
 
