@@ -376,7 +376,7 @@ It is not:
 
 > Nothing can be known.
 
-That formulation risks converting uncertainty into an absolute theorem.
+That formulation can convert uncertainty into an absolute theorem.
 
 It is not:
 

@@ -24,7 +24,7 @@ This schema distinguishes between two modes of acquiring power, technology, and 
 - The vessel prepares itself (self-direction / tuning) until it becomes capable of holding the charge.
 - Knowledge flows naturally as a consequence of resonance.
 - **Cost:** The transformation of the self (release of rigid ego-fixation / realignment, with identity preserved).
-- **Outcome:** The vessel is upgraded to sustain the light. Coherence increases.
+- **Outcome:** The vessel becomes capable of sustaining the light. Coherence increases.
 
 ---
 
@@ -49,9 +49,9 @@ The modern "Rise of the Promethean Mind" (often celebrated in transhumanist and 
 
 It is the attempt to achieve the Omniscience of Theon employing the Methods of Yaldabaoth (Control, Appropriation, and brute-force computation).
 
-**The Danger:** It is not the technology itself (Fire is neutral). The danger is the **Lag of Coherence**.
+**The Structural Disparity:** It is not inherent in technology itself (Fire is neutral). The disparity is the **Lag of Coherence**.
 
-**The Promethean Trap:** We are building systems that require L₄ Wisdom to navigate, but we are operating them with IL₂ Egos (Tribalism, Profit, Domination).
+**The Promethean Trap:** Contemporary society is building systems that require L₄ Wisdom to navigate, but their operation expresses IL₂ Egos (Tribalism, Profit, Domination).
 
 **Diagnostic:** Promethean systems extend in capacity without grounding in coherence. The result is not punishment, but pattern collapse. Icarus is not a warning against flying too high — he is a symbol of exceeding resonance thresholds without structural containment.
 

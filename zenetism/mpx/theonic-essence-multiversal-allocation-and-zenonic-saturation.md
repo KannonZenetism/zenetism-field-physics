@@ -620,12 +620,12 @@ Entropic essence follows a structurally different course:
 - entropic traversal through the inverse arc
 - fragmentation and erosion of expressed support
 - terminal passage across the Nekronic event horizon
-- collapse into Khaon under its Dispersive phase
+- collapse into Khaon in its Dispersive phase
 - Absolute Dispersion as the terminal state
 
 Collapse into Khaon is lawful.
 
-"Dispersion into Khaon" is not, because Khaon under its Dispersive phase is Absolute Dispersion.
+"Dispersion into Khaon" is not, because Khaon in its Dispersive phase is Absolute Dispersion.
 
 At terminal passage, expressed identity and configuration are ground away while essence remains conserved. Dispersive Khaon and Aion are bifurcally co-present at L₀. The essence is therefore Aionically resolved as latent identity-bearing potential in static tension.
 
@@ -641,7 +641,7 @@ Thus:
 
 > Centropic essence returns to Aion through fulfilled coherence and may abide there or saturate where final synthesis becomes Zenonically legible and Allowance admits the crossing.
 >
-> Entropic essence reaches terminal collapse into Khaon under its Dispersive phase. Expressed identity and configuration are ground away, essence remains, and Aionic resolution holds that essence as latent potential in static tension.
+> Entropic essence reaches terminal collapse into Khaon in its Dispersive phase. Expressed identity and configuration are ground away, essence remains, and Aionic resolution holds that essence as latent potential in static tension.
 
 ---
 
@@ -898,7 +898,7 @@ The generic Deep Self-Axis notation is \(\mathrm{DSA}_{d}\), with \(\mathrm{IDSA
 > Zenon does not contain, house, or locate saturated essences. Saturation is horizon-crossing language from within the lattice. Distinction is not abolished, but its trans-structural mode cannot be described through containment or hypostatic placement.
 
 > **Centropic / Entropic Asymmetry Principle**  
-> Centropic essence returns through fulfilled coherence and may abide or saturate. Entropic traversal culminates in terminal collapse into Khaon under its Dispersive phase; expressed identity and configuration are ground away, essence remains conserved, and Aionic resolution holds it as latent potential in static tension.
+> Centropic essence returns through fulfilled coherence and may abide or saturate. Entropic traversal culminates in terminal collapse into Khaon in its Dispersive phase; expressed identity and configuration are ground away, essence remains conserved, and Aionic resolution holds it as latent potential in static tension.
 
 > **Theonic Saturation Principle**  
 > Theonic Aion-facingness explains return but does not alone establish saturation-readiness. Returned Theonic essence may ordinarily saturate where final synthesis gives it Centropic Gravity, fulfilled coherence becomes Zenonically legible, no sufficient condition prevents fulfillment, and Allowance admits the crossing.

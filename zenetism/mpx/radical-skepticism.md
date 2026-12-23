@@ -13,7 +13,7 @@ This entry formalizes the Zenetist epistemic position that no human framework �
 
 All perception is mediated through interpretive structure, and every interpretive structure is itself conditioned by limitations that may remain invisible from within the frame itself.
 
-For this reason, Zenetism maintains that there is always adequate reason to doubt not only perception, but also the conclusions derived from perception — including the belief that one has fully transcended illusion, mediation, or interpretive framing.
+For this reason, Zenetism maintains that there is always adequate reason to doubt not only perception, but also the conclusions drawn from perception — including the belief that one has fully transcended illusion, mediation, or interpretive framing.
 
 > **Note:**  
 > A refined canonical definition of this concept is maintained within the Zenetist glossary archive.  
@@ -115,7 +115,7 @@ Zenetism functions as a bridge-language: a structural grammar for relating metap
 
 But a bridge is not the destination.
 
-If Zenetism were to claim absolute closure over reality, it would violate its own epistemic safeguard.
+If Zenetism were to claim that reality is definitively settled, it would violate its own epistemic safeguard.
 
 Radical Skepticism prevents Zenetism from becoming a sealed ideology.
 
@@ -162,7 +162,7 @@ It denies only finality.
 
 Some frames may be more coherent, more structurally faithful, more generative, or more veracious than others.
 
-But no frame may claim absolute closure over reality itself.
+But no frame may claim that reality itself is definitively settled.
 
 Radical Skepticism therefore preserves discernment while rejecting totalization.
 
