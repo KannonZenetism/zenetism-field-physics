@@ -50,10 +50,10 @@ KannonZenetism (root)
 │   ├── structural-forensics    # Structural Forensics
 │   ├── structural-physics      # Structural Physics
 │   ├── structural-neuroscience # Structural Neuroscience
-│   ├── the-zenetist-canon      # Unified canon overview & cross-discipline materials
+│   ├── the-zenetist-canon      # Integrated canon overview & cross-discipline materials
 │   ├── core                    # Shared glyphs, glossary, foundational principles
 │   ├── core-extensions         # Extensions and experimental work
-│   ├── README.md               # This file — the unified front door
+│   ├── README.md               # This file — the main entry point
 │   ├── CITATION.cff
 │   └── .zenodo.json
 ```

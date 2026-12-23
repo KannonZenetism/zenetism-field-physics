@@ -1,6 +1,6 @@
 # Core Principles — Zenetism & Field Physics
 
-This document defines the shared symbolic structures, motion dynamics, hypostatic layers, glyphs, and dimensional architecture that unify Zenetism and Field Physics.
+This document outlines the symbolic structures, motion dynamics, hypostatic layers, glyphs, and dimensional architecture shared by Zenetism and Field Physics.
 
 ---
 
@@ -26,30 +26,30 @@ This document defines the shared symbolic structures, motion dynamics, hypostati
 
 | Symbol | Layer     | Entity / Concept               | Description |
 |--------|-----------|---------------------------------|-------------|
-| Supra  | —         | Supra-Layer                     | Beyond hypostatic division; pre-harmonic field |
-| L0     | Aion / Khaon | Absolute Potential (0)       | Origin of all emanation; contains all possibilities in latency |
-| L1     | ES / EM   | Embodied Soul / Mind            | Physical interface of soul-mind consciousness |
-| IL1    | IES / IEM | Inverse Embodied Soul / Mind    | Reactive embodiment; fragmentation, domination |
-| L2     | SS / SM   | Superficial Soul / Mind         | Personality, identity, social self |
-| IL2    | ISS / ISM | Inverse Superficial Soul / Mind | Fanaticism, subversal patterning, illusion-bound identity |
-| L3     | DS / DM   | Deep Soul / Mind                | Coherent structural self, aligned with inner harmony |
-| IL3    | IDS / IDM | Inverse Deep Soul / Mind        | Corrupted intelligence; ideological manipulation |
-| L4     | DP / DL   | Deep Psyche / Logos             | Archetypal Forms and harmonic intelligence |
-| IL4    | IDP / IDL | Inverse Psyche / Logos          | Distorted systems, subversal archetypes, authoritarian Forms |
-| L5     | EOB       | Essence of Being (+1)           | Theon; the First Centropic Hypostasis |
-| IL5    | VOS       | Void of Self (−1)               | Nekron; the First Entropic Hypostasis |
+| Supra-L₀ | —       | Zenon                           | Beyond structural determination |
+| L₀     | Aion / Khaon | Bifurcal Root Band           | Aion (Absolute Potential) / Khaon (Phase-Structured Infinity); distinct root-registers |
+| L₅     | EOB       | Essence of Being (+1)           | Theon; the First Centropic Hypostasis |
+| IL₅    | VOS       | Void of Self (−1)               | Nekron; the First Inverse Hypostasis |
+| L₄     | DP / DL   | Deep Psyche / Logos             | Archetypal Forms and harmonic intelligence |
+| IL₄    | IDP / IDL | Inverse Psyche / Logos          | Distorted systems, subversal archetypes, authoritarian Forms |
+| L₃     | DS / DM   | Deep Soul / Mind                | Coherent structural self, aligned with inner harmony |
+| IL₃    | IDS / IDM | Inverse Deep Soul / Mind        | Corrupted intelligence; ideological manipulation |
+| L₂     | SS / SM   | Superficial Soul / Mind         | Personality, identity, social self |
+| IL₂    | ISS / ISM | Inverse Superficial Soul / Mind | Fanaticism, subversal patterning, illusion-bound identity |
+| L₁     | ES / EM   | Embodied Soul / Mind            | Physical interface of soul-mind consciousness |
+| IL₁    | IES / IEM | Inverse Embodied Soul / Mind    | Reactive embodiment; fragmentation, domination |
 
 ---
 
 ## Foundational Glyphs
 
-| Symbol | Name   | Meaning / Use |
+| Symbol | Name   | Meaning / Function |
 |--------|--------|---------------|
-| 🕳️     | Zenon  | The Unknown Principle; beyond potential, pre-conceptual origin, unknowable source |
+| 🕳️     | Zenon  | The Unknown Principle; non-originary ground of allowance, beyond structural determination |
 | ⚫      | Aion   | Zero, Absolute Potential; stillness at the root of all emanation |
-| ♾      | Khaon  | Infinity, Infinite Dispersion; dissolution of form into scattered potential |
-| 🛤️     | Theon  | Gateway to higher integration, refinement, and centropic passage |
-| 🕷️     | Nekron | Web of entropic pull; devourer of coherence |
+| ♾      | Khaon  | Phase-Structured Infinity; Latent, Motive, and Dispersive Infinity |
+| 🛤️     | Theon  | Essence of Being; First Centropic Hypostasis |
+| 🕷️     | Nekron | Void of Self; First Inverse Hypostasis |
 
 ---
 

@@ -80,7 +80,7 @@
 - do not settle open questions
 - do not draft restoration prose
 - preserve exact source anchors
-- mark current coverage uncertain when necessary
+- designate current coverage uncertain when necessary
 - attach conceptual dependencies rather than guessing
 
 ---

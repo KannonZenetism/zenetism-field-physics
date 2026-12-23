@@ -31,7 +31,7 @@ Zenetism does not assume that there are knowable, indisputable facts.
 
 Empiricism is not self-verifying. Sensory experience, language, memory, inference, model output, and institutional consensus all operate through conditions that cannot finally validate themselves.
 
-Restoration therefore does not rank empirical claims above metaphysical claims merely because they are called empirical.
+Restoration therefore distinguishes empirical and metaphysical claims without privileging empirical designation alone.
 
 It instead preserves distinctions among:
 
@@ -293,7 +293,7 @@ The Deep Self-Axis is the L₃ individuated being whose identity continuity may 
 
 The expression-loci are not copies and do not fuse.
 
-The L₃ DS / DM register is the only presently established domain where the fractal metaphor may remain useful.
+The L₃ DS / DM register is the only presently established domain where the fractal metaphor may remain appropriate.
 
 Outside that register, prefer:
 

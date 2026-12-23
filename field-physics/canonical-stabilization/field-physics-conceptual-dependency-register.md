@@ -10,7 +10,7 @@
 
 # Applicable Convention
 
-A `CDP-###` marker does not reject a recovery finding.
+A `CDP-###` identifier does not reject a recovery finding.
 
 It records that:
 
@@ -73,7 +73,7 @@ Example:
 
 For each serious candidate:
 
-1. identify all attached `CDP-###` markers
+1. identify all attached `CDP-###` identifiers
 2. supply only the relevant conceptual protocols
 3. compare developmental language with current canon
 4. obtain Aelion's determination

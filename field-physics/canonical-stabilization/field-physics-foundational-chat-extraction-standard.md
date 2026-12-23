@@ -126,7 +126,7 @@ Write:
 
 IDs remain permanent.
 
-A rejected, merged, or duplicate finding retains its ID and receives an updated status.
+A rejected, consolidated, or duplicate finding retains its ID and receives an updated status.
 
 ---
 
