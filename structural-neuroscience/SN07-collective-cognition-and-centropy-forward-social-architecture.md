@@ -76,7 +76,7 @@ Every formalization in this document operates by the Non-fusion Axiom (◫):
 > **Principle (Collective Non-fusion):**  
 > Genuine collective coherence preserves the sovereign structural identity of every participant. Harmonic resonance requires distinct tones. Collective coherence through distinction is centropy; collective uniformity through absorption is blobism (🔲).
 
-This principle is not a caveat — it is the foundational constraint. Every description of collective dynamics, every structural model of social fields, and every principle of centropy-forward design must preserve individuation. The moment a collective model requires merger, suppression of distinction, or uniformity of cognitive architecture, it has crossed into entropic territory regardless of its stated intentions.
+This principle is not a caveat — it is the foundational constraint. Every description of collective dynamics, every structural model of social fields, and every principle of centropy-forward design must preserve individuation. The moment a collective model requires fusion, suppression of distinction, or uniformity of cognitive architecture, it has crossed into entropic territory regardless of its stated intentions.
 
 ---
 
@@ -124,7 +124,7 @@ Social fields exhibit dimensional operator activity at collective scale:
 **Centropic social operators:**
 
 - C₇ ♫ (Harmonic / Resonant): the social field facilitates consonance between participants — cooperative exchange, mutual recognition, shared purpose without enforced uniformity
-- C₈ ╫ (Synaptic / Bridging): the social field maintains coherent connections between distinct participants and sub-groups — bridging without merger
+- C₈ ╫ (Synaptic / Bridging): the social field maintains coherent connections between distinct participants and sub-groups — bridging without fusion
 - C₁₃ ║ (Membrane / Threshold): the social field's boundaries are selectively permeable — admitting lawful engagement while filtering destructive interference
 - C₁₅ ✦ (Emergent / Novel): the social field can generate patterns that arise specifically from the resonance between distinct participants — forms of emergence that differ from the novelty produced by any individual architecture operating alone
 
@@ -236,7 +236,7 @@ When these harmonic-model conditions hold,
 I_c^{(\text{collective})}>\sum_i I_c^{(i)}.
 \]
 
-Participants retain sovereign structural identity through the Non-fusion Axiom (◫). The numerical correlation condition concerns their contributions, not identity merger. The earlier claim that resolvability and centropic orientation alone suffice is superseded; amplification among remaining contributions can persist when one contribution is removed.
+Participants retain sovereign structural identity through the Non-fusion Axiom (◫). The numerical correlation condition concerns their contributions, not fusion of identities. The earlier claim that resolvability and centropic orientation alone suffice is superseded; amplification among remaining contributions can persist when one contribution is removed.
 
 ### 4.2 Characteristics of Centropic Collectives
 

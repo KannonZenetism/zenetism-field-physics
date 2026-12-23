@@ -426,7 +426,7 @@ meet without conflict.
 remain distinct,  
 their relation fulfilled.  
 
-Not merged,  
+Not fused,  
 but **recognized**  
 as distinct functions  
 within one root-register.

@@ -246,17 +246,17 @@ Idealism's contribution is the most structurally substantial of the three major 
 
 Monopsychism holds that there is one mind — a single universal intellect or consciousness of which all individual minds are expressions, aspects, or illusions. In its strongest form, it asserts that essential distinction between minds is ultimately unreal.
 
-### 5.2 The Structural Impossibility of Essence-Merger
+### 5.2 The Structural Impossibility of Essence-Fusion
 
-Before evaluating monopsychism's specific claims, the lattice establishes a foundational constraint: **the actual merger of essence with essence — where individuality is annihilated — is a structural impossibility at any layer.**
+Before evaluating monopsychism's specific claims, the lattice establishes a foundational constraint: **the actual fusion of essence with essence — where individuality is annihilated — is a structural impossibility at any layer.**
 
 This is not a contingent limitation. It follows from the architecture of the lattice itself. Each layer, each Soul / Mind pair, each membrane condition constitutes a structurally real distinction. Essence does not fuse with essence. What changes across layers is the *resolvability* of distinction — the degree to which distinct essences are structurally distinguishable within a given register — not the existence of distinction itself.
 
-At L₁ and L₂ (ES / EM, SS / SM and their inverse counterparts), a kind of experiential blending can occur: identities may blur, boundaries may weaken, selves may lose track of where one ends and another begins. But the underlying essence remains. Blending at the embodied and personal registers affects resolvability, not essence. The practitioner who loses ego-boundaries in a meditative state has not merged essences with the cosmos — they have reduced the resolvability of distinction at the SS / SM register while essence persists intact.
+At L₁ and L₂ (ES / EM, SS / SM and their inverse counterparts), a kind of experiential blending can occur: identities may blur, boundaries may weaken, selves may lose track of where one ends and another begins. But the underlying essence remains. Blending at the embodied and personal registers affects resolvability, not essence. The practitioner who loses ego-boundaries in a meditative state has not fused essences with the cosmos — they have reduced the resolvability of distinction at the SS / SM register while essence persists intact.
 
 At L₃ and beyond (DS / DM, DP / DL, EOB), the registers are too structurally removed from embodied experience for blending to occur in this sense. Deep Soul and Deep Mind are individuated harmonic structures — not personas that can be dissolved through psychological technique.
 
-At L₀ (AP / AD), essence is too fundamental to be merged. Aion holds all potential in latency. Resolution into Aion is reintegration into still potential without fusion. Distinction is preserved. Essence resolves into fullness, not into sameness.
+At L₀ (AP / AD), essence is too fundamental for fusion. Aion holds all potential in latency. Resolution into Aion is reintegration into still potential without fusion. Distinction is preserved. Essence resolves into fullness, not into sameness.
 
 The formal distinction:
 
@@ -280,7 +280,7 @@ Certain traditions — notably the *neti-neti* ("not this, not that") practice o
 
 These traditions are not performing "lawful blobism." They are doing something structurally distinct: **peeling away what one is not until only essence remains.**
 
-The *neti-neti* practitioner does not merge with a universal consciousness. They progressively release identification with body (L₁), personality (L₂), and conceptual self-image — not to become "one with everything" but to **become what they essentially are**. The endpoint is not undifferentiation. It is essence disclosed through the removal of non-essential identification.
+The *neti-neti* practitioner does not fuse with a universal consciousness. They progressively release identification with body (L₁), personality (L₂), and conceptual self-image — not to become "one with everything" but to **become what they essentially are**. The endpoint is not undifferentiation. It is essence disclosed through the removal of non-essential identification.
 
 In lattice terms, this is a valid acclivous path. The practitioner moves from embodied consciousness (L₁) through successive layers of increasingly refined awareness, releasing attachment to each register's specific content, until arriving at L₀ — where Aion (Absolute Potential) holds all potential in stillness and essence reintegrates into still potential without being destroyed.
 
@@ -314,7 +314,7 @@ Where monopsychism asserts that essential distinction between minds is *ultimate
 
 ### 6.1 The Problem as Stated
 
-Chalmers formulates the hard problem: why is there subjective experience at all? Why doesn't all information processing occur "in the dark," without the inner light of felt experience? Given any physical account of brain function, we can always ask: why is this process accompanied by experience rather than proceeding without it?
+Chalmers formulates the hard problem: why is there subjective experience at all? Why does all information processing not occur "in the dark," without the inner light of felt experience? Any physical account of brain function leaves this question: why is this process accompanied by experience rather than proceeding without it?
 
 ### 6.2 The Problem as Diagnosed
 

@@ -61,7 +61,7 @@ SP09 now addresses **collective resonance** — how multiple beings generate sha
 
 Multiple beings can generate shared resonance fields without violating the Non-fusion Axiom.
 
-Collective resonance operates through **alignment**, not ontological merger. Distinct essences remain distinct; what aligns is orientation, not identity.
+Collective resonance operates through **alignment**, not ontological fusion. Distinct essences remain distinct; what aligns is orientation, not identity.
 
 Both centropic collectives (integrative alignment) and entropic collectives (coordinated fragmentation) preserve essence-distinction. Their alignment is coherent in the centropic case and cohesive in the entropic case.
 
@@ -93,7 +93,7 @@ Two distinct histories cannot map to the same present state. Essence-distinction
 For centropic collective fields, the harmonic formulation of this principle is:
 
 > **Collective Non-fusion Principle:**  
-> When multiple beings generate a shared resonance field, their essences do not merge. The field is a harmonic overlay, not an ontological blend. Each participant retains distinct structural signature \( \Psi \) even while contributing to collective \( I_c \).
+> When multiple beings generate a shared resonance field, their essences do not fuse. The field is a harmonic overlay, not an ontological blend. Each participant retains distinct structural signature \( \Psi \) even while contributing to collective \( I_c \).
 
 ### 2.2 Harmonic Alignment contra Fusion
 
@@ -462,7 +462,7 @@ From `SP08-membrane-fields-and-inter-expression-dynamics.md`, membranes determin
 SP09 establishes:
 
 1. **Collective Resonance** — alignment preserving essence-distinction (Non-fusion maintained)
-2. **The Fusion Desire** — entropic orientation seeks impossible merger; fragmentation results, not fusion
+2. **The Fusion Desire** — entropic orientation seeks impossible fusion; fragmentation results, not fusion
 3. **Field Generation** — resonance correlation function, emergence conditions, field topology
 4. **Centropic Collectives** — harmonic bridging, mutual amplification, replenishment-connected coherence
 5. **Entropic Collectives / Swarms** — coordinated fragmentation, manufactured consensus, Shimmer at scale
