@@ -66,7 +66,7 @@ Thus:
 \text{lawful possibility} + \text{no preventing condition} \Rightarrow \text{tendency toward expression}
 \]
 
-PSR governs lawful manifestation, not empirical confirmation of every possible world.
+PSR specifies the conditions of lawful manifestation, not empirical confirmation of every possible world.
 
 ### 3.2 Principle of Structured Manifestation
 
@@ -187,7 +187,7 @@ A configuration may be the most structurally elegant articulation of a principle
 
 The Tumbling Multiverse is such a case.
 
-It is the most structurally elegant expression of unbounded potential under PSR because it permits every lawful expression-ratio to appear within a broader field of manifestation.
+It is the most structurally elegant expression of unbounded potential per PSR because it permits every lawful expression-ratio to appear within a broader field of manifestation.
 
 Yet PSM preserves the possibility that manifestation may be constrained.
 

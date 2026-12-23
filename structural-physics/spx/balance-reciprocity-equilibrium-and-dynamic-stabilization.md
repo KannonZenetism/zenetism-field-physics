@@ -11,7 +11,7 @@
 
 This extension clarifies the different meanings of balance-language within Structural Physics.
 
-The term **balance** appears across the Structural Physics series in several distinct contexts. Without clarification, these uses may be mistaken for one another.
+The term **balance** appears across the Structural Physics series in several distinct contexts. Without clarification, these senses may be mistaken for one another.
 
 This entry distinguishes:
 
@@ -55,7 +55,7 @@ This is reciprocity, not fusion.
 
 **Expression-ratio balance** refers to the condition in which neither the Aionic Tree nor the Khaonic Tree prevails within an expression-domain.
 
-This is the sense used in expression-spectrum language.
+This is the sense expressed in expression-spectrum language.
 
 It names a ratio condition:
 

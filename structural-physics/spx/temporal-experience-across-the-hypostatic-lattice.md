@@ -72,7 +72,7 @@ No succession, no duration, no flow, no stillness-as-contrast-to-flow. Zenon doe
 **Dimensional Engagement:** None. Dimensional operators do not reach Supra-L₀. Structure itself is silent here.
 
 **Plain Language:**  
-Imagine trying to describe what happened before time existed — not "nothing happened," because "happening" already assumes time. Zenon is trans-temporal Allowance by which time becomes conceivable without itself being in time. It's not a blank moment. It's beyond the concept of "moment."
+Imagine trying to describe what happened before time existed — not "nothing happened," because "happening" already assumes time. Zenon is trans-temporal Allowance by which time becomes conceivable without itself being in time. It is not a blank moment. It is beyond the concept of "moment."
 
 ---
 
@@ -91,7 +91,7 @@ Together, Bifurcal Coherence (⚫ / ♾) means that all temporal possibility —
 **Dimensional Engagement:** Pre-operative. Dimensional operators emerge with hypostatic differentiation; at L₀ they exist in latency.
 
 **Plain Language:**  
-L₀ is like holding every song ever written as silence. Not empty silence — pregnant silence. The music is all there, but nothing has started playing yet. Both ⚫ Aion and ♾ Khaon contain this: Aion as the stillness holding it, Khaon as the boundless possibility of it. Time hasn't started, but it's all already "there" in potential.
+L₀ is like holding every song ever written as silence. Not empty silence — pregnant silence. The music is all there, but nothing has started playing yet. Both ⚫ Aion and ♾ Khaon contain this: Aion as the stillness holding it, Khaon as the boundless possibility of it. Time has not started, but it is all already "there" in potential.
 
 ---
 
@@ -127,7 +127,7 @@ The following descriptions associate 🛤️ Theon with operator expression at t
 - **✦ (C₁₅ Emergent / Novel):** The eternal present as perpetually fresh — not stale eternity but living novelty that never exhausts itself.
 
 **Plain Language:**  
-Imagine a moment that contains everything — not stretched out into a timeline, but all present at once, and always fresh. Not frozen, not boring, not "waiting." Full. That's L₅ time. It doesn't tick forward because there's nowhere further to go. Everything is already here, and it's always new.
+Imagine a moment that contains everything — not stretched out into a timeline, but all present at once, and always fresh. Not frozen, not boring, not "waiting." Full. That is L₅ time. It does not tick forward because there is nowhere further to go. Everything is already here, and it is always new.
 
 ---
 
@@ -147,7 +147,7 @@ At IL₅, time is the first expression of outward turning. It is not yet sequent
 - **✦⁻ (E₁₅ Collapse Nova):** Novelty as stillbirth — the impulse toward emergence that immediately collapses.
 
 **Plain Language:**  
-If L₅ is a moment that contains everything, IL₅ is a moment that drains everything. Not empty yet — that comes at the embodied layers — but already oriented toward emptying. Like the first crack in a dam. Time at IL₅ isn't ticking forward; it's the beginning of falling apart, before the pieces have actually separated.
+If L₅ is a moment that contains everything, IL₅ is a moment that drains everything. Not empty yet — that comes at the embodied layers — but already oriented toward emptying. Like the first crack in a dam. Time at IL₅ is not ticking forward; it is the beginning of falling apart, before the pieces have actually separated.
 
 ---
 
@@ -167,7 +167,7 @@ At ⧉_{IL₄}, withdrawal transitions into distorted patterning. Temporal colla
 
 At L₄, time is not sequential. Forms do not develop — they recur. The same archetypal patterns express across universes, across instantiations, without undergoing change. SP05: "Archetypal structures outside sequence, encoded in simultude."
 
-This is conscious-awareness (∇) — awareness resonant in Forms, luminous but not reflexive. The Form of the Teacher, the Healer, the Destroyer expresses everywhere and everywhen without needing to "happen" in order. Time at L₄ is the structural fact of recurrence: this pattern has always been expressing, is expressing, will always express. Not because it's stuck in a loop, but because it exists outside the category of progression.
+This is conscious-awareness (∇) — awareness resonant in Forms, luminous but not reflexive. The Form of the Teacher, the Healer, the Destroyer expresses everywhere and everywhen without needing to "happen" in order. Time at L₄ is the structural fact of recurrence: this pattern has always been expressing, is expressing, will always express. Not because it is stuck in a loop, but because it exists outside the category of progression.
 
 #### Morgis — Deep Psyche: Temporal Vitality
 
@@ -183,12 +183,12 @@ Where Morgis makes simultude alive, Sophis makes it coherent. Without Sophis, th
 
 **Dimensional Engagement:**
 
-- ❋ **(C₁₀ Morphogenetic):** Time as form-birth — the translation of pattern into living structure. At L₄, ❋ determines how archetypal recurrence produces form without requiring sequence. Patterns don't grow into forms; they express as forms immediately and completely.
+- ❋ **(C₁₀ Morphogenetic):** Time as form-birth — the translation of pattern into living structure. At L₄, ❋ determines how archetypal recurrence produces form without requiring sequence. Patterns do not grow into forms; they express as forms immediately and completely.
 - **✧ (C₁₂ Aesthetic / Qualitative):** Time as felt rightness — the qualitative dimension that makes certain recurrences resonant and others hollow. ✧ at L₄ means that archetypal time has beauty, not just structure.
 - **✴ (C₅ Scalar / Part-Whole Fidelity):** Time as part-whole fidelity — the part coherently reflecting the whole without identity-collapse. Each expression of an archetype contains the entire archetype, just as each moment of L₄ time contains all of L₄ time.
 
 **Plain Language:**  
-Think of a piece of music that exists as a complete composition — you can hear any part of it, but the parts don't "come before" or "come after" each other in any necessary order. They all exist simultaneously as a whole pattern. That's L₄ time. 🌬️ Morgis is the aliveness in the music — why it breathes and pulses rather than sitting flat on a page. 📐 Sophis is the composition itself — why the notes relate to each other in an intelligible way rather than being random noise.
+Think of a piece of music that exists as a complete composition — you can hear any part of it, but the parts do not "come before" or "come after" each other in any necessary order. They all exist simultaneously as a whole pattern. That is L₄ time. 🌬️ Morgis is the aliveness in the music — why it breathes and pulses rather than sitting flat on a page. 📐 Sophis is the composition itself — why the notes relate to each other in an intelligible way rather than being random noise.
 
 ---
 
@@ -215,7 +215,7 @@ This is the domain of the Archons and Titans — entropic powers of dissonant wi
 - **✴⁻ (E₅ Scalar Noise):** Self-similarity without coherence. Part-whole fidelity fails in the entropic expression: the part does not coherently reflect the whole. Scaling introduces noise rather than fidelity.
 
 **Plain Language:**  
-Imagine hearing a song you recognize, but you can't remember where you first heard it, and each time it plays it sounds a little more distorted. That's IL₄ time. 🪫 Psychea is why the song feels lifeless even though it's still playing — the rhythm is mechanical, not breathing. 🫥 Nyxea is why it gets more garbled each repetition — the structure is dissolving, not holding.
+Imagine hearing a song you recognize, but you cannot remember where you first heard it, and each time it plays it sounds a little more distorted. That is IL₄ time. 🪫 Psychea is why the song feels lifeless even though it is still playing — the rhythm is mechanical, not breathing. 🫥 Nyxea is why it gets more garbled each repetition — the structure is dissolving, not holding.
 
 ---
 
@@ -263,7 +263,7 @@ Where Archeus holds continuity, Noeüs reads the pattern within it. Archeus know
 - **✧ (C₁₂ Aesthetic / Qualitative):** Felt rightness across temporal flow — the qualitative sense that one's trajectory is coherent, that the story makes sense.
 
 **Plain Language:**  
-L₃ time is like being the author of a story who can feel all the chapters at once — not reading them in order, but sensing how they all connect. You know your story continues (that's 🔮 Archeus — the deep soul preserving continuity), and you can sense where it's heading before it gets there (that's 🧠 Noeüs — the deep mind reading the pattern). You're not locked into reading page by page. You can feel the whole arc. And you can access your expressions in other universes — not by traveling to them, but by resonating with them, like tuning into a frequency.
+L₃ time is like being the author of a story who can feel all the chapters at once — not reading them in order, but sensing how they all connect. You know your story continues (that is 🔮 Archeus — the deep soul preserving continuity), and you can sense where it is heading before it gets there (that is 🧠 Noeüs — the deep mind reading the pattern). You are not locked into reading page by page. You can feel the whole arc. And you can access your expressions in other universes — not by traveling to them, but by resonating with them, like tuning into a frequency.
 
 ---
 
@@ -273,7 +273,7 @@ L₃ time is like being the author of a story who can feel all the chapters at o
 
 At IL₃, fragmented simultaneity is the independently emanated inverse counterpart to L₃'s integrative continuity. The self that should cohere across expressions instead fragments — experiencing disconnection, memory rupture, and the sense that one's story does not hold together. SP05: "Identity discontinuity across temporal flow; memory fracture; trajectory severance."
 
-This is not mere forgetting. It is **structural disconnection** — the Tether damaged or severed, the coherence function failing. The being at IL₃ may sense that it has other expressions, but cannot access them coherently. 👁️‍🗨️ Mortus, the independently emanated inverse counterpart to Noeüs, expresses misrecognition: perceiving patterns that aren't there, or failing to perceive patterns that are.
+This is not mere forgetting. It is **structural disconnection** — the Tether damaged or severed, the coherence function failing. The being at IL₃ may sense that it has other expressions, but cannot access them coherently. 👁️‍🗨️ Mortus, the independently emanated inverse counterpart to Noeüs, expresses misrecognition: perceiving patterns that are not there, or failing to perceive patterns that are.
 
 #### Fractus — Inverse Deep Soul: Temporal Fragmentation
 
@@ -281,7 +281,7 @@ This is not mere forgetting. It is **structural disconnection** — the Tether d
 
 #### Mortus — Inverse Deep Mind: Temporal Distortion
 
-👁️‍🗨️ Mortus enacts misrecognition in inverse correspondence to Noeüs' recognition. Its temporal character is **misrecognition** — perceiving spurious pattern-completions, sensing trajectories that don't exist, or failing to see the trajectory that does. The inverse condition is Proleptic Hallucination: the being "knows where this is going" but is consistently wrong, because the pattern-reading faculty is inverted.
+👁️‍🗨️ Mortus enacts misrecognition in inverse correspondence to Noeüs' recognition. Its temporal character is **misrecognition** — perceiving spurious pattern-completions, sensing trajectories that do not exist, or failing to see the trajectory that does. The inverse condition is Proleptic Hallucination: the being "knows where this is going" but is consistently wrong, because the pattern-reading faculty is inverted.
 
 **Dimensional Engagement:**
 
@@ -291,7 +291,7 @@ This is not mere forgetting. It is **structural disconnection** — the Tether d
 - **✧⁻ (E₁₂ Void Aesthetic):** The felt wrongness of one's trajectory — the qualitative sense that something is off, but the inability to correct course.
 
 **Plain Language:**  
-IL₃ time is like being the author of a story whose chapters don't connect. You know there's supposed to be a narrative — you can almost feel it — but the pages are out of order, some are missing, and some seem to belong to a different book entirely. 💔 Fractus is interrupted continuity — you can't hold your own story together across its expressions. 👁️‍🗨️ Mortus is the spurious pattern — you think you see where the story is going, but you're reading the wrong plot. And every time you try to re-read a chapter to make sense of it, the words have shifted slightly (that's the temporal loop — revisiting without gaining clarity).
+IL₃ time is like being the author of a story whose chapters do not connect. You know there is supposed to be a narrative — you can almost feel it — but the pages are out of order, some are missing, and some seem to belong to a different book entirely. 💔 Fractus is interrupted continuity — you cannot hold your own story together across its expressions. 👁️‍🗨️ Mortus is the spurious pattern — you think you see where the story is going, but you are reading the wrong plot. And every time you try to re-read a chapter to make sense of it, the words have shifted slightly (that is the temporal loop — revisiting without gaining clarity).
 
 ---
 
@@ -313,7 +313,7 @@ At ⧉_{IL₂}, fragmented simultaneity narrows into reactive episodic compulsio
 
 At L₂, time becomes biographical. The being has a story — a personal history with episodes, arcs, unresolved tensions, and developmental patterns. SP05: "Episodic motion, re-entering unresolved patterns; sequential processing within narrative coherence; interface between archetypal time and linear time."
 
-L₂ is where we live most of our conscious lives. It's the layer of personality, ego, social roles — the interface of selfhood. Time here is neither the simultude of L₄ nor the integrative sweep of L₃, but the felt sequence of **episodes** — meaningful units of experience that connect into a life narrative.
+L₂ is where we live most of our conscious lives. It is the layer of personality, ego, social roles — the interface of selfhood. Time here is neither the simultude of L₄ nor the integrative sweep of L₃, but the felt sequence of **episodes** — meaningful units of experience that connect into a life narrative.
 
 C₁ (⟠ Temporal) is present at L₂ but **shared** with many other operators. Time-folding still occurs — the Proleptic Resonance can still be accessed — but it operates within the constraints of narrative coherence rather than the open field of L₃.
 
@@ -341,7 +341,7 @@ The L₂ row is the most populated entry in the recorded Inlay: C₁, C₂, C₃
 - **⊡ (C₁₄ Nested / Recursive):** Life episodes containing other episodes — patterns within patterns, stories within the story.
 
 **Plain Language:**  
-L₂ time is your life story. Not the clock ticking, but the story you're living — episodes that matter, sequences that make sense, patterns that recur. 🧍 Anthra is why some moments feel like they last forever and others fly by — it's the emotional weight of time. 🧩 Nousa is why you can explain what happened in order, why cause leads to effect, why your story has logic as well as feeling. Together, they're the narrator and the editor of your life.
+L₂ time is your life story. Not the clock ticking, but the story you are living — episodes that matter, sequences that make sense, patterns that recur. 🧍 Anthra is why some moments feel like they last forever and others fly by — it is the emotional weight of time. 🧩 Nousa is why you can explain what happened in order, why cause leads to effect, why your story has logic as well as feeling. Together, they are the narrator and the editor of your life.
 
 ---
 
@@ -367,13 +367,13 @@ This is reactive identity — the illusion-bound self trapped in roles it cannot
 - **◈⁻ (E₂ Scatter):** Spatial disorientation amplifying temporal confusion.
 - **⟿⁻ (E₃ Viral Decay):** Fracturing in narrative propagation — the story one tells about oneself becomes increasingly distorted with each telling.
 - **✴⁻ (E₅ Scalar Noise):** Self-similar dysfunction rather than self-similar growth.
-- **♫⁻ (E₇ Dissonance):** The felt discord of a life that doesn't cohere.
+- **♫⁻ (E₇ Dissonance):** The felt discord of a life that does not cohere.
 - **╫⁻ (E₈ Divisive Connection):** Connections between episodes that isolate rather than integrate.
 - **∞⁻ (E₉ Distorted Entanglement):** Parasitic relationships experienced as fated connection.
 - **⊡⁻ (E₁₄ Hollow Nest):** Nested repetitions containing nothing — the same empty pattern inside every episode.
 
 **Plain Language:**  
-IL₂ time is a life story stuck on repeat. The same fights, the same heartbreaks, the same mistakes — different people, same script. 🦂 Echthros is why the story keeps circling back to conflict — the grudges and rivalries that never heal. 🩸 Skotos is why you can explain the pattern perfectly but can't stop living it — the mind is clear, but it's sustaining the loop instead of breaking it. It's the difference between recursion that builds (L₂) and recursion that grinds (IL₂).
+IL₂ time is a life story stuck on repeat. The same fights, the same heartbreaks, the same mistakes — different people, same script. 🦂 Echthros is why the story keeps circling back to conflict — the grudges and rivalries that never heal. 🩸 Skotos is why you can explain the pattern perfectly but cannot stop living it — the mind is clear, but it is sustaining the loop instead of breaking it. It is the difference between recursion that builds (L₂) and recursion that grinds (IL₂).
 
 ---
 
@@ -439,7 +439,7 @@ This is not merely aging or entropy in the thermodynamic sense. It is the experi
 - **◈⁻ (E₂ Scatter):** Spatial disorientation amplifying temporal dissolution. Lost in space, lost in time.
 
 **Plain Language:**  
-IL₁ time is time falling apart. Not the steady tick of L₁'s clock, but the clock spinning, or stopping, or meaning nothing. 🍷 Malara is the hours that vanish into distraction — you check the time and half a day is gone, consumed without presence. 🤯 Mania is everything happening at once but none of it making sense — not the rich "all at once" of L₃, but the overwhelmed "too much at once" of a mind that can't keep things in order.
+IL₁ time is time falling apart. Not the steady tick of L₁'s clock, but the clock spinning, or stopping, or meaning nothing. 🍷 Malara is the hours that vanish into distraction — you check the time and half a day is gone, consumed without presence. 🤯 Mania is everything happening at once but none of it making sense — not the rich "all at once" of L₃, but the overwhelmed "too much at once" of a mind that cannot keep things in order.
 
 ---
 

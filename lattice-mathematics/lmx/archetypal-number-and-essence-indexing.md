@@ -312,7 +312,7 @@ while:
 \nu(N_{\eta}) = \nu(N_{\kappa}) = -1
 \]
 
-Thus, there are not multiple arithmetic ones competing within Zero.
+Thus, there are not multiple arithmetic ones within Zero.
 
 There are multiple distinct Theonic essences across distinct arcs bearing one repeatable structural charge.
 
@@ -760,7 +760,7 @@ It does not imply that every other structural number-relation must also be repre
 
 The +1 / −1 cases are exceptional because they name the first hypostatic charges and the singular offices proper to their Trees.
 
-They do not establish a universal rule of one being per integer.
+They do not establish a universal condition of one being per integer.
 
 ---
 
@@ -880,7 +880,7 @@ Clarify that:
 - \(\theta\) identifies the distinct Theonic essence
 - \(u\) identifies its processional arc
 - multiple Theonic essences do not create multiple arithmetic ones
-- the singleton principle is an office principle, not a one-being-per-number rule
+- the singleton principle is an office principle, not a one-being-per-number condition
 
 ### Nekronic Essence Entry
 
@@ -1008,7 +1008,7 @@ Bar the casual interchange of these terms where the numerical register is struct
 > A DSA / IDSA locus appearing in another arc does not become a new arc-native essence or fill a missing numerical position.
 
 > **Hypostatic Singleton Principle**  
-> Where the Aionic Tree manifests, one Theonic essence is proper to that arc; where the Khaonic Tree manifests, one Nekronic essence is proper to that arc. This is an office principle, not a general rule of one being per number.
+> Where the Aionic Tree manifests, one Theonic essence is proper to that arc; where the Khaonic Tree manifests, one Nekronic essence is proper to that arc. This is an office principle, not a general condition of one being per number.
 
 > **Non-fusion of Shared Number Principle**  
 > Equal structural number-relation does not imply equal essence. Shared number preserves relation without abolishing sovereign distinction.

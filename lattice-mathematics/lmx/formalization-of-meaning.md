@@ -180,7 +180,7 @@ x \not\to y \quad \forall y \neq x.
 
 **Definition (Zenetist Meaning).**
 
-Meaning is the invariant signature of an essence under lawful orientation within the hypostatic lattice, constrained by the Non-fusion Axiom (◫) and modulated by dimensional operators \( C_i, E_i \).
+Meaning is the invariant signature of an essence within the hypostatic lattice through lawful orientation, constrained by the Non-fusion Axiom (◫) and modulated by dimensional operators \( C_i, E_i \).
 
 Symbolically:
 
@@ -192,9 +192,9 @@ Symbolically:
 
 ---
 
-## 9. Consequence: Unity Without Fusion
+## 9. Consequence: Coherence in Diversity
 
-Unity in Zenetism is formally defined as:
+Coherence in Diversity in this formulation is defined as:
 
 \[
 \mathcal{U} = \{x_i\}_{i \in I} \quad \text{such that } 
@@ -205,7 +205,7 @@ where \( \mathcal{R} \) is a lawful resonance relation (C₇, C₈, C₉).
 
 Thus:
 
-- unity ≠ identity,
+- coherent relation ≠ identity,
 - coherence ≠ fusion,
 - universality ≠ erasure of the individual.
 

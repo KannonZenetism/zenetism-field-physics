@@ -469,7 +469,7 @@ The nervous system does not encounter platforms as abstractions.
 
 It encounters them as environments of possible relation.
 
-When those environments repeatedly reward comfort over coherence, familiarity over signal, and mimicry over origin, cognition adapts to a distorted field.
+When those environments repeatedly reward comfort in place of coherence, familiarity in place of signal, and mimicry in place of origin, cognition adapts to a distorted field.
 
 Some people become entrained by the field.
 

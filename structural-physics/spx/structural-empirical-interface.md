@@ -94,11 +94,11 @@ The structural principle remains available to metaphysical interpretation.
 
 Neither should collapse into the other.
 
-### Empirical Adjacency Is Not Provenance
+### Empirical Correspondence Is Not Provenance
 
-Empirical adjacency is not provenance.
+Empirical correspondence is not provenance.
 
-When Structural Physics is read beside empirical disciplines, that correspondence does not establish derivation from those disciplines, from their contemporary researchers, or from any adjacent school of thought.
+When Structural Physics is read beside empirical disciplines, that correspondence does not establish derivation from those disciplines, from their contemporary researchers, or from any other school of thought.
 
 Systems theory, information theory, thermodynamics, morphogenesis, cognitive science, network analysis, and philosophy of physics may provide comparison-domains, but they do not function as origin-domains unless a specific historical origin relation is independently established.
 

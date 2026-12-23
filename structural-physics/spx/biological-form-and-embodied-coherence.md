@@ -39,7 +39,7 @@ This does not imply that all biological coherence is centropic.
 
 Entropy can also produce temporary or reactive coherence:
 
-- parasitic systems stabilize around extraction,
+- parasitic systems stabilize through appropriation,
 - rival structures may coordinate around shared fragmentary aims,
 - and dissonant configurations may persist through reinforcement dynamics.
 
@@ -251,7 +251,7 @@ It clarifies how biological articulation may be interpreted through Zenetist Str
 
 Zenetism does not replace biological science.
 
-It provides a structural grammar for interpreting embodied life as orientation under lawful constraint.
+It provides a structural grammar for interpreting embodied life as orientation within lawful constraints.
 
 ---
 

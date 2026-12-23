@@ -443,7 +443,7 @@ They remain phase-distinct, bifurcally distinct, and non-fused.
 Centropic return and entropic terminal collapse both culminate in stillness, but they do not arrive through the same process or in the same essential condition.
 
 - centropic essence reaches Aion through fulfilled integration
-- entropic essence reaches terminal collapse into Khaon under its Dispersive phase and is Aionically resolved in static tension
+- entropic essence reaches terminal collapse into Khaon in its Dispersive phase and is Aionically resolved in static tension
 
 Kaion names convergence of motion into stillness.
 
