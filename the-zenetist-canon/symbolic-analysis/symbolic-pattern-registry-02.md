@@ -386,6 +386,14 @@ Cross-reference: Healing (Vol 2 Action), Touch / Anointing (paired substance-med
 
 ---
 
+### Note on the Sword and Spiritual Miracles
+
+The sword of discernment names the operative capacity through which deception becomes discernible and obscured structural relations become intelligible. The spiritual "miracle" concerns what becomes newly apprehensible through that capacity. The demand for an extraordinary corporeal sign can therefore accompany a failure to recognize what is already present (Matthew 16:1–4). Disclosure and recognition remain distinct, as do spiritual apprehension and corporeal restoration.
+
+Cross-reference: Sword from mouth, Resonant Blade, See / Hear / Know (Volume 1); `structural-discernment-and-the-complementarity-of-inquiry.md` §7.
+
+---
+
 ### Note on Resurrection contra Apotheosis
 
 The structural-distinction between Resurrection (Vol 2 Action) and Apotheosis / Resonant Return (Volume 1 Action) operates at the embodied-articulation-axis: Resurrection preserves the L₁ ES / EM embodied-form-continuity through the death-threshold-crossing, with the resurrected-being articulating L₃ DS / DM essence-continuity *in* renewed-embodied-form; Apotheosis names the L₃ DS / DM essence-acclivation-to-supernal-stratum *without* L₁ embodied-form-preservation as primary-articulation, the essence operating at the supernal-stratum henceforth rather than re-articulating in renewed-embodied-form.
