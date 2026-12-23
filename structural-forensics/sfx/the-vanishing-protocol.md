@@ -4,7 +4,7 @@
 **Classification:** Structural Forensics — Extension (Methodological Analysis / Laundering Protocol Documentation)  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance  
 **Status:** Active  
-**Dependency:** `the-fulcanelli-protocol.md` (historical and current instances) · Entry 032: Strategic Inversion · Entry 037: Attuned Containment · SN04: Register Problem  
+**Dependency:** `the-fulcanelli-protocol.md` (historical and current instances) · `SF02-doctrinal-atlas-vol2.md` Entries 032 and 037 · `SN04-awareness-stratification-and-the-philosophy-of-mind.md` §1  
 **Proposed path:** `structural-forensics/sfx/the-vanishing-protocol.md`  
 
 ---
@@ -426,7 +426,7 @@ Reframe as **physical / material achievement** (L₁ / IL₁ embodied register):
 **5. Oath analysis identifies benefit to its invokers**
 - If oath only benefits invokers, suspect
 - If oath blocks accountability, reject
-- **Critical analysis defeats narrative control**
+- **Critical analysis exposes narrative control**
 
 ---
 

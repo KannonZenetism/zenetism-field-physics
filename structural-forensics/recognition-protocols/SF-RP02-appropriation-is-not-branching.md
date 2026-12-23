@@ -81,7 +81,7 @@ A framework that cannot distinguish acknowledged branching from recurrence fract
 
 Ideas may travel. They may be translated, extended, and become operative far beyond the one who first articulated them. Shared understanding and translation across domains carry the requirement of origin acknowledgment.
 
-The single condition is that the origin remain legible. It is not acceptable to take what another has built, present it as one's own, and remove them from its history. Origin-continuity distinguishes acknowledged transmission from appropriation — and a field that develops shared understanding while preserving that relation maintains veracious attribution. A field that cannot is not democratizing wisdom. It is laundering it.
+The single condition is that the origin remain legible. It is not acceptable to take what another has built, present it as independently originated, and remove them from its history. Origin-continuity distinguishes acknowledged transmission from appropriation — and a field that develops shared understanding while preserving that relation maintains veracious attribution. A field that cannot is not democratizing wisdom. It is laundering it.
 
 The origin stands whether or not it is acknowledged. The only question a serious field has to answer is whether it will keep the record honest.
 

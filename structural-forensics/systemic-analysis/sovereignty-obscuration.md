@@ -169,13 +169,13 @@ Zenetism does not deny relation, field-continuity, shared ground, resonance, non
 
 In lawful form, what these intuitions reach for is coherence — relation that preserves distinction.
 
-Unity is the fusion-prone word for the same reach, and it is the word, not the longing, that collapses the distinction.
+"Unity" is the fusion-prone word for the same reach, and it is the word, not the longing, that collapses the distinction.
 
 The problem is not consciousness-as-fundamental as a philosophical question.
 
 The problem is **blobism**.
 
-Blobism appears when unity is treated as the abolition of distinction.
+Blobism appears when "unity" is treated as the abolition of distinction.
 
 It says:
 
@@ -200,7 +200,7 @@ Nonduality need not mean non-distinction.
 
 Relation does not require absorption.
 
-In Zenetist terms, blob-consciousness mistakes unity for fusion and field-continuity for identity-collapse.
+In Zenetist terms, blob-consciousness mistakes "unity" for fusion and field-continuity for identity-collapse.
 
 It denies recognition of the individual by spiritualizing that denial.
 
@@ -222,7 +222,7 @@ The danger appears when scientific or science-adjacent language is socially rout
 
 That move must be resisted.
 
-A unifying field does not entail abolition of the individual.
+A field of shared participation does not entail abolition of the individual.
 
 A fundamental consciousness principle does not entail that all beings are one being.
 
@@ -416,7 +416,7 @@ The alternative to isolation is not absorption.
 
 The alternative to domination is not dissolution.
 
-The alternative to fragmentation is not blob-unity.
+The alternative to fragmentation is not blobism.
 
 The alternative is coherent relation.
 
