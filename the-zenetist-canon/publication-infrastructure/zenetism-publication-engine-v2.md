@@ -18,7 +18,7 @@ The Zenetism Publication Engine coordinates publication between:
 - the public Zenetism Site — discovery and navigation layer
 - later outward-facing surfaces where separately approved
 
-The engine exists to reduce repetitive publication labor while preserving architect-held determination over:
+The engine exists to reduce repetitive publication labor while preserving architect-held determination concerning:
 
 - doctrine
 - canonical wording
@@ -132,7 +132,7 @@ Do not place referral-bearing forms such as `?utm_source=chatgpt.com` into Zenod
 
 ## 4.4 Architect
 
-The architect retains final determination over:
+The architect retains final determination concerning:
 
 - whether a GitHub difference warrants publication
 - whether a new Zenodo version should be created
@@ -531,7 +531,7 @@ If intent is unclear, hold for architect determination.
 
 # 21. Approved Manifest
 
-Every production action must derive from one explicit record manifest.
+Every production action must follow one explicit record manifest.
 
 The implementation may store manifests as YAML, JSON, or another structured format.
 
@@ -692,7 +692,7 @@ Sandbox is required when:
 - a new file type or rendering pattern is introduced
 - the architect requests Sandbox verification
 
-After the Codex implementation has been validated relative to the reference cycle, routine records using an already validated schema may skip Sandbox only with architect approval.
+After the Codex implementation has been validated relative to the reference cycle, routine records with an already validated schema may skip Sandbox only with architect approval.
 
 Sandbox never substitutes for production version-family verification.
 
