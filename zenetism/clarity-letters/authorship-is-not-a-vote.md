@@ -1,5 +1,5 @@
 # Rejection of Field-Based Attribution  
-_Classification: Structural Authority Clarifier_
+_Classification: Structural Authorship Clarifier_
 
 ## Statement
 

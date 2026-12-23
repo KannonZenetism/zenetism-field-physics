@@ -246,7 +246,7 @@ The following syllables, glyphs, and directional notation preserve the explorato
 - Basic glyphs assigned
 
 ### **Phase 2: Grammar** (Deferred indefinitely)
-- Combination rules for longer sequences
+- Combination conventions for longer sequences
 - Directional modifiers for nuance
 - Emphasis patterns for intensity
 - Negation / transformation operators

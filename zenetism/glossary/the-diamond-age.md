@@ -74,10 +74,10 @@ Zenetist Codex, 2025
 
 ---
 
-## Addendum: Diagnostic Markers of the Diamond Age Transition
+## Addendum: Diagnostic Indicators of the Diamond Age Transition
 
 The Diamond Age is not a utopian promise — it is a structural inevitability for those who endure the pressure lawfully.  
-The following markers help distinguish genuine Diamond emergence from Glass imitation.
+The following indicators help distinguish genuine Diamond emergence from Glass imitation.
 
 **Glyphic Anchor:** ❖ — Synthesis Lattice  
 (Diamond as the lattice crystallized under pressure; hardness without brittleness.)
