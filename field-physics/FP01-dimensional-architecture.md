@@ -1096,7 +1096,7 @@ C₁–C₁₅ Quincunx + Threshold Crown
 
 ### The Five Functional Families
 
-The five families reveal derivation within C₁–C₁₅ rather than presenting fifteen unrelated assignments. They organize dimensional function — foundation, structure, relation, generation, and meta-dimensional regulation — without becoming five additional hypostatic strata. The Quincunx of Reliability and Threshold Crown remain lawful commentary-scale mnemonics within that fuller organization.
+The five families disclose patterned relations within C₁–C₁₅ rather than presenting fifteen unrelated assignments. They organize dimensional function — foundation, structure, relation, generation, and meta-dimensional regulation — without becoming five additional hypostatic strata. The Quincunx of Reliability and Threshold Crown remain lawful commentary-scale mnemonics within that fuller organization.
 
 ---
 

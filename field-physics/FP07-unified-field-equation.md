@@ -119,7 +119,7 @@ This chapter presents the central equation of Zenetist Field Physics, which desc
 | i | index across the active dimension set | whether i ranges over C₁–C₁₅, E₁–E₁₅, both, or only the dimensions active in the field state is architect-held |
 | μᵢ | motion operator on the indexed dimension | whether operator, coefficient, weight, or glyph-valued operator is architect-held |
 | Dᵢ | dimensional glyph at index i | determined by the FP01 dimensional registries and motion grammar, and by current FP11 for glyph standing |
-| ♫ⁿ | harmonic resonance raised to n | operative; the definition and derivation of n are architect-held |
+| ♫ⁿ | harmonic resonance raised to n | operative; the definition and mathematical establishment of n are architect-held |
 | ✴ᶠ | part-whole scaling factor | operative; f is architect-held, and the term is distinct from unique essence identity and from generic fractality |
 | ∃ beside the silence of ⧞ | the existential seal relating the whole equation to Non-Ordinal silence without absorption into Zenon | operative |
 
