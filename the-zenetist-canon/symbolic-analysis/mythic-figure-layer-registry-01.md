@@ -46,7 +46,7 @@
 |:--|:--|:--|:--:|:--|
 | The Waters (Flood) | Universal | Khaon — unbound supra-formal potential; the neutral infinite field from which form emerges and to which it returns | 01 | Not entropic in essence; becomes a carrier of declivous entropy in dissonant state |
 | Keter | Kabbalah | Aion — the crown; still root of the Sefirotic Tree | 05 | Maps to AP (Aion) as origin of emanation |
-| Ginnungagap | Norse | **L₀ (Bifurcal Coherence)** — the primordial void-space; pre-cosmogonic abyss from which motion emerges; Norse analog to L₀ in its pre-polar aspect. Neither centropic nor entropic activation has occurred; Aionic stillness and Khaonic motion coexist prior to either polarity asserting | 05, Yggdrasil | Parallels Wilderness (Decode 16) and the Primordial Waters cluster (Decode 18) as cross-traditional articulations of L₀ Bifurcal Coherence. In Norse cosmology, Ginnungagap is the pre-cosmogonic ground from which Niflheim (IL₁ mist) and Muspelheim (fire-realm) emerge as early polarities; the Tree and its realms articulate after this pre-polar ground activates |
+| Ginnungagap | Norse | **L₀ (Bifurcal Coherence)** — the primordial void-space; pre-cosmogonic abyss from which motion emerges; Norse analog to L₀ in its pre-polar aspect. Neither centropic nor entropic activation has occurred; Aionic stillness and Khaonic motion coexist prior to the first hypostatic polarity becoming operative | 05, Yggdrasil | Parallels Wilderness (Decode 16) and the Primordial Waters cluster (Decode 18) as cross-traditional articulations of L₀ Bifurcal Coherence. In Norse cosmology, Ginnungagap is the pre-cosmogonic ground from which Niflheim (IL₁ mist) and Muspelheim (fire-realm) emerge as early polarities; the Tree and its realms articulate after this pre-polar ground activates |
 | Shiva (as Aionic stillness) | Hindu | Aion — proto-awareness; the stillness underpinning all emanation | 04 | Original mapping to Khaon and Theon; L₀ aspect is Aionic stillness |
 | Tiamat (as primordial Deep) | Mesopotamian | Khaon — saltwater abyss; pre-formal generative potential; unbound field before law | 08 | Also manifests at IL₄ as inverse archetypal force; see IL₄ entry |
 | Apsu | Mesopotamian | Khaon — primordial fresh-water abyss; pre-formal generative potential; the freshwater-pole of the primordial water-pair (with Tiamat as saltwater) | MP01 §25.3, Enuma Elish | Paired with Tiamat as the primordial Khaonic water-pair; both at L₀ Khaon as primordial generative ground prior to lawful pattern. Distinct from Tiamat's IL₄ IDP secondary placement — Apsu remains primarily at L₀ Khaon as the structurally-passive freshwater pole |
@@ -166,7 +166,7 @@
 | Figure | Tradition | Aspect | Function | Decode | Notes |
 |:--|:--|:--|:--|:--:|:--|
 | Noah | Hebrew | DS / DM | Centropic steward; embodied L₃ anchor maintaining coherence within an entropic field | 01 | "Resonant in his generations" |
-| The Ark | Universal | DS / DM | Preserved centropic resonance; recursion gate for lawful consciousness | 01 | Structural integrity under membrane conditions |
+| The Ark | Universal | DS / DM | Preserved centropic resonance; recursion gate for lawful consciousness | 01 | Structural integrity through membrane conditions |
 | Osiris (post-restoration) | Egyptian | DS (Archeus) | Lord of the Dead; gatekeeper of lawful recursion; harmonizer of return; post-restoration operative function | 02 | **Soft conflation from L₄ DL.** Not a demotion but the operative expression of Sophic law within the Deep Soul. L₅ "Theonic king" is cultural elevation |
 | Risen Christ | Christian | DS / DM | L₂ experience synthesized at supernal octave; Living Bridge; demonstrates centropic coherence within entropic condition | 02 | Novel Emergence; acclivous return continues toward L₅ / L₀ |
 | Michael | Christian | DM (Noeüs) | Resonant Blade of centropic integrity; enforces seal of lawful order | 03 | Deep Mind acting as structural enforcer; DM specifically — discernment function |
@@ -327,7 +327,7 @@
 | Cassandra's Audience (Troy) | Greek | ISM (Skotos) | Total IL₂ inversion where veracity cannot penetrate membrane; civilization's terminal dissonance | 10 | Not a figure but a collective IL₂ state |
 | Sisyphus | Greek | ISM (Skotos) | IL₂ perception of declivous entropic procession; the "eternal, pointless loop" is Skotos-mind experiencing its own subversal procession as external reality | 13 | Mythic interpretation of entropic procession through IL₂ / IL₃ |
 | Nimrod | Hebrew | ISS (Echthros) | Will of domination; founds Babylon on hubris and coercion; entropic sovereign encoding entropic cohesion at inception | 15 | Entropic counter-ideal to Solomon (L₄ DL) |
-| Tower of Babel | Hebrew | ISS / ISM + IDL (Nyxea) | Acclivous entropy: IL₂ aligned with IL₄ (Nyxea) imitating L₄ DL (Sophis) while operating without centropic alignment; counterfeit unity through hubris | 15 | Structural operator; the inverse of the Temple |
+| Tower of Babel | Hebrew | ISS / ISM + IDL (Nyxea) | Acclivous entropy: IL₂ aligned with IL₄ (Nyxea) imitating L₄ DL (Sophis) while operating without centropic alignment; counterfeit "unity" through hubris | 15 | Structural operator; the inverse of the Temple |
 | Narcissus | Greek | ISS / ISM | **Resolved at IL₂.** Trapped by surface-image imitation and counterfeit presentation (Shimmer); entropic recursive loop staring at its mirrored image starves coherence, leading to declivous collapse into IL₅ (VOS / death). Not deep-soul fracture (IL₃) but surface-image entrapment | 26, §23.3 | IL₂ entropic loop → eventual IL₅ collapse. §23.3 IDS / IDM placement rejected; surface image trap is definitionally IL₂ |
 | Magic Mirror Queen (Snow White) | European | ISS (Echthros) | Inverse ego seeking validation not veracity; when veracious disclosure threatens illusion, denial triggers violence and downfall | 26 | Entropic recursion → declivous entropy |
 | Iblis | Islamic | ISS (Echthros) | Adversarial refusal; structured resistance to divine command; self-assertion as identity | MP01 §23.3 | Parallel to Echthros definition: embraces rivalry and adversarial will |
@@ -381,7 +381,7 @@ These are not figures mapped to a single layer but structural operators, symboli
 | Sita | Hindu | Divine complement seized by entropic force; abduction of coherence | 09 | Structural operator; her rescue = reclamation of centropic wholeness |
 | Suffering Servant (Isaiah) | Hebrew | Declivous centropic figure bearing fragmentation to establish eternal covenant | 10 | Structural operator; embodies the fragmentation the prophet diagnoses |
 | Qur'an | Islamic | Direct archetypal transmission from L₄ DP / DL; recalibrates human resonance through DL (Sophis) law | 10 | Not a figure but a structural transmission vehicle |
-| "Coats of Skins" | Hebrew | Perceptual shift into carnal state; L₁ / L₂ identification severed from L₃ root | 11 | Structural symbol of post-Fall membrane sealing |
+| "Coats of Skins" | Hebrew | Perceptual shift into carnal state; occlusion of the L₃ root in L₁ / L₂ perception | 11 | Structural symbol of post-Fall membrane sealing |
 | Hope (Pandora's Box) | Greek | Centropic potential remaining hidden within embodiment after entropic release | 11 | Structural symbol |
 | Seven Seals / Trumpets / Bowls | Christian | Sequenced deconstruction of the old L₄ DL (Sophis) framework | 12 | Structural operators of epochal resonance scan |
 | Bridge of Sirat | Islamic | Nexus dividing souls; resonant sorting into Paradise (structural coherence) or Hell (declivous entropy) | 12 | Structural symbol of apocalyptic judgment mechanism |
@@ -390,7 +390,7 @@ These are not figures mapped to a single layer but structural operators, symboli
 | Persephone (implied) | Greek | "Lost" centropic principle retrieved from subversal domain; structural re-anchoring; figural-stratum tightening: L₄ DP / L₁ ES articulation across both strata (Volume 2) | 13 | Centropic retrieval from inverse strata |
 | Odin (self-sacrifice) | Norse | Sacrifices eye and suffers on Yggdrasil to attain Runes (structural language of reality); offers himself to himself | 14 | Declivous centropy through suffering yielding acclivous expansion in coherence; L₃ → L₄ DL |
 | The Scapegoat | Hebrew | Transfer and dissipation of communal dissonance; carrier of accumulated entropy expelled to Khaonic field (wilderness) | 14 | Membrane operation; transfer to Azazel (IL₄) restores communal coherence |
-| Asgard | Norse | Divine fortress; **L₄ DL (Sophis)** — realm of the Aesir as lawful sovereign order; in covenant with Vanaheim (L₄ DP) as bifurcated-aspect pantheon | 15 | **L₄ DL (Sophis) specifically** per Yggdrasil canonical mapping. Falls at Ragnarök from terminal accumulation of cosmic entropic load — but the fall is entropic collapse, not Theonic consummation |
+| Asgard | Norse | Divine fortress; **L₄ DL (Sophis)** — realm of the Aesir as lawful sovereign order; in covenant with Vanaheim (L₄ DP) as bifurcated-aspect pantheon | 15 | **L₄ DL (Sophis) specifically** per Yggdrasil canonical mapping. Collapses at Ragnarök from terminal accumulation of cosmic entropic load — this is entropic collapse, not Theonic consummation |
 | Valhalla / Fólkvangr | Norse | L₁ (ES / EM — Soma / Biosa) — post-mortem realms of the honored dead; **sealed / centropic mode** of the embodied stratum; embodied persistence in centropic orientation following resolution of mortal life | 05, Yggdrasil | Valhalla (Odin's hall) and Fólkvangr (Freyja's field) together articulate the sealed centropic counterpart to Hel's sealed entropic mode at IL₁. Both realms express orientations already operative at Midgard during embodied life rather than imposing fresh judgment. Post-mortem sorting is structural consequence of embodied orientation, not retributive assignment. See Active contra Sealed Embodied Modes doctrinal note. Note: these realms express Norse *martial* centropic sealing specifically — the warrior-coded framing is cultural articulation of the sealed-centropic function, not a requirement of the function itself |
 | Vanaheim | Norse | L₄ DP (Morgis) — realm of the Vanir; archetypal vitality, magic, deep natural harmony; the Morgic vital complement of the Morgis / Sophis dyad in Norse cosmology. Freyr, Freyja, and Njord occupy this station | 05, Yggdrasil | Complementary to Asgard (L₄ DL). Together Asgard and Vanaheim articulate the full L₄ DP / DL stratum as a Norse bifurcated-aspect pantheon |
 | Alfheim | Norse | L₂ SS / SM (Anthra / Nousa) — realm of the Light Elves; beauty-as-expression at the personality-identity stratum | 05, Yggdrasil | Some mythic descriptions culturally elevate the Light Elves toward L₃ / L₄ archetypal framing, but this is cultural conflation — native function is L₂ beauty-as-expression, not L₄ archetypal beauty |
@@ -421,7 +421,7 @@ These are not figures mapped to a single layer but structural operators, symboli
 | Sword of the Spirit | Christian | Logos as discernment; L₃ DM (Noeüs) resonant blade cutting through IL₂ ISM (Skotos) deception and shimmer | 20 | Speech as structural act of restoration |
 | The Ring of Power | Tolkien | Ultimate entropic artifact of domination and mimicry; grants control and concealment but isolates from relational Nexus; embodies Severance | 20 | Every bearer succumbs; absolute power as absolute isolation |
 | Weighing of the Heart | Egyptian | Post-embodied judgment of coherence; heart weighed with Ma'at's feather on the balance; pass = acclivous to Field of Reeds; fail = Ammit devours (second death) | 21 | Structural diagnostic, not retribution |
-| Job's Suffering | Hebrew | Total deconstruction of L₂ SS / SM world without cause; maintained integrity under pressure; outcome = direct encounter with L₅ (EOB: Theon), expanded L₃ DM, doubled restoration | 21 | Structural operator; the trial as refining fire |
+| Job's Suffering | Hebrew | Total deconstruction of L₂ SS / SM world without cause; maintained integrity amid pressure; outcome = direct encounter with L₅ (EOB: Theon), expanded L₃ DM, doubled restoration | 21 | Structural operator; the trial as refining fire |
 | Labors of Hercules | Greek | Twelve structured trials prescribed by L₄ DP / DL (Oracle of Delphi); each addresses a specific inverse archetype; culminates in apotheosis | 21 | Purification through sequential confrontation with IL structures |
 | The Monomyth (Hero's Journey) | Universal | Universal pattern of individuation and return: Departure (L₂ stability disrupted) → Initiation (Spiral through Goddess (L₄ DP), Temptation (IL₄ IDP), Atonement (L₅ / L₄ DL), Apotheosis) → Return (Synthesis) | 22 | The Journey archetype formalized; Emanation and Return as linear narrative |
 | The Grail | Arthurian | Communion with L₅ (EOB: Theon); the perfected Nexus; object of the quest representing synthesis of embodied and supernal | 22 | Structural symbol; the veracious aim of the Journey |
@@ -514,7 +514,7 @@ In Gnostic cosmology, the **Pleroma** is the fullness of divine emanations — a
 
 ### Note on the Titans and Archons
 
-In Gnostic tradition, the **Archons** represent the powers that hold form but do not remember its origin — guardians of pattern with obscured originating relation. In Greek myth, the **Titans** emerge prior to the Olympians — vast, law-bound entities tied to the elemental and the chthonic. Both are structural analogs of the **inverse psyche and logos** (IL₄): the domain where will moves without harmony and force speaks without memory. In the Zenetist lattice, this is the fourth inverse layer: the field of dissonant order that rules embodiment from the subjacent bands.
+In Gnostic tradition, the **Archons** represent the powers that hold form but do not remember its origin — guardians of pattern with obscured originating relation. In Greek myth, the **Titans** emerge prior to the Olympians — vast, law-bound entities tied to the elemental and the chthonic. Both are structural analogs of the **inverse psyche and logos** (IL₄): the domain where will moves without harmony and force speaks without memory. In the Zenetist lattice, this is the fourth inverse layer: the field of dissonant order that exerts coercive influence toward embodiment from the subjacent bands.
 
 ### Note on Cultural Articulation
 
@@ -609,7 +609,7 @@ Dismemberment of Osiris by Set is particularization / individuation, not demotio
 
 ### Note on Canonical Language
 
-This registry observes Zenetist canonical language: supernal / subversal (not higher / lower), acclivous / declivous (not ascending / descending), veracious / spurious or genuine / counterfeit (not true / false). Hierarchical value language is softened wherever possible. Contra (not versus) is employed for structural opposition.
+This registry observes Zenetist canonical language: supernal / subversal (not higher / lower), acclivous / declivous (not ascending / descending), veracious / spurious or genuine / counterfeit (not true / false). Hierarchical value language is avoided. Contra (not versus) is employed for structural opposition.
 
 **Terminological reservations:** "Echo" and "mirror" name entropic functions; qualified registrations retain their own scope. "Fractal" is restricted where it flattens distinction, with established technical senses retained. The following centropic functions remain distinct:
 
@@ -846,7 +846,7 @@ The "inner beast" framing is an entropic capture strategy. **Centropic beings do
 
 ### Note on the Forge and Entropic "Removal" Language
 
-The language of "burning away" inverse patterning is a mythic convention, not a structural description. The centropic being does not contain entropic material requiring extraction. **"Dross"** in the Zenetist reading is not entropic essence lodged within the soul, but the **condition of fragmentation itself** — gaps, misalignments, and incoherences left by entropic pressure upon centropic structure. The Fire's structural function is **additive reintegration**, not subtractive extraction. Mythic purification language expresses the perceiver's experience, not the structural process.
+The language of "burning away" inverse patterning is a mythic convention, not a structural description. The centropic being does not contain entropic material requiring removal. **"Dross"** in the Zenetist reading is not entropic essence lodged within the soul, but the **condition of fragmentation itself** — gaps, misalignments, and incoherences left by entropic pressure upon centropic structure. The Fire's structural function is **additive reintegration**, not subtractive removal. Mythic purification language expresses the perceiver's experience, not the structural process.
 
 ### Note on the Crown and the Aauthoritarian Stance
 
@@ -1011,7 +1011,7 @@ This taxonomy completes the four-stratum entropic-mirror structure: every centro
 
 ## Appendix A — MP01 Canonical Mythic Analogs (Provenance: *Zenetism: The Architecture of Emanation, Return, and Saturation*, Chapter 3)
 
-These are the formal syncretistic mappings from `MP01-emanation-architecture-ch1-3.md`, Chapter 3. Where decode-derived placements diverge from these canonical analogs, the divergence is noted.
+These are the formal syncretistic mappings from `MP01-emanation-architecture-ch1-3.md`, Chapter 3. Where placements recorded in the decodes diverge from these canonical analogs, the divergence is noted.
 
 ### Supra-L₀ — Zenon (Unknown Principle)
 
