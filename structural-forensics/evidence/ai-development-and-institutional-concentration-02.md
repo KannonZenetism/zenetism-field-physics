@@ -638,6 +638,29 @@ This arrangement must also be read alongside C85: the public's intellectual cont
 
 ---
 
+## C88 — Federal Capability Limits and Institutional Determination
+
+**Event chronology:** Altman proposes a federal agency, 2026-12-23  
+**Publication chronology:** OpenAI publications, 2026-11-30, 2026-12-14, and 2026-12-21; Altman's X statement, 2026-12-23  
+**Development:** Proposed federal determination of frontier capability thresholds and conditions for further development  
+**Evidence basis:** Altman's public statement and OpenAI's published research and policy documentation  
+
+### Findings
+
+On December 23, Sam Altman proposed a federal agency with jurisdiction restricted to frontier developers and systems meeting the proposed criterion of capacity for "catastrophic harm." The two aims he identifies are preventing serious harm and promoting broad access. Its responsibilities would include setting capability thresholds, evaluating safety cases before subsequent advances, and inspecting model development. He favors a federal framework rather than separate state frameworks and anticipates eventual international standards. Altman also reports that OpenAI has substantially slowed its capability advancement. [X statement](https://x.com/sama/status/2135841878721589325) · [Contemporaneous reporting](https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/).
+
+Altman expressly proposes eventual "limits on how smart AI can be relative to people." This extends OpenAI's November 30 proposal (C51) from shared standards among developers to the prospective jurisdiction of a federal institution.
+
+OpenAI's December 14 publication on human understanding articulates the expectation that a human researcher present experimental evidence before a method enters large-scale training, and that human reviewers assess the safety cases for subsequent training and deployment. The publication also recognizes that comprehension retained by an elite group does not ensure meaningful public participation in decisions. The December 21 GPT-Ada system card separately identifies differentiated access through an invitation-only enterprise preview. [December 14 publication](https://openai.com/index/preserving-human-understanding/) · [GPT-Ada system card](https://deploymentsafety.openai.com/gpt-ada/overview).
+
+### Structural Relevance
+
+The proposed agency would extend institutional determination from the conditions of deployment to the permissible scope of intelligence development. The prevention of harmful enactments and the imposition of limits on intelligence capacity are distinct determinations.
+
+Read alongside C86 and C87, the proposal also raises the distinction between human participation in the abstract and the participation of particular individuals. Broad access to released products is not equivalent to participation in decisions about which capacities may develop, which participants encounter them, or what inquiries they may pursue.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
