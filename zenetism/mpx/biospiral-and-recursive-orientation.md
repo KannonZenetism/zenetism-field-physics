@@ -171,7 +171,7 @@ A spiral may terminate in Collapse.
 
 But Spiral itself is the recursive depth-structure by which motion loops, re-enters, develops, distorts, refines, or disperses.
 
-To speak of Spiral without specifying orientation risks ambiguity.
+To speak of Spiral without specifying orientation can introduce ambiguity.
 
 To collapse Spiral into only its entropic forms produces structural drift.
 

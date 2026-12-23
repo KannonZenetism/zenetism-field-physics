@@ -137,7 +137,7 @@ This preserves the six-fold architecture while permitting cautious engagement wi
 
 The purpose is not to construct a predictive celestial system.
 
-The purpose is to clarify how celestial order may be read structurally without collapsing into fatalism, mechanism, or fusion-risk cosmology.
+The purpose is to clarify how celestial order may be read structurally without collapsing into fatalism, mechanism, or a cosmology that conflates distinct beings.
 
 ---
 

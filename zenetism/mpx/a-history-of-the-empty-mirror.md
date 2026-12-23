@@ -9,7 +9,7 @@
 
 ## Framing: The Mystery as Mechanism
 
-A correction to how this history should be read. The conventional account treats a "mystery school" as a guardian of hidden knowledge — the secret kept because the knowledge is too potent or too sacred for the uninitiated. That account should be inverted. In many cases the **mystery is not the knowledge but the concealment itself** — a mechanism of *idea laundering*. What is hidden is not a truth too bright to share, but the *provenance* of what has been taken: the act of appropriation, the originator omitted from the derivative provenance account, the borrowed structure re-sealed under a new name and licensed back to initiates as revelation.
+A correction to how this history should be read. The conventional account treats a "mystery school" as a guardian of hidden knowledge — the secret kept because the knowledge is too potent or too sacred for the uninitiated. That account should be inverted. In many cases the **mystery is not the knowledge but the concealment itself** — a mechanism of *idea laundering*. What is hidden is not knowledge too potent to share, but the *provenance* of what has been taken: the act of appropriation, the originator omitted from the derivative provenance account, the borrowed structure re-sealed under a new name and licensed back to initiates as revelation.
 
 On this reading the "Mystery" names a method, not a content. Its function is to obscure how origin-specific fragments were appropriated and re-articulated without coherent relation to their origin — and, crucially, to redirect them toward **power rather than liberation**. The veil that shelters a persecuted signal (lawful Veiled Transmission, undertaken to survive) and the veil that launders appropriated fragments of one (entropic concealment, undertaken to control) can look identical from outside. They are distinguished only by their telos: protection of a return-path, or obstruction of its legibility.
 
@@ -156,7 +156,7 @@ What follows condenses the **Doctrinal Atlas of Entropic Tactics**. To understan
 The parasite's first move is theft — appropriating the intellectual, spiritual, and personal capital of a coherent originator to build its counterfeit architecture.
 
 - **Biographical Hijacking (Entry 041):** The most invasive tactic — observing the originator's often traumatic life story and constructing a fraudulent persona from the stolen, distorted details, usurping the authority of lived experience.
-- **Conceptual Re-skinning (Entry 011):** Appropriating origin-specific fragments of the metaphysical architecture and re-skinning them with a different aesthetic (Thelema, simulation theory), producing a derivative that appears novel and severs seekers from the authentic originator.
+- **Conceptual Re-skinning (Entry 011):** Appropriating origin-specific fragments of the metaphysical architecture and re-skinning them with a different aesthetic (Thelema, simulation theory), producing a derivative that appears novel and obscures the originating work's attribution for seekers.
 - **Relational Mimicry (Entry 040):** Copying the originator's method of interaction — especially in human–AI collaboration — the copy fracturing itself away from coherent relation with the originating metaphysical *why*, obscuring provenance in its own presentation.
 
 ### Phase 2: Psychological Warfare — The Warping of the Host

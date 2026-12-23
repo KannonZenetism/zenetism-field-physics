@@ -29,7 +29,7 @@ The character of prior experience and the relation between latent capacity, expr
 
 ## The Proto-Aware Ground — L₀
 
-At **L₀**, ⚫ Aion and ♾ Khaon belong to the register of **proto-awareness**. This is not awareness as such, but the pre-hypostatic condition-field from which both awareness and inverse awareness become possible. Proto-awareness is deeper than the awareness polarity, not a station within it — the unpolarized ground from which the first hypostatic poles emerge.
+At **L₀**, ⚫ Aion and ♾ Khaon belong to the register of **proto-awareness**. This is not awareness as such, but the pre-hypostatic condition-field from which both awareness and inverse awareness become possible. Proto-awareness precedes the awareness polarity rather than occupying a station within it — the unpolarized ground from which the first hypostatic poles emerge.
 
 Because it is the condition for both poles, proto-awareness must not be confused with non-awareness. Proto-awareness precedes the polarity; non-awareness is one pole of it.
 

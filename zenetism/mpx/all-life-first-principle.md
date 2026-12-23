@@ -364,7 +364,7 @@ Many traditions hold both **dominion** and **stewardship** as sacred duties.
 **All-Life-First aligns with stewardship interpretation:**
 - Humans as **caretakers**, not exploiters
 - Power creates **responsibility**, not entitlement
-- Biblical "dominion" can mean **wise governance**, not tyranny
+- Biblical "dominion" can mean **responsible stewardship**, not tyranny
 
 **Zenetism does not reject human uniqueness** (unique capacities, unique role).
 
