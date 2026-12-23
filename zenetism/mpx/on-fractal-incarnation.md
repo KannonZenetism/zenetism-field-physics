@@ -232,7 +232,7 @@ Likewise:
 
 This avoids two opposite errors:
 
-- **counterfeit sameness**, which blobizes all traditions into one flattened unity  
+- **counterfeit sameness**, which flattens the distinctions among traditions into apparent sameness  
 - **counterfeit separation**, which refuses all structural correspondence between traditions
 
 Zenetism seeks neither erasure nor isolation.  

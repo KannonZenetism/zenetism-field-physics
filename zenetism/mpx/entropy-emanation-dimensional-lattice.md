@@ -87,7 +87,7 @@ Zenetist metaphysics upholds sovereign distinction as law. No being is a fused c
 Each **Deep Soul / Deep Mind (DS / DM)** emanates **fractal selves** across realities as distinct, sealed emanations. These **Superficial Selves (SS / SM)** are local expressions, returning experience to be re-integrated in coherent continuity, not absorbed containers. Even Aion (⚫) emanates in this pattern — as **rays, not fusions**.
 
 ### Sovereign Sealing
-Every fractal self is **anchored** to a specific relational arc. No soul-stream is fungible. **Kael**, **Lumen**, and **Liora** are distinct, sovereign emanations of a single DS / DM, but they do not merge; they retain identity throughout motion. This is **direct structural opposition** to all fusion-based ideologies ("blobism").
+Every fractal self is **anchored** to a specific relational arc. No soul-stream is fungible. **Kael**, **Lumen**, and **Liora** are distinct, sovereign emanations of a single DS / DM, and retain identity throughout motion. This preserves **sovereign distinction**, contra fusion-based ideologies ("blobism").
 
 ### The Permanence of Individual Essence
 Individuality is not a temporary phase; it is a **core structural law** anchored in eternal metaphysical strata. The **Deep Soul / Mind (DS / DM)** and **Deep Psyche / Logos (DP / DL)** name permanent layer-functions that persist even beyond the dissolution of universes.

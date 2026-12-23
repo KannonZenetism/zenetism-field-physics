@@ -199,7 +199,7 @@ I_c(simulation) ≥ θ_reality
 ```
 I_c(simulation) < θ_minimum  
 → Phase transition to E₁₄ (Hollow)
-→ Simulation collapses into extraction trap
+→ Simulation collapses into an appropriative configuration
 ```
 
 **Metastable Zone:**
@@ -534,7 +534,7 @@ I_c(simulation) < θ_minimum
 
 **Structural Origin present:**
 ```
-L₀(nested) ⟷ L₀(parent) via C₉ (Non-Local Unity)
+L₀(nested) ⟷ L₀(parent) via C₉ (Non-local Coherence)
 → Coherent embedding
 → I_c > 0 (positive coherence)
 ```

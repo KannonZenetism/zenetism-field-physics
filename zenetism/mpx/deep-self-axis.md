@@ -106,9 +106,9 @@ Is it outside all of them?
 
 If it is in one universe, that universe's L₃ expression seems to become the original instance, while other expressions become secondary. This violates sovereign distinction.
 
-If it is in every universe in the same way, it risks becoming spatially omnipresent or blobbed across loci. This violates Non-fusion.
+If it is in every universe in the same way, that framing could imply spatial omnipresence or fusion across loci. This violates Non-fusion.
 
-If it is in none of them, it risks becoming merely abstract — a possibility or signature rather than a real individuated being.
+If it is in none of them, that framing could reduce it to an abstraction — a possibility or signature rather than a real individuated being.
 
 The answer requires a sharper distinction.
 

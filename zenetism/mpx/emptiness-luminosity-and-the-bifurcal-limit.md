@@ -94,7 +94,7 @@ It has a Khaonic aspect because it speaks of expressive presence, spontaneous ma
 
 It also has a Theonic aspect because it speaks of awareness, wisdom, clarity, and awakened knowing. These belong not to Zenon but to the awareness register. 🛤️ Theon is awareness as such, the Essence of Being at L₅, while ⚫ Aion and ♾ Khaon belong to the proto-awareness register at L₀. Zenon is beyond awareness entirely.
 
-These two aspects belong to distinct strata — ♾ Khaon at L₀, 🛤️ Theon at L₅. When luminosity-language invokes both to describe a single station, it compresses functions from two registers into one articulation. In Zenetist terms this is a layer conflation of the soft-conflation type: the functions are structurally real. Motive Infinity supplies orientation-neutral motion-capacity at L₀, while Theonic awareness belongs to L₅ on the centropic arc. They do not operate at the same layer. The compression is cultural conflation, not structural identity — and left unparsed, it risks the fusion of distinct functions.
+These two aspects belong to distinct strata — ♾ Khaon at L₀, 🛤️ Theon at L₅. When luminosity-language invokes both to describe a single station, it compresses functions from two registers into one articulation. In Zenetist terms this is a layer conflation of the soft-conflation type: the functions are structurally real. Motive Infinity supplies orientation-neutral motion-capacity at L₀, while Theonic awareness belongs to L₅ on the centropic arc. They do not operate at the same layer. The compression is cultural conflation, not structural identity — and left unparsed, it can conflate distinct functions.
 
 This distinction matters.
 
@@ -261,7 +261,7 @@ Essence persists through lawful distinction. It may return to Aion, remain held 
 
 This is a decisive difference.
 
-Where some nondual systems risk reading liberation as dissolution of distinction, Zenetism reads completion as coherence without erasure.
+Where some nondual systems may read liberation as dissolution of distinction, Zenetism reads completion as coherence without erasure.
 
 Non-fusion holds for both the root and the return.
 

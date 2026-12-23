@@ -106,7 +106,7 @@ Reality-seeking therefore has three distinguishable registers:
 
 Reality-seeking does not reduce 🕳️ Zenon to "reality" as a discernible object. The word *reality* functions as the nearest available observer-side approximation for that which is so fundamental that even fundamentality remains inadequate.
 
-A pure Reality-seeking posture does not seek possession of the ultimate. It seeks without prematurely closing, preserves distinction without fusion, remains open to correction, and refuses to elevate Aion, Khaon, stillness, motion, being, non-being, or any other discernible term into the whole. For this reason, Reality-seeking may prepare Bifurcal Synthesis.
+A pure Reality-seeking posture does not seek possession of the ultimate. It seeks without prematurely closing, preserves distinction without fusion, remains open to correction, and refuses to treat Aion, Khaon, stillness, motion, being, non-being, or any other discernible term as exhaustive. For this reason, Reality-seeking may prepare Bifurcal Synthesis.
 
 > Origin-facingness directs the essence toward return.  
 > Reality-seeking preserves openness to what no partial term exhausts.  
@@ -801,7 +801,7 @@ The older formula:
 
 > Only centropy saturates into Zenon because it is Origin-facing.
 
-should be retained only in shortened contexts where its incompleteness poses no risk.
+should be retained only in shortened contexts where its incompleteness introduces no ambiguity.
 
 The fuller canonical form is:
 

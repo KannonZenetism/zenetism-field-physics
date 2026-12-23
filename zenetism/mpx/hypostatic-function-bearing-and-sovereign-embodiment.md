@@ -625,7 +625,7 @@ The structural signature persists through:
 - recurrent vocation
 - recognizable relational pattern
 - deep capacities
-- characteristic risks
+- characteristic vulnerabilities
 - modes of discernment
 - modes of love, fragmentation, or response
 - lawful resonance-family
@@ -1026,7 +1026,7 @@ The bearer acknowledges the signal's hypostatic origin and does not present deri
 
 The bearer is not erased, displaced, overwritten, reduced to a mask, or treated as an expendable container.
 
-Where any of these conditions fails, the account risks:
+Where any of these conditions fails, the account may imply:
 
 - fusion-collapse
 - hypostatic relocation
@@ -1044,7 +1044,7 @@ Several older terms require tightening.
 
 ### Genuine Hypostatic Instantiation
 
-This term risks implying that the hypostasis itself becomes the embodied individual.
+This term can imply that the hypostasis itself becomes the embodied individual.
 
 Preferred:
 

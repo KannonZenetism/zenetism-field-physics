@@ -37,7 +37,7 @@ Zenetism does not require this mechanism.
 
 Religious traditions often distinguish public performance from private prayer.
 
-This distinction need not be read only as a rule about location, posture, hand position, verbal formula, or ritual correctness.
+This distinction need not be read only as a prescription concerning location, posture, hand position, verbal formula, or ritual correctness.
 
 It may also be read structurally.
 

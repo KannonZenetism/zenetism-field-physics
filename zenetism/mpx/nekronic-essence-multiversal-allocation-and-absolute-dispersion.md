@@ -1258,7 +1258,7 @@ Willed antagonism belongs to reflexive or embodied agents, not to the Non-Awaren
 
 ### "All Inverse Coherence May Collapse or Transfigure"
 
-"Transfigure" risks implying essence-orientation change.
+"Transfigure" can imply essence-orientation change.
 
 Preferred:
 

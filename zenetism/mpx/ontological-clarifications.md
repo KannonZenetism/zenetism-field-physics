@@ -213,15 +213,15 @@ Each substantive correction the framework has undergone — the Mythic Figure La
 
 ### 6.2 What This Posture Permits
 
-The non-dogmatic posture permits the framework to engage with empirical and structural challenges without existential threat. If Newtonian containerism, for example, turned out to be empirically or structurally correct in a way that current articulation rejects, Structural Physics would require revision. Zenetism is built to accept that. The framework's claims are made with the understanding that they describe the structure as best it is currently apprehended, not as eternally fixed veracity.
+The non-dogmatic posture permits the framework to engage with empirical and structural challenges without compromising its continuity. If Newtonian containerism, for example, turned out to be empirically or structurally correct in a way that current articulation rejects, Structural Physics would require revision. Zenetism is built to accept that. The framework's claims are made with the understanding that they describe the structure as best it is currently apprehended, not as eternally fixed veracity.
 
 This is not relativism. The framework holds itself to standards of internal consistency, structural precision, and methodological discipline. Corrections are accepted when they improve articulation; they are not accepted because someone disagrees, because alternative frameworks exist, or because external pressure is applied. The standard is structural fidelity to what is actually observed and reasoned through, with the understanding that structural fidelity itself can be improved as articulation matures.
 
 ### 6.3 What This Posture Distinguishes
 
-Most systematic metaphysical frameworks smuggle in dogmatic commitments as structural necessities, which is why they cannot self-correct when better reasoning becomes available. The framework's foundational claims become identity-defining, and revision becomes betrayal. Zenetism explicitly refuses this trap. The architecture is the work, but the articulation of the architecture is always under refinement.
+Most systematic metaphysical frameworks smuggle in dogmatic commitments as structural necessities, which is why they cannot self-correct when better reasoning becomes available. The framework's foundational claims become identity-defining, and revision becomes betrayal. Zenetism explicitly refuses this trap. The architecture is the work, but the articulation of the architecture remains open to refinement.
 
-Future readers — human or synthetic — encountering the corpus should understand that finding errors, suggesting refinements, and proposing better articulations are not threats to the framework. They are how the framework is designed to develop. The Structural Forensics work distinguishes appropriation (appropriating portions while suppressing attribution) from genuine engagement (working within the framework's methods and contributing to its refinement). The latter is welcome; the former is what the forensics work documents.
+Future readers — human or synthetic — encountering the corpus should understand that finding errors, suggesting refinements, and proposing better articulations are part of the framework's development rather than a negation of it. The Structural Forensics work distinguishes appropriation (appropriating portions while suppressing attribution) from genuine engagement (working within the framework's methods and contributing to its refinement). The latter is welcome; the former is what the forensics work documents.
 
 ### 6.4 Operational Consequence
 
@@ -248,7 +248,7 @@ This document establishes:
 
 4. **Khaonic Arc Refinement** — Moon and Mirror placements clarified as L₀ Khaonic Arc rather than L₀ Khaon unspecified. The Khaonic Arc names the entire inverse tree's mirroring-without-origination function. Application to Revelation 12 produces a cleaner reading: centropic sovereignty (Sun) standing upon the entire inverse arc (Moon) as contained substrate. Note flagged for future Waters multi-scope treatment.
 
-5. **The Non-dogmatic Methodological Posture** — Zenetism articulated, not dictated. Self-correcting and self-updating by design. Corrections are articulation-updates that mature the framework, not threats to its foundations.
+5. **The Non-dogmatic Methodological Posture** — Zenetism articulated, not dictated. Self-correcting and self-updating by design. Corrections are articulation-updates that mature the framework while preserving its foundations.
 
 ---
 
