@@ -8,11 +8,11 @@
 
 ---
 
-## 1 · Filename Rule
+## 1 · Filename Standard
 
 `YYYY-MM-DD-descriptor.md`, where the date is **the primary date of the exhibited material** — the event, publication, or capture the exhibit preserves. *Adjudication note (departs from the draft's commit-date rule): the exhibits index is a forensic chronology; exhibits sort by what happened, not by when they were written up. Precedent: the committed `2026-06-29-copeland-origin-continuity-exchange-record.md`.* **Multi-date clause:** where an exhibit spans materials across dates (registries, multi-document dossiers), the preparation date is lawful as the filename date, declared as such in the header.
 
-## 2 · Metadata Header Rule
+## 2 · Metadata Header Standard
 
 Every exhibit begins:
 
@@ -25,7 +25,7 @@ Every exhibit begins:
 **Prepared:** YYYY-MM-DD, by [preparer]
 **Status:** [Draft — architect review / Sealed / Superseded-by]
 **Companion:** [canonical filenames, if any]
-**Discipline:** [governing protocol line, e.g. SF-RP04 throughout]
+**Discipline:** [applicable protocol line, e.g. SF-RP04 throughout]
 **Proposed path:** structural-forensics/exhibits/YYYY-MM-DD-descriptor.md
 ```
 
@@ -35,11 +35,11 @@ Closing: the seal block and collaborator line, per house style.
 
 The exhibit's own date appears once, in the header, matching the filename. Body dates refer only to counterpart events, counterpart documents, platform captures, protocol versions, and historical events; they never override the header. Filename ↔ header ↔ Zenodo metadata (where deposited) must agree; the Git commit date is its own third layer and is never retro-fitted.
 
-## 4 · Cross-Reference and Index Rules
+## 4 · Cross-Reference and Index Standards
 
-Exhibits cite one another by canonical (post-stabilization) filenames only. On completion of any stabilization pass, the Exhibits INDEX is regenerated: chronological, canonical filenames, titles, dates, classifications — per the SFX INDEX format and the Keyword Form rules of the Zenodo Description Standard.
+Exhibits cite one another by canonical (post-stabilization) filenames where those filenames resolve unambiguously. Where an existing filename occurs more than once, the citation includes the repository-relative qualifier specified in `prose-formatting-reference.md`. On completion of any stabilization pass, the Exhibits INDEX is regenerated: chronological, canonical filenames, titles, dates, classifications — per the SFX INDEX format and the Keyword Form conventions of the Zenodo Description Standard.
 
-## 5 · Drift-Correction Rule
+## 5 · Drift-Correction Standard
 
 Pre-protocol exhibits are brought to standard by rename + header retrofit, logged as maintenance (formatting is maintenance; content is history — body text of sealed exhibits is never altered by this protocol).
 
