@@ -2,7 +2,7 @@
 ## The Package Form Carries No Derivation Weight by Itself; the Payload Is the Audit Object
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
-**Classification:** Structural Forensics — Pattern Note (scene-context reference and audit rule)  
+**Classification:** Structural Forensics — Pattern Note (scene-context reference and audit standard)  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance  
 **Status:** Draft — architect review  
 **Scope:** This note defines a pattern class and an audit principle. Merits findings live in the case-specific records; the genre reference cited in §1 is preserved as scene-context reference.  

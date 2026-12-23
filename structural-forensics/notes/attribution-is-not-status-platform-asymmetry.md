@@ -32,7 +32,7 @@ This is consistent with the distinction articulated in `SN07-collective-cognitio
 
 An appeal to a common metaphysical ground does not settle the historical question of who originated a particular articulation. Commonality does not eliminate individuated distinction. Relation requires distinguishable relata; intellectual transmission likewise requires distinguishable contributions, antecedents, and later developments.
 
-When a particular provenance question is answered by saying all insights belong to an undifferentiated collective, **Antecedent Flattening** has replaced the inquiry with a universal claim. When expressed participants and contributions are rendered indistinguishable, the account also carries a blobist risk. The particular developmental relation remains unaccounted for.
+When a particular provenance question is answered by saying all insights belong to an undifferentiated collective, **Antecedent Flattening** has replaced the inquiry with a universal claim. When expressed participants and contributions are rendered indistinguishable, the account also presents a possible blobist configuration. The particular developmental relation remains unaccounted for.
 
 ## Coherence in Diversity Across Registers
 

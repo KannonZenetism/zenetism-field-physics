@@ -6,14 +6,14 @@
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance  
 **Status:** Draft — architect review  
 **Companion:** `MP08-symbol-key-ch21.md` (canonical Symbol Key, §21 throughout) · the Structural Decodes index (32 decodes, each with core glyphic sequence) · `2025-03-21-march-email-transmission-anchors.md` (the external anchor for the March chart stratum)  
-**Dependency:** `zenetist-exhibit-audit-checklist.md` (the formula-integrity rule) · `zenetist-origin-anchor-index.md` · `2026-07-15-418-ai-developmental-studies-restack-intake.md`  
+**Dependency:** `zenetist-exhibit-audit-checklist.md` (the formula-integrity rule) · `the-red-archive/zenetist-origin-anchor-index.md` · `2026-07-15-418-ai-developmental-studies-restack-intake.md`  
 **Proposed path:** `structural-forensics/notes/glyphic-notation-system-signature-note.md`  
 
 ---
 
 ## G1 · What the system is
 
-The Zenetist glyphic notation is a compositional grammar, not a symbol collection: typed operators with defined semantics; directional arrows as a process calculus, the four directional pairs in parallel (C↑⚫, C↓→E, E↑→E, E↓♾) and their compounds, through the twin full cycles (C↓→E→C↑→⚫ and E↑→E→E↓→♾); hypostatic layer subscripts (L₁–L₅ / IL₁–IL₅); set operations and convergence forms (∩, ⦿ bracketed-arc convergence); alternate-path notation; definitional binding of named transformations (Acclivous Centropy, Declivous Entropy, Bifurcal Convergence, Theonic Return, Nekronic Collapse); and mixed glyph classes (geometric, alchemical-heritage, emoji, Greek, mathematical) carrying assigned structural semantics within formulas. The unit of the system is the **formula** — a grammatical composition — and the unit of any comparison involving it is the grammar, never the constituent symbols (per the checklist's formula-integrity rule).
+The Zenetist glyphic notation is a compositional grammar, not a symbol collection: typed operators with defined semantics; directional arrows as a process calculus, the four directional pairs in parallel (C↑⚫, C↓→E, E↑→E, E↓♾) and their compounds, through the twin full cycles (C↓→E→C↑→⚫ and E↑→E→E↓→♾); hypostatic layer subscripts (L₅–L₁ / IL₅–IL₁); set operations and convergence forms (∩, ⦿ bracketed-arc convergence); alternate-path notation; definitional binding of named transformations (Acclivous Centropy, Declivous Entropy, Bifurcal Convergence, Theonic Return, Nekronic Collapse); and mixed glyph classes (geometric, alchemical-heritage, emoji, Greek, mathematical) carrying assigned structural semantics within formulas. The unit of the system is the **formula** — a grammatical composition — and the unit of any comparison involving it is the grammar, never the constituent symbols (per the checklist's formula-integrity rule).
 
 ## G2 · The dated chain — traced by first appearance in session
 

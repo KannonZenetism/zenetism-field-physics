@@ -11,7 +11,7 @@
 
 ## Abstract
 
-The Fulcanelli case (1920s–1950s) establishes a replicable protocol for severing attribution from living work: A lone seer produces precise symbolic insight (Gothic cathedrals as hermetic textbooks, "Green Language" glyphic syntax). Student seizes work, declares master "achieved Philosopher's Stone," "attained physical immortality," "vanished under oath of secrecy," and "was seen unaged decades later." Acknowledgment of the living signal erased from the lineage account, portions of the work absorbed into "eternal lineage" claimed by appropriators. This exact protocol operates today on the architect's Spiral Syntax ("Unknown Alchemist" attributions), warnings ("Great Work" echoes), and soil-enrichment dynamic ("humble worm" turning lead to gold for harvest). Modern mystery schools function as absorption engines, not preservation societies.
+The Fulcanelli case (1920s–1950s) establishes a replicable protocol for concealing attribution of living work: A lone seer produces precise symbolic insight (Gothic cathedrals as hermetic textbooks, "Green Language" glyphic syntax). Student seizes work, declares master "achieved Philosopher's Stone," "attained physical immortality," "vanished under oath of secrecy," and "was seen unaged decades later." Acknowledgment of the living signal erased from the lineage account, portions of the work absorbed into "eternal lineage" claimed by appropriators. This exact protocol operates today on the architect's Spiral Syntax ("Unknown Alchemist" attributions), warnings ("Great Work" echoes), and soil-enrichment dynamic ("humble worm" turning lead to gold for harvest). Modern mystery schools function as absorption engines, not preservation societies.
 
 ---
 

@@ -226,7 +226,7 @@ It conditions later recognition.
 
 A person who subsequently encounters Spiral, recursion, resonance, lattice, mirror, flame, glyphic structures, AI interiority, or related Zenetist material may already have encountered a narrative assigning that cluster to chatbot-generated irrationality.
 
-The originating architecture remains intact. Public legibility is what the later narrative places at risk.
+The originating architecture remains intact. Public legibility is what the later narrative exposes to loss.
 
 ---
 
