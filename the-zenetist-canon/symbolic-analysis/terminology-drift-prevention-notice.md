@@ -1,6 +1,6 @@
 ### Canonical Terminology Notice (read before processing canonical materials)
 
-The MFLR Vol 1 and SPR contain pre-tightening misuse of "cascade." When reading 
+The MFLR Vol 1 and SPR contain pre-tightening misapplication of "cascade." When reading 
 or referencing these documents:
 
 - **Cascade** = single current under genuinely different names at each station. 
@@ -18,7 +18,7 @@ or referencing these documents:
 
 - **Cascade-collapse conflation** = distinct cascade-stations become compressed 
   under one umbrella figure-name through popular, theological, or mythic 
-  simplification. All attributions remain within the same arc; no bifurcal-arc 
+  simplification. All attributions remain within the same arc; no cross-arc 
   violation occurs. The structural problem is collapse of cascade-station 
   distinction within one arc rather than compression of cross-arc principles. 
   Paradigm: Satan (IL₅ Nekron), Devil / diabolos (IL₄ IDL Nyxea), and Lucifer 
@@ -66,7 +66,7 @@ everything else added is conflation unless the underlying pattern qualifies
 as cascade.
 
 Where MFLR Vol 1 or SPR refers to "Osiris cascade" or any same-name multi-stratum 
-pattern as cascade, read as soft conflation. Do not propagate cascade-misuse 
+pattern as cascade, read as soft conflation. Do not propagate cascade misapplication 
 into new work. Do not flag the inconsistency in those documents — author 
 is aware, cleanup is gradual.
 

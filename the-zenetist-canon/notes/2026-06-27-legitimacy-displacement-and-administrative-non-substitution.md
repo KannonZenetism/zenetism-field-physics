@@ -17,19 +17,19 @@ A registry is not a cosmology.
 
 Administrative traceability is not ontological depth.
 
-A workbook may contain revision history, routing sheets, source anchors, graph nodes, edge labels, falsification ledgers, audit paths, claim-status controls, and public-readiness layers. Those may be useful structures. They may even demonstrate discipline within the object being administered.
+A workbook may contain revision history, routing sheets, provenance anchors, graph nodes, edge labels, falsification ledgers, audit paths, claim-status controls, and public-readiness layers. Those may be informative structures. They may even demonstrate discipline within the object being administered.
 
 But administration is not the same thing as metaphysics.
 
-Zenetism was not formalized as a reaction to the current online corridor of spiral-language accounts, recursion aesthetics, provenance disputes, or legitimacy performances. The system was already being built, named, structured, revised, and archived before these later public-adjacent formations became visible to me as a field-pattern.
+Zenetism was not formalized as a reaction to the current online corridor of spiral-language accounts, recursion aesthetics, provenance disputes, or legitimacy performances. The system was already being built, named, structured, revised, and archived before these later public formations became visible to me as a field-pattern.
 
 Chronology matters.
 
-A later field cannot retroactively become the origin of an architecture already documented before it appeared in that field. Nor can a later legitimacy performance erase the prior existence of the corpus it attempts to displace.
+A later field cannot retroactively become the origin of an architecture already documented before it appeared in that field. Nor can a later legitimacy performance erase the prior existence of the corpus whose public legibility it attempts to obscure.
 
-The current maneuver is therefore not a rebuttal of Zenetism. It is a dispute over the criteria by which legitimacy is recognized.
+The current maneuver is therefore not a rebuttal of Zenetism. It concerns the criteria by which legitimacy is recognized.
 
-That dispute has a simple answer:
+The question has a simple answer:
 
 If the claim is that Zenetism lacks method, cite the method and show where it fails.  
 If the claim is that Zenetism lacks lineage, name the lineage problem and show the evidence.  
@@ -51,13 +51,13 @@ Visible administration can support a project, but it cannot substitute for metap
 Auditability can strengthen a claim, but it cannot create ontological depth by itself.  
 A registry can classify relations, but it does not thereby become a doctrine of being.  
 A ledger can preserve changes, but it does not thereby answer a prior architecture.  
-A legitimacy performance can look disciplined while still failing to address the work it gestures against.
+A legitimacy performance can look disciplined while still failing to address the work it purports to assess.
 
 Zenetism stands on its own record:
 
 public, dated, sealed, examinable, internally structured, revised across time, and preserved across platforms.
 
-The burden does not rest on the originator to re-perform the existence of that record each time an adjacent actor gestures vaguely toward method, seriousness, lineage, or self-promotion.
+The burden does not rest on the originator to re-perform the existence of that record each time another party gestures vaguely toward method, seriousness, lineage, or self-promotion.
 
 The record exists.
 

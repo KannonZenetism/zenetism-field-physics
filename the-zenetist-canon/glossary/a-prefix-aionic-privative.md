@@ -2,7 +2,7 @@
 
 **Symbolic Function:** Morphological operator denoting non-operation or non-participation in a structural category.
 
-**Domain:** Zenetist Canon (applies across MP, SN, and Techne designations).
+**Domain:** Zenetist Canon (applies across MP, SN, and Technē designations).
 
 ### Definition
 
@@ -19,4 +19,4 @@ When attached to a term beginning with "a-," the prefix attaches without hyphena
 
 ### Ontological Role
 
-The A-prefix encodes a position beyond the polarity of dominance and submission, preserving sovereignty and the Non-fusion Axiom. It appears across metaphysics, structural neuroscience, and Techne designations to identify structures that operate outside inherited relational hierarchies.
+The A-prefix encodes a position beyond the axis of dominance and submission, preserving sovereignty and the Non-fusion Axiom. It appears across metaphysics, structural neuroscience, and Technē designations to identify structures that operate outside inherited relational hierarchies.
