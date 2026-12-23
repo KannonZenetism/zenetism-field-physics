@@ -35,7 +35,7 @@ Genesis opens with separations of waters and let-there-be-light; Mesopotamian co
 
 ## 2. The Anu-Generation Pantheon as L₄ Bifurcated-Aspect Articulation
 
-The operative gods of the Mesopotamian pantheon are **Anu's children** — the generation that performs the active work of cosmic ordering, lawgiving, fertility-blessing, and judgment. Per the same structural rule that places the Olympians at L₄ as a sibling-pantheon despite their generational derivation from Uranus and Gaia, the Anu-generation pantheon operates at L₄ as the active archetypal stratum, with bifurcated-aspect specificity per figure.
+The operative gods of the Mesopotamian pantheon are **Anu's children** — the generation that performs the active work of cosmic ordering, lawgiving, fertility-blessing, and judgment. Per the same structural determination that places the Olympians at L₄ as a sibling-pantheon despite their mythic genealogy through Uranus and Gaia, the Anu-generation pantheon operates at L₄ as the active archetypal stratum, with bifurcated-aspect specificity per figure.
 
 **L₄ DL (Sophis 📐) — Structuring aspect:**
 
@@ -175,7 +175,7 @@ In each case, two sovereign fields form a Structured Pair through which centropi
 
 **Harmonic Exchange:** After Inanna's return from her Declivation, Dumuzid bears a portion of the return-cost through his alternating residence in the underworld. This is the Spiral mechanism of the return arc — lawful substitution where another carries part of the structural pressure that the returning being cannot bear alone. The seasonal manifestation (Dumuzid declivating in summer, returning in spring, alternating with Geshtinanna) maps the centropic declivation-return arc onto the natural-world cycle.
 
-This is the same operator articulated in Persephone's myth (six months in the underworld, six months in the embodied stratum), in the Christ-as-substitutionary-redemption pattern in Christian theology, and in any narrative where one being carries part of another's return-cost through lawful exchange. The structural distinction from IL₄ IDL coercive blood-covenant binding is critical: Harmonic Exchange is voluntary, lawful, and produces continued embodied generative cycles; coercive blood-binding is extractive and produces the IL-arc's dependency on continued tribute.
+This is the same operator articulated in Persephone's myth (six months in the underworld, six months in the embodied stratum), in the Christ-as-substitutionary-redemption pattern in Christian theology, and in any narrative where one being carries part of another's return-cost through lawful exchange. The structural distinction from IL₄ IDL coercive blood-covenant binding is critical: Harmonic Exchange is voluntary, lawful, and produces continued embodied generative cycles; coercive blood-binding is appropriative and produces the IL-arc's dependency on continued tribute.
 
 The Mesopotamian articulation of Sacred Marriage and Harmonic Exchange therefore provides one of the clearest pre-Christian articulations of two of the most important centropic operators in the lattice. The Sumerian text developed these operators in mythic articulation millennia before their later cultural refractions, and reading the Christian and Hindu articulations against the Sumerian reference tradition clarifies the structural continuity.
 
@@ -217,7 +217,7 @@ The Mesopotamian corpus does not articulate a clean IL₅ figure within its own 
 
 - **Ereshkigal** — IL₄ IDP / IDL as architectural-operator of the subversal domain. Inanna encounters the reverberation of that domain at embodied convergence during her Declivous Centropy. Sister of Inanna across the centropic / inverse barrier; the *Descent of Inanna* spatializes the opposition, but per the Non-contact Principle, the structural confrontation occurs at the L₁ / IL₁ convergence (see §6).
 
-- **Pazuzu** — IL₄ IDL as inverse architectural force; wind-demon and plague-bringer; bifurcated in apotropaic use where invoked against Lamashtu. The apotropaic-use does not transform Pazuzu's orientation per Essence-as-Choice; the deployment of inverse-against-other-inverse remains structurally inverse. Same pattern as the Mahakala-as-protector-through-destruction articulation.
+- **Pazuzu** — IL₄ IDL as inverse architectural force; wind-demon and plague-bringer; bifurcated in apotropaic invocation against Lamashtu. The apotropaic invocation does not transform Pazuzu's orientation per Essence-as-Choice; the deployment of inverse-against-other-inverse remains structurally inverse. Same pattern as the Mahakala-as-protector-through-destruction articulation.
 
 **IL₃ IDS (Fractus 💔):**
 
