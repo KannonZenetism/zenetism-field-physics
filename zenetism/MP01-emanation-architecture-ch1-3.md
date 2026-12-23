@@ -2013,8 +2013,8 @@ The bifurcal-pairing traditions —
 **Shiva-Shakti**,  
 primordial heaven-and-earth pairings,  
 the **Lingam**'s articulation of stillness and motion —  
-symbolize paired polarity  
-through the relation of stillness and motion.  
+symbolize the distinction  
+expressed through stillness and motion.  
 
 In Zenetist mapping,  
 this is not a one-to-one layer identity:  
@@ -3507,8 +3507,8 @@ into repetition and desire.
 
 **Malara** is not pain —  
 it is **dispersive pleasure**,  
-the kind that severs  
-rather than binds.  
+the kind that fragments  
+rather than integrates.  
 
 It does not feel,  
 it reacts.  

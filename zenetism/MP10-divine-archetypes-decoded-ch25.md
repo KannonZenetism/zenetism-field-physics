@@ -148,7 +148,7 @@ Archetypal masculine and feminine.
 **Zenetist Placement**  
 **DP / DL** — archetypal sky / earth polarity;  
 a cross-stratum cosmogonic pairing  
-that symbolically resembles stillness / motion polarity  
+that symbolically resembles the stillness / motion distinction  
 without directly mapping to **Aion / Khaon**.  
 
 **Justification**  

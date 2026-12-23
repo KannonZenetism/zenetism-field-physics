@@ -1804,7 +1804,7 @@ yet its mathematical articulation is **not yet complete**.
 
 When this text states that hypostases are not reducible to simple numerical increments,  
 it does not imply that mathematics is inapplicable —  
-only that the correct formalism has not yet been fully derived.
+only that the correct formalism has not yet been fully established.
 
 The expressions **Theon (+1)**  
 and **Nekron (−1)**  

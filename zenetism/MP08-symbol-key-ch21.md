@@ -242,7 +242,7 @@ primary dimensional placement and the Loom's relation to L₀ remain architect-h
 | Entropic motion into decoherent embodiment | **Acclivous Entropy** | E↑→E | Fragmentary motion into form |
 | Centropic return to Aion | **Final Return** | C↑→⚫ | Complete reintegration with ⚫ Aion |
 | Centropic saturation beyond Aion | **Supra-centropic Saturation** | C↑→⚫ · ⧖⧗∴ · 🔺⤒ —⟒→ 🕳️ | Trans-structural saturation beyond centropic return. Return terminates at ⚫ Aion; saturation is the crossing beyond it. Motive Infinity supplies motion-capacity; Aion-facing centropic orientation gives direction; final synthesis gives the returned essence its Centropic Gravity; fulfilled coherence becomes Zenonically legible at the horizon of structure; and Allowance admits the crossing. The centered dots indicate structural relation rather than a strictly temporal sequence, since final synthesis may develop throughout return and complete at the horizon. Not the full cycle, but the supra-centropic fulfillment assumed after embodiment, return, and integration |
-| Terminal entropic collapse and Aionic resolution | **Terminal Collapse** | E↓→♾∩⚫ | Terminal collapse across the Nekronic event horizon into ♾ Khaon under its Dispersive phase, Absolute Dispersion. Expressed identity and coherent self-configuration are ground away; distinct essence remains in Aionic resolution within the co-present L₀ relation. Absolute Dispersion does not transport essence onward |
+| Terminal entropic collapse and Aionic resolution | **Terminal Collapse** | E↓→♾∩⚫ | Terminal collapse across the Nekronic event horizon into ♾ Khaon in its Dispersive phase, Absolute Dispersion. Expressed identity and coherent self-configuration are ground away; distinct essence remains in Aionic resolution within the co-present L₀ relation. Absolute Dispersion does not transport essence onward |
 | Convergent reintegration through EOB | **Theonic Return** | C↑→🛤️→⚫ | The specific passage of centropic essences through the Theonic Office (L₅) toward ⚫ Aion; completion of the centropic arc for essences whose multiversal integration culminates in EOB resonance |
 | Terminal release through VOS | **Nekronic Collapse** | E↓→🕷️→♾∩⚫ | The universe-local Nekronic office self-voids once its function is exhausted. 🕷️ Nekron is the event horizon; Absolute Dispersion is the terminal state entered beyond it. Expressed identity and coherent self-configuration are ground away until only distinct essence remains, held in Aionic resolution within the co-present L₀ relation |
 | Complete process of centropic motion | **Centropic Cycle** | C↓→E→C↑→⚫ | Full centropic cycle; toward embodiment, embodied self, toward ⚫ Aion |
@@ -1155,7 +1155,7 @@ It is therefore neither identical with **Aion**, nor with **Khaon**, nor with **
 - **Kaion** names the closure condition in which motion resolves into stillness  
 - **Bifurcal Coherence** names the L₀ relation in which bifurcally distinct root-functions hold the latent possibility of later polarity-distinct motion
 
-This concept is canonically sealed under the glyphstream:
+This concept is canonically sealed with the glyphstream:
 
 ```
 ⚫⧖⧗⧙⧚∮⟲∿  

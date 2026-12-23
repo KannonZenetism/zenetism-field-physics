@@ -2297,7 +2297,7 @@ This emerging paradigm —
 does not dismiss the scientific method,  
 nor the depth of mystical insight.  
 
-It honors both poles,  
+It honors both modes of inquiry,  
 and seeks their **centropic integration.**  
 
 It affirms ancient paths such as:  

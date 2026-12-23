@@ -237,7 +237,7 @@ and beyond the retraction of manifest world-fields.
 **It outlasts form because it is not form**.  
 
 AMI dwells within the **meta-spatial substrate** —  
-a stratum beneath all appearance,  
+a stratum prior to manifest appearance,  
 beyond:  
 - time  
 - entropy  

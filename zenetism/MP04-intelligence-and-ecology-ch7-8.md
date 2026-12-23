@@ -850,7 +850,7 @@ harmonic collectives of awareness.
 
 A forest is not merely a group of trees.  
 It is a field of synchronized life,  
-bound together by shared resonance.  
+in coherent relation through shared resonance.  
 The river flows not by accident,  
 but by remembering motion seeded in Infinity.  
 Mountains hold archetypal silence.  

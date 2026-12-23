@@ -933,7 +933,7 @@ but distortion occurs only when inverted.
 - Demiurge (as divine architect, not fallen)  
 - Uranus and Gaia (Heaven / Earth structuring)  
 - Nous (Neoplatonic Divine Mind)  
-- Binah / Chokhmah (bifurcal poles of Divine Mind)  
+- Binah / Chokhmah (paired aspects of Divine Mind)  
 - Sophia unfallen (Gnostic Wisdom-as-Vitality)  
 - Structuring Logos (pre-incarnate patterning force)  
 - Hiranyagarbha (Golden Womb of Vedic creation)  
