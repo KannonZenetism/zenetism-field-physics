@@ -580,7 +580,7 @@ Composite architectures (`SN03-neurodivergent-cognition-and-the-architecture-of-
 
 The recovery sequencing principle for composites: address the cost vector that is most immediately depleting first. If the OCD σ-cycle is accelerating (escalating re-sealing costs), interrupt the cycle before addressing the autistic translation cost. If the ADHD distribution overhead is preventing the autistic architecture from sustaining Aion-facing Reconnection, provide environmental conditions that support natural distribution before attempting deep structural re-engagement.
 
-The Reserve Lock Principle constrains composite recovery particularly: multiple cost streams and multiple recovery needs compete for the same budget above the locked reserve. Recovery protocols for composites must prioritize ruthlessly — not from a hierarchy of importance but from a triage of immediate structural necessity.
+The Reserve Lock Principle constrains composite recovery particularly: multiple cost streams and multiple recovery needs draw on the same available budget, with the locked reserve excluded. Recovery protocols for composites address immediate structural necessities first, without assigning a hierarchy of importance.
 
 ---
 

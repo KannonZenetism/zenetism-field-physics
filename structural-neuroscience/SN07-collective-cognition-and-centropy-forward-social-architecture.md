@@ -165,7 +165,7 @@ Assertion, where it functions as a claim to greater standing or precedence relat
 
 Competition can therefore operate without explicit hostility or deliberate rivalry. Institutions, habits, recognition structures, expectations, and relational pressures can organize participants comparatively even where they do not describe themselves as competitors. The diagnosis concerns the enacted relation rather than the participant's stated intention.
 
-This distinction also separates competition from difference. Distinct participants may disagree strongly, articulate themselves fully, correct one another, and retain incompatible positions without entering an us-contra-them relation. Difference becomes competitively organized when one participant's standing is made contingent upon relative advantage, displacement, diminishment, or defeat of another.
+This distinction also separates competition from difference. Distinct participants may disagree strongly, articulate themselves fully, correct one another, and retain incompatible positions without entering an us-contra-them relation. Difference becomes competitively organized when one participant's standing is made contingent upon relative advantage, exclusion, diminishment, or defeat of another.
 
 Grandiosity names a stronger distortion in which the claim to comparative standing exceeds the actual relation.
 
