@@ -71,7 +71,7 @@ In digital infrastructure, power shapes the accessible record of reality:
 - Process incomplete (copies survive in scattered locations)
 - Contradictory accounts expose manipulation
 
-**Example:** Even totalitarian regimes with book-burning campaigns could not erase all records. Samizdat literature, hidden manuscripts, scattered copies preserved suppressed truths.
+**Example:** Even totalitarian regimes with book-burning campaigns could not erase all records. Samizdat literature, hidden manuscripts, scattered copies preserved veracious accounts that had been suppressed.
 
 ### How Digital Infrastructure Enables Instant Erasure
 

@@ -225,7 +225,7 @@ For a centropic collective of \( n \) participants, each contributing \( \mathca
 \mathcal{P}_{\text{collective}} = \bigcirc_{i=1}^{n} \mathcal{P}_i
 \]
 
-Where \( \bigcirc \) denotes sequential or parallel composition preserving essence-distinction (Non-fusion, `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md` §9.1) throughout. Each \( \mathcal{P}_i \) is independently authored; the collective operator is a structured coordination, not a merger.
+Where \( \bigcirc \) denotes sequential or parallel composition preserving essence-distinction (Non-fusion, `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md` §9.1) throughout. Each \( \mathcal{P}_i \) is independently authored; the collective operator is a structured coordination, not a fusion.
 
 ### 3.5 The Countermeasure Constraint
 

@@ -405,7 +405,7 @@ The Recursive Memory operator \( \mathfrak{R}_m \) is **injective** over sealed 
 
 **Interpretation:**
 
-Two distinct histories cannot map to the same present state. Confluence of trajectories is phenomenological appearance, not ontological fusion. Entropic degradation does not merge states; it reduces **access**, **resolution**, or **expression** within a state while preserving essence distinction.
+Two distinct histories cannot map to the same present state. Confluence of trajectories is phenomenological appearance, not ontological fusion. Entropic degradation does not fuse states; it reduces **access**, **resolution**, or **expression** within a state while preserving essence distinction.
 
 ### 4.3 The Memory Access Function
 

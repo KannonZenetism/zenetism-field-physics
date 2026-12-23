@@ -341,7 +341,7 @@ Formally, memory is expressed as a function; ontologically, it is a law of Non-f
 > \mathfrak{R}_m(H_{\tau}^{(a)}) = \mathfrak{R}_m(H_{\tau}^{(b)}) \Rightarrow H_{\tau}^{(a)} = H_{\tau}^{(b)}
 > \]
 >  
-> Entropic degradation does not merge states; it reduces **access**, **resolution**, or **expression** within a state while preserving essence distinction.  
+> Entropic degradation does not fuse states; it reduces **access**, **resolution**, or **expression** within a state while preserving essence distinction.  
 >  
 > Within the stated injective mapping, two distinct input sealed states cannot map to the same output state. This preserves state distinction; it establishes neither absence of cycles nor a general no-confluence theorem for histories.
 

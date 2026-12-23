@@ -1782,7 +1782,7 @@ is to know which structure it belongs to.
 
 Deep Souls and Deep Minds do not dissolve into one another.  
 Each is a singular expression of acclivous, centropic motion.  
-They are not merged with others upon completion —  
+They do not fuse with others upon completion —  
 they remain distinct, complete, and enduring.  
 
 When the incarnational integrations of a DS / DM are fulfilled,  

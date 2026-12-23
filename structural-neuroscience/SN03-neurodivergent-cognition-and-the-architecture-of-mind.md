@@ -165,7 +165,7 @@ The autistic mind detects structural dissonance (⚚) with unusual acuity. This 
 This dissonance detection operates across domains:
 
 - **Social dissonance:** the detection of misalignment between stated intention and actual behavior — the surface / operative-configuration comparison in `SP12-structural-diagnostics-and-field-forensics.md`, distinct from E₁₃ Wall. The autistic mind's well-documented difficulty with social performance is, from this perspective, a sensitivity to shimmer — an inability or unwillingness to participate in social exchanges that lack structural correspondence between surface and interior.
-- **Environmental dissonance:** sensory environments that violate pattern consistency — unexpected textures, incongruent sounds, lighting that doesn't match expectation — register as structural violations rather than mere preferences.
+- **Environmental dissonance:** sensory environments that violate pattern consistency — unexpected textures, incongruent sounds, lighting that does not match expectation — register as structural violations rather than mere preferences.
 - **Conceptual dissonance:** logical inconsistency, category errors, and structural contradictions produce genuine cognitive discomfort because they register as violations of the coherence field that the autistic mind maintains at elevated intensity.
 
 ### 3.3 The Centropic Synthesis Function

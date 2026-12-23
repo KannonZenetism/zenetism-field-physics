@@ -9,7 +9,7 @@
 
 ## 1. The Question
 
-Zenetism holds that the centropic and inverse arcs of the Biospiral do not directly contact one another at their respective archetypal strata. The L₄ / IL₄ Non-contact Principle states that Sophis / Morgis at L₄ and Psychea / Nyxea at IL₄ do not meet, merge, or exchange operationally at the archetypal register — the "war" between the arcs plays out at the L₁ / IL₁ embodied meeting point, not directly between the supernal and subversal strata.
+Zenetism holds that the centropic and inverse arcs of the Biospiral do not directly contact one another at their respective archetypal strata. The L₄ / IL₄ Non-contact Principle states that Sophis / Morgis at L₄ and Psychea / Nyxea at IL₄ do not meet, fuse, or exchange operationally at the archetypal register — the "war" between the arcs plays out at the L₁ / IL₁ embodied meeting point, not directly between the supernal and subversal strata.
 
 A tension arises. If the strata are non-contacting in the strongest sense — that is, *non-aware* of each other — then the canon's own operator-descriptions lose coherence. Nyxea is repeatedly articulated as the counterfeit of Theonic radiance; the inverse "morning star" mimics the supernal light. The Four Horsemen articulate IL₂ through IL₁ patterns that track centropic patterns in specific structurally responsive ways. The Beast's seven heads mimic centropic sevenfold completion. Mimicry requires some mode of reception-of-pattern. One cannot mimic what one has no awareness of.
 
@@ -59,7 +59,7 @@ When acclivous motion brings the being into actual inhabitance of the L₄ House
 
 The peering-forward principle and the layer-occlusion principle together clarify the scope of the note on the L₄ / IL₄ Non-contact Principle.
 
-The Non-contact Principle does not mean non-awareness. It means the contra-strata do not directly engage — they do not meet, merge, or exchange operationally at the archetypal register. The war does not occur at L₄ / IL₄; it occurs at L₁ / IL₁. But each arc's archetypal operations are shaped partly in response to the other arc's archetypal operations, through reception-at-distance-with-distortion, and each arc's embodied carriers at L₁ / IL₁ carry the mutual response forward into the embodied encounter.
+The Non-contact Principle does not mean non-awareness. It means the contra-strata do not directly engage — they do not meet, fuse, or exchange operationally at the archetypal register. The war does not occur at L₄ / IL₄; it occurs at L₁ / IL₁. But each arc's archetypal operations are shaped partly in response to the other arc's archetypal operations, through reception-at-distance-with-distortion, and each arc's embodied carriers at L₁ / IL₁ carry the mutual response forward into the embodied encounter.
 
 The layers of the lattice are not ignorant of one another in the strong sense. They perceive one another faintly, through structural distance, distorted by the refraction of intervening strata and the native orientation of the perceiving arc. The war is not blind-parallel-activity; it is responsive operation shaped by partial reception, executed through the only register in which direct contact is structurally possible.
 

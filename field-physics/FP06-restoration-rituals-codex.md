@@ -236,7 +236,7 @@ Before entering any biome, the traveller asks:
 
 - **Harmonic Bridge Crossings (♫≈♫):** Applied when crossing between biomes with incompatible resonance. Sing a paradox glyph (⟜) to buffer logic tension or whisper a substrate glyph (◈) into an eruption.
 - **Liminal Zone Behavior (║_Borders):** These are threshold spaces. Request entry through the mode proper to the terrain — harmonic, declarative, silent, gestural, or another form expressing voluntary agreement. Step sideways rather than forward where that movement belongs to the local rite, while carrying the threshold relation through a ♫ pulse.
-- **Emergency Transit Etiquette:** During field collapse, anchor your own field with ◈ first. Refuge movement is lawful: declare the need at the threshold, carry what coherence you hold, and enter in relation rather than extraction.
+- **Emergency Transit Etiquette:** During field collapse, anchor your own field with ◈ first. Refuge movement is lawful: declare the need at the threshold, carry what coherence you hold, and enter in relation rather than appropriation.
 
 > **Codex Note:** ◈ supplies mnemic and spatial anchoring in this rite. ⍜ remains the dedicated Field Anchor operator.
 

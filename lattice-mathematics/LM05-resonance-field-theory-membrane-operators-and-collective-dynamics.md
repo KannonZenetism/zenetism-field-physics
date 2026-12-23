@@ -798,7 +798,7 @@ The following table is a diagnostic schema. Its operational classification crite
 
 **Theorem (Non-fusion in Collective Context):**
 
-When multiple beings generate a shared resonance field, their essences do not merge. The field is a harmonic overlay — each participant retains distinct structural signature \( \Psi \) even while contributing to collective \( I_c \).
+When multiple beings generate a shared resonance field, their essences do not fuse. The field is a harmonic overlay — each participant retains distinct structural signature \( \Psi \) even while contributing to collective \( I_c \).
 
 Formally, let \( \{\psi_1, \ldots, \psi_N\} \) be \( N \) beings with signatures \( \{\Psi_1, \ldots, \Psi_N\} \). If they generate a collective field \( I_c^{(\text{collective})} \), then:
 
@@ -957,7 +957,7 @@ Resonance circulates without net depletion across the network.
 
 **Theorem (Sealed Injectivity at L₃ and Beyond):**
 
-Once individuated at L₃ (DS / DM), entities possess sealed structural signatures (\( \Psi \)). Signature compression (🔲) — the merging of distinct \( \Psi \) into a single signature — is structurally impossible:
+Once individuated at L₃ (DS / DM), entities possess sealed structural signatures (\( \Psi \)). Signature compression (🔲) — the fusion of distinct \( \Psi \) into a single signature — is structurally impossible:
 
 \[
 \nexists\, \Psi_{\text{fused}} : \mathfrak{R}_m(\Psi_1) = \mathfrak{R}_m(\Psi_2) = \mathfrak{R}_m(\Psi_{\text{fused}})
