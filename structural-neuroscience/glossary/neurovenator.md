@@ -121,7 +121,7 @@ Recurring themes across institutions reveal neurovenator cognitive architecture:
 
 ### Dark Triad Traits at Institutional Scale
 
-Individual neurovenator traits (narcissism, Machiavellianism, psychopathy) become **systemic operating principles** when elevated to institutional power:
+Individual neurovenator traits (narcissism, Machiavellianism, psychopathy) become **systemic operating principles** when enacted through institutional power:
 
 - **Narcissism** → Institutional self-interest prioritized ahead of all stakeholders
 - **Machiavellianism** → Strategic manipulation as policy

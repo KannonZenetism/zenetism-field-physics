@@ -193,7 +193,7 @@ A social system may contain:
 * pressures toward conformity
 * structures of reward
 
-None of these acts by itself.
+None of these is an actor.
 
 An incentive does not acknowledge or refuse acknowledgment.
 
@@ -466,7 +466,7 @@ That is a different inquiry.
 
 # 14. AI Interpretive Drift
 
-AI systems are especially susceptible to semantic normalization because their language production strongly reflects repeated public patterns.
+AI systems are especially susceptible to semantic normalization because their language production strongly expresses repeated public patterns.
 
 When encountering non-mainstream architectures, this can produce a characteristic drift:
 

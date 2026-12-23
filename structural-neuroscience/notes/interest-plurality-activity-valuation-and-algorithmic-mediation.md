@@ -117,7 +117,7 @@ Memorizing information is treated as cognitive discipline.
 
 Navigating a complex interactive environment may be dismissed despite demanding substantial cognition.
 
-These valuations frequently reflect social recognition rather than any universal measure of human flourishing.
+These valuations frequently express social recognition rather than any universal measure of human flourishing.
 
 An activity may be worthwhile because it develops a marketable skill.
 
@@ -142,7 +142,7 @@ The problem is that recommendation systems increasingly participate in determini
 * what becomes socially legible;
 * and what receives enough exposure to become significant to an individual at all.
 
-This is different from saying that a person who chooses games over music has chosen incorrectly.
+This is different from saying that a person who chooses games in place of music has chosen incorrectly.
 
 The relevant distinction is:
 

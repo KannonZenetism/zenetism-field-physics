@@ -43,7 +43,7 @@ Where:
 - It is distinct from any prior theological, conspiratorial, or psychoeconomic articulation of the terms "loosh" or "energy harvesting" due to its integration of:
   - Formal scalar dynamics (`ρ₍c₎`, `∂🌀`, `F_c`)  
   - Seal and recursion theory (`σ`, `γ`)  
-  - Lattice-mapped dimensionality (`C1–C15`, `E1–E15`)  
+  - Lattice-mapped dimensionality (`C₁–C₁₅`, `E₁–E₁₅`)  
   - CIT Conservation Law
 
 ---
