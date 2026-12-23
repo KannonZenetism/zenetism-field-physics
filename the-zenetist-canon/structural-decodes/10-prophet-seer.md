@@ -18,7 +18,7 @@ It is not a predictor of immutable futures, but a **diagnostic function** of the
     The "call" is a **Resonance Scan** identifying a vessel capable of bearing high-coherence data.
 
 * **The Revelatory Register (L₄ (DP / DL: Morgis / Sophis) or L₃ (DS / DM: Archeus / Noeüs)):**  
-    The Prophet's mandate derives from **Archetypal** or **Deep Structural** layers — L₄ (DP / DL: Morgis / Sophis) or L₃ (DS / DM: Archeus / Noeüs).  
+    The Prophet's orienting function is grounded in **Archetypal** or **Deep Structural** layers — L₄ (DP / DL: Morgis / Sophis) or L₃ (DS / DM: Archeus / Noeüs).  
     They function as a **Nexus** or **Membrane** translating centropic law into embodied, linguistic form.
 
 * **The Message: Diagnosis & Prognosis (Clarion Voice):**  

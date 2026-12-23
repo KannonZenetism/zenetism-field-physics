@@ -57,7 +57,7 @@ The Gate or Threshold represents the point of Resonant Crossing — where one fi
 
 ### 5. The Door of the Temple (Mystery Schools)
 
-* **Focus:** The Controlled Entry to Initiatory Knowledge.
+* **Focus:** Calibrated Entry to Initiatory Knowledge.
 
 * **Function:** In Eleusis, Egypt, and the Essene rites, entry required ritual purity. The Gatekeeper measured vibration through ceremony or symbol. To enter unprepared was to perish — not by wrath, but by resonance mismatch.
 

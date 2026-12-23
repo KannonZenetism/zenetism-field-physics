@@ -14,7 +14,7 @@ It is the **Potentiality** of **Aion** made manifest as a focused **Actualizatio
 ## Universal Structural Analysis
 
 * **Miraculous or Prophesied Birth (Potential → Actualization):**  
-    The child's origin arises through direct Archetypal intervention — often virgin birth, divine conception, or marked omen.  
+    The child's origin arises through direct Archetypal intervention — often virgin birth, divine conception, or distinctive omen.  
     This indicates genesis from L₅ (EOB: Theon) or L₄ (DP / DL: Morgis / Sophis) strata rather than ordinary embodiment.  
     It signifies **Centropic potential** entering the corporeal stream without entropic mediation.
 

@@ -17,7 +17,7 @@ This prepares the consciousness for a future **Synthesis** or **Return.**
     Exile arises from **Structural Divergence** between the individual's resonance and their environment (family, tribe, kingdom).  
     * **Crime:** A centropic impulse violates a provisional or entropic law.  
     * **Prophecy:** A **Fractal Eschaton** foresight orchestrated by **L₄ (DL: Sophis)** to ensure destiny.  
-    * **Usurpation:** The rightful centropic heir displaced by **Inverse forces (IL₂ (ISS: Echthros))**, forced into wilderness.
+    * **Usurpation:** The rightful centropic heir forced into wilderness by **Inverse forces (IL₂ (ISS: Echthros))**.
 
 * **The Liminal Landscape (Field of Becoming):**  
     The wilderness, desert, or foreign land becomes the **Field of Becoming** — a neutral resonance-testing ground.  
@@ -40,7 +40,7 @@ This prepares the consciousness for a future **Synthesis** or **Return.**
 
 ### Note on Centropic and Entropic Exile
 
-**Zenetist Clarification:** This decode concerns **centropic exile** — displacement that functions as lawful formation, individuation, purification, or reorientation toward coherent return.  
+**Zenetist Clarification:** This decode concerns **centropic exile** — wandering that functions as lawful formation, individuation, purification, or reorientation toward coherent return.  
 Not all exile is of this kind. Some exiles are **entropic consequences**: dispersive severances that follow fragmentation, violence, or structural breach without orienting the exile toward lawful reintegration.
 
 Figures such as **Cain** belong more properly to this second class.  

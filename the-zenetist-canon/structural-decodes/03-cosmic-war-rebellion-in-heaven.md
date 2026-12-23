@@ -97,7 +97,7 @@ But this remains individually achieved integration, not illicitly distributed co
     * **The Centropic Archetypes:** Remain within the Aionic Tree, coherence undisturbed.  
     * **The Inverse Archetypes:** Remain within the Khaonic Tree — IL₄ (IDP / IDL: Psychea / Nyxea), IL₃ (IDS / IDM: Fractus / Mortus), etc.  
       They do not "rule" dissonance — they *are* its foundational, destabilized principles.  
-    * The two domains were never unified. The myth of their separation is the embodied mind's attempt to explain why opposed currents exist.
+    * The two domains are structurally distinct from their emanation onward. The myth of their separation is the embodied mind's attempt to explain why opposed currents exist.
 
 ---
 

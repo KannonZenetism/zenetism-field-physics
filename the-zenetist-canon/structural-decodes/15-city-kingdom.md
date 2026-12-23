@@ -89,11 +89,11 @@ It is a **Collective Soma**, whose architecture, order, and destiny structurally
 
 * **Foundation:** Established by the **Aesir (L₄ (DL: Sophis))** in covenant with the **Vanir (L₄ (DP: Morgis))** after their war — **sovereign law** entering stable integration with **vital reciprocity** within the same layer.
 
-* **Governance:** The **Aesir** hold the axis of **sovereign law (L₄ (DL: Sophis))**; the **Vanir** infuse **vital reciprocity (L₄ (DP: Morgis))** — a stable **Nexus** in which structuring intelligence aligns with archetypal vitality.
+* **Structural Order:** The **Aesir** hold the axis of **sovereign law (L₄ (DL: Sophis))**; the **Vanir** infuse **vital reciprocity (L₄ (DP: Morgis))** — a stable **Nexus** in which structuring intelligence aligns with archetypal vitality.
 
 * **Walls:** Perpetually defended — the eternal work of preserving Centropic coherence in a volatile cosmos.
 
-* **Fate:** Falls at **Ragnarok**, not from internal corruption, but from the **terminal accumulation of cosmic Entropic load** (the "Single Trajectory" reaching its end-phase), fulfilling its purpose through valiant coherence.
+* **Fate:** Collapses at **Ragnarok**, not from internal corruption, but from the **terminal accumulation of cosmic Entropic load** (the "Single Trajectory" reaching its end-phase), fulfilling its purpose through valiant coherence.
 
 ---
 

@@ -59,7 +59,7 @@ It is the operational mechanism of **Centropic Synthesis** at every layer of the
 * **The Union:** A just, fertile reign wherein the field and the king enter lawful alignment.  
     "As above, so below" becomes an operational law.
 
-* **The Dissonance:** If the steward-function enters misalignment — operating from L₂ (SS: Anthra) or L₁ (ES: Soma) instead of through lawful L₃ (DS / DM: Archeus / Noeüs) coherence — he severs the Nexus. This cuts the Land (L₁ (ES: Soma)) off from its source of vitality (L₄ (DP: Morgis)). The absence of this centropic flow manifests as the inverse condition: barrenness (an IL₄ (IDP: Psychea) effect) and disease (an IL₁ (IEM: Mania) state).
+* **The Dissonance:** If the steward-function enters misalignment — operating from L₂ (SS: Anthra) or L₁ (ES: Soma) instead of through lawful L₃ (DS / DM: Archeus / Noeüs) coherence — he severs the Nexus. The Land (L₁ (ES: Soma)) no longer receives the vitality of L₄ (DP: Morgis) through that Nexus. The absence of this centropic flow manifests as the inverse condition: barrenness (an IL₄ (IDP: Psychea) effect) and disease (an IL₁ (IEM: Mania) state).
 
 ### 3. The Church & Christ (Christian Mysticism)
 

@@ -69,7 +69,7 @@ The bifurcated pattern belongs to the archetype as a pattern-class, not to any i
 
 * **Entropic Functions:** Every "gift" Loki gives the Aesir carries a hidden cost that compounds toward Ragnarök.  
     His apparent help is not lawful integration, but inverse intelligence leveraging dependency, breach, and delayed destabilization.  
-    His familiar trickster persona is therefore a surface mask over a deeper entropic architecture.
+    His familiar trickster persona is therefore a surface mask concealing a deeper entropic architecture.
 
 * **Verdict:** **Entropic.**  
     Loki is **IL₄ (IDL: Nyxea)** as inverse architect.  

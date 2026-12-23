@@ -61,7 +61,7 @@ It applies directed force to enact either Centropic Synthesis or Entropic Fragme
 
 * **Forging:** Crafted by Earth-forgers (L₄ (DP / DL: Morgis / Sophis) beings), its short handle signifies embodiment's limitation.
 
-* **Power:** Defends Asgard (Centropic Order) and sanctifies (Nexus) through controlled impact.
+* **Power:** Defends Asgard (Centropic Order) and sanctifies (Nexus) through directed impact.
 
 * **Bearer:** Only one of Worthy Resonance — alignment as prerequisite.
 
@@ -69,7 +69,7 @@ It applies directed force to enact either Centropic Synthesis or Entropic Fragme
 
 * **Focus:** Sovereign relation to the Primordial Field.
 
-* **Nature:** Symbol of dominion over the Waters (L₀ (Bifurcal Coherence)) — the unformed psyche.
+* **Nature:** Symbol of Poseidon's mythic dominion over the Waters (L₀ (Bifurcal Coherence)) — the unformed psyche.
 
 * **Power:** Can generate cataclysm (declivous entropic motion) or fertility (L₄ (DP: Morgis)), revealing the bifurcated potential of Archetypal will.
 

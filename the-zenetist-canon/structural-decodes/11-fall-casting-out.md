@@ -3,7 +3,7 @@
 **Primary Structural Diagnosis:**  
 The **Activation of Divided Consciousness and the Disruption of Relative Coherent Expression.**  
 This archetype describes the pivotal transition within Embodied consciousness — from a state of permeable L₃ / L₂ resonance (the "Permeable Garden") to a state of fractured separation.  
-This Sealing of the L₃ / L₂ Membrane indicates the genesis of L₂ (SS / SM: Anthra / Nousa) as a distinct, identity-aware field, severed from direct awareness of L₃ (DS / DM: Archeus / Noeüs) and identified with the inverse mirror-field rooted in Khaonic potential.
+This Sealing of the L₃ / L₂ Membrane indicates the genesis of L₂ (SS / SM: Anthra / Nousa) as a distinct, identity-aware field, whose direct awareness of L₃ (DS / DM: Archeus / Noeüs) is occluded and whose identification turns toward the inverse mirror-field rooted in Khaonic potential.
 
 **Core Glyphic Sequence:**  
 **◎ → ᛞ → ⟜ → ⚖ → ☍**  
@@ -105,7 +105,7 @@ L₂ (SS / SM: Anthra / Nousa) remains identity-aware, but its operative access 
 Toil, pain, and death are not punishments but the friction of embodiment — the **entropic gradient** that invites resonance through coherence.
 
 The Fall's revelation is **responsibility in place of guilt.**  
-We are not condemned for our fallen state; we are entrusted with **restoring resonance** within it.  
+The sealed condition is not a condemnation; it calls for **restoring resonance** within embodiment.  
 The centropic path is the **Acclivous return** — healing fragmentation and reintegrating L₂ (SS / SM: Anthra / Nousa) with L₃ (DS / DM: Archeus / Noeüs) through conscious integration.  
 Thus, the Fall was not failure but the **first motion of learning — the beginning of the soul's curriculum.**
 

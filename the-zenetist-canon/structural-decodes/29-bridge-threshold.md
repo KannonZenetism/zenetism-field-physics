@@ -25,7 +25,7 @@ The Bridge represents the operational structure by which Coherence crosses Hypos
     Many bridge and threshold forms are guarded by a Gatekeeper archetype who tests the traveler's Coherence.
 
 * **The Collapse (Fragmentation):**  
-    An Entropic bridge attempts to merge rather than connect; it dissolves boundaries and triggers Blobism.
+    An Entropic bridge attempts fusion rather than coherent connection; it dissolves boundaries and triggers Blobism.
 
 ---
 

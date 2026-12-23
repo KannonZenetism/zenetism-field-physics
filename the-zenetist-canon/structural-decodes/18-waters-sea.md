@@ -90,7 +90,7 @@ They symbolize both **Origin** and **Oblivion**, **Womb** and **Tomb** — the v
 They teach that to live is to sail: to traverse the unbounded Psyche with a Vessel of selfhood strong enough to withstand its tides.  
 Cut off from the Waters, one withers in dryness; lost within them, one dissolves into shapelessness.
 
-Their message is **navigation** — dynamic stabilization between immersion and control.  
+Their message is **navigation** — dynamic stabilization between immersion and sovereign direction.  
 The spiritual mariner learns to ride the waves of the Unconscious, guided by **L₃ (DS / DM: Archeus / Noeüs)** as Rudder and Star, crossing from the Shores of Ignorance toward those of Awakening through lawful centropic navigation.  
 Resonance with the Waters is not domination, but **Resonant Alignment** — to move with their pulse while remaining sovereign within their flow.
 

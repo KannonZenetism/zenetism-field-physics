@@ -55,7 +55,7 @@ The Crown of Life signifies fulfilled centropic integration, including the reali
 
 * **Focus:** The Integration of Upper and Lower Kingdoms.
 
-* **Function:** The Red and White Crowns symbolize the unification of Two Realms (Structured Pairs). The Pharaoh, culturally elevated to incarnate L₅ (EOB: Theon), operatively embodies L₄ (DL: Sophis) synthesis of Heaven and Earth, Order and Motion.
+* **Function:** The Red and White Crowns symbolize the integration of Two Realms (Structured Pairs). The Pharaoh, culturally elevated to incarnate L₅ (EOB: Theon), operatively embodies L₄ (DL: Sophis) synthesis of Heaven and Earth, Order and Motion.
 
 ### 3. The Vajra Crown (Tibetan Buddhism)
 

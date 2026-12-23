@@ -19,10 +19,10 @@ They constitute the **Pure Forms of Relationship** that precede and condition al
 
 * **One (1) — L₅ (EOB: Theon):**  
     Primordial Emanation; Singularity in expression.  
-    Symbol of Centropic origin, Sovereign Awareness, and Axial Being.
+    Symbol of the first centropic hypostasis, Sovereign Awareness, and Axial Being.
 
 * **Two (2) — Bifurcation:**  
-    First manifest division within structured relation, not the primordial polarity itself.  
+    First manifest differentiation within structured relation, distinct from the L₀ paired root-registers.  
     Symbol of the Soul / Mind bifurcation, the Morgic / Sophic split, and the emergence of paired differentiation within the Lattice.
 
 * **Three (3) — Synthesis:**  
@@ -51,7 +51,7 @@ They constitute the **Pure Forms of Relationship** that precede and condition al
 
 * **Formula:** \( 1 \times 3 = 3 \) — the One God (L₅ (EOB: Theon)) as triune relation: Father (the underdetermined Father-referent), Son (Expression), Spirit (Connection).
 
-* **Meaning:** Ultimate Reality is not static Unity but Dynamic Relationship — Being as Synthesis.
+* **Meaning:** Ultimate Reality is not static "unity" but Dynamic Relationship — Being as Synthesis.
 
 ### 2. The Tetragrammaton & Ten Sefirot (Kabbalah)
 

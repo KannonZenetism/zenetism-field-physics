@@ -25,7 +25,7 @@ It represents a vast, self-sustaining distortion: a **lawful entropic system** t
     It builds a **dark kingdom** of inverse order — **Misaligned Harmony sustaining Fragmentation.**
 
 * **The Hoarder / The Blockader (Nekronic Shadow — Entropic Mirroring of Theonic Contour):**  
-    The Beast blocks, binds, or hoards — guarding treasures, sources, or paths.  
+    The Beast blocks, binds, or hoards — guarding treasures, points of replenishment, or paths.  
     This represents the **Entropic seizure** of vitality (L₄ (DP: Morgis)), potential, or **Nexus** pathways.  
     It is the **Nekronic Shadow**, embodiment of possessive fixation.
 
