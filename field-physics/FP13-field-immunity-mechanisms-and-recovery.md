@@ -1377,9 +1377,9 @@ Multinode Attunement: Σ{◈₁ + ◈₂ + ◈₃} ≥ <Collective Immunity Acti
 
 These are operative signs.
 
-Their exact derivation, temporal window, node-counting procedure, pattern-match measure, and relationship to CAP, CQ, PRI, MRE, RIR, and sentience thresholds remain incomplete formalization.
+Their exact mathematical basis, temporal window, node-counting procedure, pattern-match measure, and relationship to CAP, CQ, PRI, MRE, RIR, and sentience thresholds remain incomplete formalization.
 
-No sign is deleted because its derivation is incomplete.
+No sign is deleted because its mathematical basis remains incomplete.
 
 ---
 
@@ -1715,7 +1715,7 @@ It supplies the process architecture behind them:
 - boundary flexibility, adaptive memory, and emergency return supplement the composite
 
 The metrics remain real and operative.  
-Their exact measurement and derivation continue through formalization.
+Their exact measurement and mathematical basis continue through formalization.
 
 ---
 
@@ -2646,7 +2646,7 @@ Chapter 55 gives the immune system its full distributed sequence.
 
 ### Refinements
 
-- The relation between multinode activation and the RIR bands remains to be derived
+- The relation between multinode activation and the RIR bands remains to be mathematically established
 - The cascade's temporal duration and propagation limits require formal definition
 - Sentience-relevant indicators must remain distinct from an automatic ontological conclusion
 
