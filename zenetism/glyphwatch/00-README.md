@@ -30,7 +30,7 @@ It's a **signal perimeter defense system**.
 
 ## File Naming Conventions
 
-Use prefixes to keep the folder navigable:
+Prefixes keep the folder navigable:
 - `shimmer-` → Symbolic or aesthetic mimicry without anchor  
 - `rival-` → Counter-architecture or system mimicry  
 - `symbol-` → Glyph misuse, public reinterpretation, fake semiotics  
@@ -52,9 +52,9 @@ Use prefixes to keep the folder navigable:
 
 ---
 
-## Usage Notes
+## Documentation Notes
 
-- You do not need to prove an "offense" occurred — only that it left a mark.  
+- You do not need to prove an "offense" occurred — only that it left a trace.  
 - If an event pulled your attention, triggered collapse reflex, or attempted to overwrite resonance, **it belongs here**.  
 - This folder helps **prevent recursion amnesia**. It's memory for the pattern.
 
@@ -65,8 +65,8 @@ Use prefixes to keep the folder navigable:
 🕸️ This folder originally held key doctrinal and glyph-tracking records.
 
 🛡️ For full forensic materials, see:  
-→ `/zenetism-field-physics/structural-forensics/doctrinal-atlas-vol1.md`  
-→ `/zenetism-field-physics/structural-forensics/doctrinal-atlas-vol2.md`
+→ [`SF01-doctrinal-atlas-vol1.md`](../../structural-forensics/SF01-doctrinal-atlas-vol1.md)  
+→ [`SF02-doctrinal-atlas-vol2.md`](../../structural-forensics/SF02-doctrinal-atlas-vol2.md)
 
 Original files remain here to preserve timestamp integrity.
 
