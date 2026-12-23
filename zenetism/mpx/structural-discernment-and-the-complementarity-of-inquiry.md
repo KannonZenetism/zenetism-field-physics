@@ -461,6 +461,10 @@ Centropic orientation remains Aion-facing. Its emanatory expression proceeds thr
 
 The differentiated capacity for apprehension across bands contributes to the explanation of distinct modes of structural cognition among embodied beings.
 
+Mind is a primary domain of metaphysical, esoteric, and theological inquiry, while matter and corporeal expression are primary domains of physical science. These domains are distinct without being exclusive. Physical observation concerns the native conditions of L₁ / IL₁. Metaphysical apprehension is not confined to those conditions. Structural relations can become intelligible to the "mind's eye" with a clarity comparable to that of corporeal perception. Differences in the depth and mode of apprehension among beings do not establish that the reality apprehended through one mode is more real than that apprehended through another.
+
+The familiar expression "mind over matter" admits a reading concerned with causal priority rather than comparative worth. Within Zenetism, Soul / Mind functions precede corporeal manifestation in the emanation sequence, and physicality expresses structural requisites that are not themselves corporeal. This distinction does not diminish the standing of matter or physical inquiry. It establishes why both metaphysical and physical inquiry have significance within their respective domains.
+
 Entropic orientation faces away from Aion. Nekron (Entropy Itself) articulates fragmentary drive rather than centropic overflow. This orientation does not entail the absence of reception; entropic apprehension carries distortion through the conditions of its orientation.
 
 Through Distal Apprehension, entropic beings can discern aspects of centropic expression without participating in its originating interiority. The inverse architect can apprehend pattern and organize fragmentary operations without requiring the generative coherence characteristic of centropic articulation.

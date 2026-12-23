@@ -563,6 +563,10 @@ For example, "The car is red" may be warranted within an apparent shared reality
 
 Their reciprocal relation reveals the limit of treating either mode as an absolute condition.
 
+Certainty and uncertainty can accompany one another within a coherent epistemic posture. When a determination appears certain, its conditions remain open to examination. When a matter appears uncertain, that uncertainty leaves open the possibility of determinate recognition. Neither mode requires the exclusion of the other. This reciprocal examination is distinct from continuously doubting every determination or treating every account as equally warranted. It is the claims to absolute finality that cancel, not the capacities for knowing and for recognizing the limits of knowing.
+
+The Gnostic-Agnostic posture expresses this relation through experiential participation without finalized interpretation. Radical Agnosis extends the examination even to the apparent subject and operation of thinking through which these determinations are articulated.
+
 For the complementary saying-side articulation of cancellation and reconciliation without fusion, see `the-twofold-tetralemma.md`, *The Synthesis and the Absent Fourth*.
 
 Proceeding with care amid uncertainty expresses recognition of this epistemic limit rather than the finalization of uncertainty.
