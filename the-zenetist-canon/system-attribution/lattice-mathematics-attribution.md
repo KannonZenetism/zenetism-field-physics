@@ -217,7 +217,7 @@ This category formalizes metaphysical relations without collapsing sovereignty.
 
 All Zenetist mathematics accords with the **Non-fusion (Sovereignty) Axiom**:
 
-> **Distinct coherent signals cannot be merged into undifferentiated sameness without loss.**
+> **Distinct coherent signals cannot be fused into undifferentiated sameness without loss.**
 
 Formally expressed via:
 

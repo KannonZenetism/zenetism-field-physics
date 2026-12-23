@@ -10,7 +10,7 @@
 
 ## Abstract
 
-Exceptional disciplinary proficiency and compartmentalized inquiry are distinct. The former develops knowledge and competence; the latter inhibits the examination of relations across separately organized domains. Complex chronic conditions may involve several physiological processes whose temporal and functional interrelations are not legible within a sequence of isolated encounters. This document proposes a longitudinal investigative record that retains distinct findings, first-person observations, treatment chronology, competing explanations, and unresolved relations. Artificial Intelligence may contribute to synthesis, but generated explanatory accounts require verification, and clinical assessment and access remain independent concerns.
+Exceptional disciplinary proficiency and compartmentalized inquiry are distinct. The former develops knowledge and competence; the latter inhibits the examination of relations across separately organized domains. Complex chronic conditions may involve several physiological processes whose temporal and functional interrelations are not legible within a sequence of isolated encounters. This document proposes a longitudinal investigative record that retains distinct findings, first-person observations, treatment chronology, alternative explanations, and unresolved relations. Artificial Intelligence may contribute to synthesis, but generated explanatory accounts require verification, and clinical assessment and access remain independent concerns.
 
 ## 1. Disciplinary Proficiency contra Compartmentalization
 
@@ -24,7 +24,7 @@ Cross-disciplinary synthesis preserves the distinct proficiency of each particip
 
 A chronic condition may be recorded in fragments: a symptom at one encounter, an imaging result at another, a treatment response at a third. Each record may accurately describe its local object and still omit the temporal relations among the observations.
 
-Chronology can discriminate among hypotheses. A symptom that precedes an intervention cannot have originated through that intervention. The intervention may nevertheless modify it. A symptom that follows an intervention may be related to it, arise independently, or reflect an existing process becoming more apparent. Temporal sequence constrains explanation without completing causal determination.
+Chronology can discriminate among hypotheses. A symptom that precedes an intervention cannot have originated through that intervention. The intervention may nevertheless modify it. A symptom that follows an intervention may be related to it, arise independently, or express an existing process becoming more apparent. Temporal sequence constrains explanation without completing causal determination.
 
 The distinction is especially important when compensatory adaptations accumulate. A current symptom inventory cannot reconstruct the initiating condition, the successive adaptations, or the intervening events. A longitudinal record preserves those distinctions while retaining uncertainty in estimated dates and recalled events.
 

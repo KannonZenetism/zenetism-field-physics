@@ -16,7 +16,7 @@ Connective tissue participates in anatomical continuity, mechanical transmission
 
 A connective tissue arrangement can extend across anatomical regions while retaining differentiation among its constituents. Layers, attachments, septa, sheaths, and interfaces participate in different mechanical relations. Some restrict displacement; others accommodate movement between adjoining structures. A boundary may therefore participate in both separation and connection.
 
-The nomenclature of fascia reflects different scopes of anatomical description. The Fascia Nomenclature Committee distinguishes the narrower anatomical term "a fascia" from its broader term "the fascial system." Stecco and colleagues propose classifying the body-wide arrangement of connective tissue layers and interfaces as an anatomical system. Sharkey disputes that classification. [E1](https://pubmed.ncbi.nlm.nih.gov/28167173/), [E2](https://pubmed.ncbi.nlm.nih.gov/39814456/), and [E3](https://pubmed.ncbi.nlm.nih.gov/42458875/).
+The nomenclature of fascia expresses different scopes of anatomical description. The Fascia Nomenclature Committee distinguishes the narrower anatomical term "a fascia" from its broader term "the fascial system." Stecco and colleagues propose classifying the body-wide arrangement of connective tissue layers and interfaces as an anatomical system. Sharkey disputes that classification. [E1](https://pubmed.ncbi.nlm.nih.gov/28167173/), [E2](https://pubmed.ncbi.nlm.nih.gov/39814456/), and [E3](https://pubmed.ncbi.nlm.nih.gov/42458875/).
 
 The present inquiry concerns specified connective tissue relations irrespective of the resolution of that nomenclatural question. Its empirical scope is physical realization within L₁ / IL₁. The distinction between physical operation and a native structural principle follows `SN12-neural-dynamics-and-embodied-cognitive-architecture.md` §4. Anatomical continuity is not native Coherence, and physiological impairment establishes no essential orientation.
 
@@ -34,7 +34,7 @@ The present inquiry concerns specified connective tissue relations irrespective 
 
 The continuity of an anatomical arrangement establishes possible relations for mechanical investigation. The magnitude and direction of force transmission depend on the actual material and loading conditions. A connected tissue can accommodate displacement at one interface while transmitting load through another.
 
-Displacement, deformation, stiffness, and transmitted force describe distinct quantities. A measurement of tissue motion may establish a mechanical relation without quantifying the force conveyed through it. An observed restriction of movement may reflect tissue properties, active muscular recruitment, joint conditions, or their interaction.
+Displacement, deformation, stiffness, and transmitted force describe distinct quantities. A measurement of tissue motion may establish a mechanical relation without quantifying the force conveyed through it. An observed restriction of movement may arise from tissue properties, active muscular recruitment, joint conditions, or their interaction.
 
 ## 3. Selected Human Evidence
 
@@ -60,7 +60,7 @@ A histological investigation of human superficial fascia identified nerve fiber 
 
 The presence of innervation establishes an anatomical basis for investigating sensory participation. The physiological response to loading, the experience of discomfort, and subsequent changes in motor recruitment are further relations requiring functional evidence.
 
-Mechanical transmission and sensory signaling can occur concurrently. Their consequences may differ in spatial extent and temporal course. A change in a distant movement pattern may reflect a neural response to a local disturbance rather than direct tensile loading at the distant locus.
+Mechanical transmission and sensory signaling can occur concurrently. Their consequences may differ in spatial extent and temporal course. A change in a distant movement pattern may express a neural response to a local disturbance rather than direct tensile loading at the distant locus.
 
 ## 4. Distributed Consequences and Compensatory Adaptation
 
@@ -98,7 +98,7 @@ The investigation follows the measurement distinctions in `anatomical-integrity-
 | Temporal continuation | Acute response, recurrent alteration, cumulative adaptation, and recovery |
 | Evidentiary scope | Measurement limitations, alternative explanations, and findings that would distinguish them |
 
-The longitudinal record should distinguish the interval of an immediate mechanical response from the duration of an acquired adaptation. Changes following a disturbance may reflect tissue remodeling, changed movement, or independent pathology. Evidence of temporal succession guides inquiry into these alternatives while leaving their causal distinction subject to investigation.
+The longitudinal record should distinguish the interval of an immediate mechanical response from the duration of an acquired adaptation. Changes following a disturbance may arise from tissue remodeling, changed movement, or independent pathology. Evidence of temporal succession guides inquiry into these alternatives while leaving their causal distinction subject to investigation.
 
 Appropriate assessment can incorporate naturally occurring variation and clinically indicated observations. The inquiry requires no deliberate symptom provocation, forceful manipulation, or unsupervised intervention. Serious or progressive neurological findings warrant timely clinical assessment independently of any proposed connective tissue mechanism.
 

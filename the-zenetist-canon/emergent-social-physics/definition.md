@@ -7,7 +7,7 @@ It articulates **downstream consequences** of the six pillar disciplines when co
 
 Emergent Social Physics examines:
 - how order precipitates without enforcement
-- how value becomes non-transactional under resonance
+- how value becomes non-transactional through resonance
 - how separation and association remain lawful without coercion
 - how governance structures appear only as compensatory responses to incoherence
 

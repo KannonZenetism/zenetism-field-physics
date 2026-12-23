@@ -50,7 +50,7 @@ An experimental study of 12 healthy men found increased heart rate and plasma ad
 
 Another investigation compared responses to rectal distension in 27 participants with non-constipated irritable bowel syndrome (IBS) and 33 healthy comparison participants. The low-to-high-frequency ratio of heart rate variability (LF/HF) varied across the experimental conditions in the comparison group, with a blunted response in the non-constipated IBS group. The high-frequency component showed no significant group-by-condition interaction. [D4](https://pubmed.ncbi.nlm.nih.gov/31089154/). LF/HF expresses a relation between two frequency bands of heart rate variability. Its interpretation as an indirect index of autonomic activity depends on the measurement conditions and the physiological processes contributing to each band.
 
-Visceral stimulation, pain, and autonomic expression can therefore participate in one investigable relation. A particular response may reflect adaptive regulation rather than pathology. Its clinical meaning depends on magnitude, duration, the accompanying physiological conditions, and the consequences for function.
+Visceral stimulation, pain, and autonomic expression can therefore participate in one investigable relation. A particular response may express adaptive regulation rather than pathology. Its clinical meaning depends on magnitude, duration, the accompanying physiological conditions, and the consequences for function.
 
 ### 3.3 Neural Convergence and Cross-sensitization
 

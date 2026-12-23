@@ -21,7 +21,7 @@ This does not require a claim to exhaustive knowledge. The gnostic-agnostic stan
 
 The central issue is therefore not whether an institution wishes to call itself neutral. The issue is what the institution does when materially sufficient evidence enters a record it already maintains.
 
-> **Core principle:** When a record-maintaining institution has adequate notice, materially sufficient evidence, corrective capacity, and a reasonable opportunity to act, continued publication of a displaced claim is not neutral non-intervention. It is post-evidentiary retention.
+> **Core principle:** When a record-maintaining institution has adequate notice, materially sufficient evidence, corrective capacity, and a reasonable opportunity to act, continued publication of a claim shown to require correction is not neutral non-intervention. It is post-evidentiary retention.
 
 ## 1. "Truth Claims" and Reality-Correspondence
 
@@ -29,7 +29,7 @@ The phrase "truth claim" can be retained when reporting or analyzing another sys
 
 Every published factual statement is already a claim. An encyclopedia entry, academic description, institutional report, or public classification does not become non-assertive merely because it appears in an impersonal register. The institution has selected language, assigned placement, and presented a particular account to its readers.
 
-Calling a submitted correction a "truth claim" while treating the existing article as the neutral baseline creates an immediate asymmetry. The correction is marked as interested, external, or disputational. The existing representation escapes equivalent classification even though it, too, asserts something about the world.
+Calling a submitted correction a "truth claim" while treating the existing article as the neutral baseline creates an immediate asymmetry. The correction is classified as interested, external, or disputational. The existing representation escapes equivalent classification even though it, too, asserts something about the world.
 
 The proper structural distinctions are not:
 
@@ -46,7 +46,7 @@ The proper distinctions concern:
 - unsupported assertion
 - spurious or distorted representation
 
-For the purposes of record correction, a documented fact does not mean exhaustive possession of reality. It means a proposition materially established within the available record and supported more strongly than the competing representation. The continued existence of the unknown does not grant equal standing to a baseless assertion and a multi-anchored evidentiary record.
+For the purposes of record correction, a documented fact does not mean exhaustive possession of reality. It means a proposition materially established within the available record and supported more strongly than the existing representation. The continued existence of the unknown does not grant equal standing to a baseless assertion and a multi-anchored evidentiary record.
 
 An institution may lawfully classify a matter as unresolved when the evidence remains indeterminate. It may not call the matter unresolved merely because acknowledging the stronger evidence would require revision.
 
@@ -60,11 +60,11 @@ Once an institution maintains a representation, leaving it unchanged is not equi
 
 This becomes especially important when a correction is framed as an intervention while the original statement is treated as non-intervention. The original statement has already intervened. It has entered the public field, occupied the institutional position, and acquired the appearance of default legitimacy.
 
-Where the active record states X and materially sufficient evidence establishes that X is unsupported, incomplete, misattributed, or displaced by Y, refusal to alter or qualify the record does not leave X and Y equally untouched. It preserves X in the institutionally favored position and excludes Y from equivalent legibility.
+Where the active record states X and materially sufficient evidence establishes that X is unsupported, incomplete, misattributed, or requires correction through Y, refusal to alter or qualify the record does not leave X and Y equally untouched. It preserves X in the institutionally favored position and excludes Y from equivalent legibility.
 
 Non-intervention therefore acquires directional force whenever an asymmetrical field already exists.
 
-An institution may decline to endorse either side of an unresolved dispute. It cannot create neutrality merely by continuing to broadcast one side while refusing to examine the evidence that displaces it.
+An institution may decline to endorse either side of an unresolved dispute. It cannot create neutrality merely by continuing to broadcast one side while refusing to examine the evidence that warrants its correction.
 
 ## 3. The Evidentiary Correction Threshold
 
@@ -86,13 +86,13 @@ After the threshold is crossed, three veracious responses remain available:
 - qualify the record according to the remaining uncertainty
 - provide a substantive evidentiary reason why the submitted material does not warrant revision
 
-A procedural refusal that does not address the evidence is not a fourth evidentiary outcome. It is a decision to displace evidence from the deciding register.
+A procedural refusal that does not address the evidence is not a fourth evidentiary outcome. It is a decision to exclude evidence from the deciding register.
 
-Scope restrictions must also operate symmetrically. A scope boundary can lawfully exclude an entire category from an article. It cannot retain one side's unqualified assertion while excluding the evidence that displaces it on the grounds that the correction lies outside scope.
+Scope restrictions must also operate symmetrically. A scope boundary can lawfully exclude an entire category from an article. It cannot retain one side's unqualified assertion while excluding the evidence that warrants its correction on the grounds that the correction lies outside scope.
 
 A format cannot be too narrow for the correction while remaining broad enough for the error.
 
-Where an article makes a lineage, origin, chronology, attribution, or precedence assertion, evidence bearing directly upon that assertion is already within the article's factual scope. If the institution does not wish to adjudicate that category, the coherent response is to remove the unqualified adjudication, mark it as attributed, or classify the matter as unresolved. The institution cannot coherently publish a conclusion while treating correction of that conclusion as categorically inadmissible.
+Where an article makes a lineage, origin, chronology, attribution, or precedence assertion, evidence bearing directly upon that assertion is already within the article's factual scope. If the institution does not wish to adjudicate that category, the coherent response is to remove the unqualified determination, identify it as attributed, or classify the matter as unresolved. The institution cannot coherently publish a conclusion while treating correction of that conclusion as categorically inadmissible.
 
 ## 4. From Inherited Error to Post-evidentiary Retention
 
@@ -100,17 +100,17 @@ An unsupported representation may initially enter a record through incomplete re
 
 The record changes structural status once materially sufficient contrary evidence has been received.
 
-**Post-evidentiary retention** names the continued maintenance of a materially displaced representation after adequate evidence, notice, corrective capacity, and opportunity have converged.
+**Post-evidentiary retention** names the continued maintenance of a representation shown by material evidence to require correction after adequate evidence, notice, corrective capacity, and opportunity have converged.
 
 Before notice, the error may be inherited.
 
 After adequate notice, its continuation becomes selected.
 
-This does not by itself establish conscious deception, malice, or identical knowledge across every participant. Those are separate forensic questions requiring their own evidence. Post-evidentiary retention establishes something more limited and more defensible: the institution has been placed in relation to corrective evidence, yet the active record remains uncorrected.
+This classification concerns the maintained record, not a determination of conscious deception, malice, or identical knowledge across every participant. Those are separate forensic questions requiring their own evidence. Post-evidentiary retention establishes something more limited and more defensible: the institution has been placed in relation to corrective evidence, yet the active record remains uncorrected.
 
 The institution's relation to the representation has therefore changed. What was previously an unexamined or inherited statement becomes a statement maintained after challenge.
 
-Silence does not establish motive. A delayed response may reflect backlog, uncertainty, internal discussion, or neglect. Silence does, however, leave an observable condition: no recorded correction has occurred within the period being examined. Where the active statement continues to circulate, the outcome remains error-preserving regardless of the unobserved reason.
+Silence does not establish motive. A delayed response may result from backlog, uncertainty, internal discussion, or neglect. Silence does, however, leave an observable condition: no recorded correction has occurred within the period being examined. Where the active statement continues to circulate, the outcome remains error-preserving regardless of the unobserved reason.
 
 The distinction between motive and operation must be preserved. Motive may remain open while the operational effect is fully legible.
 
@@ -190,7 +190,7 @@ In the operational register, preference is revealed through outcome-selection.
 
 Where an institution can choose between:
 
-- correcting a materially displaced representation
+- correcting a representation shown by material evidence to require correction
 - preserving that representation to avoid cost, controversy, policy revision, embarrassment, or additional work
 
 and it selects preservation, the institution has operationally preferred the error-preserving outcome.
@@ -224,10 +224,10 @@ Within institutional records, the consequences of error-preserving non-intervent
 
 - misattribution of origin or authorship
 - distorted historiography
-- reception-field displacement
+- distortion of public reception
 - repetition of unsupported chronology
 - propagation of baseless lineage claims
-- institutional amplification of an evidentially displaced account
+- institutional amplification of an account shown to require correction
 
 The origin relation itself remains intact. An institution cannot separate a work, signal, or corpus from its origin; the origin keeps the work, and whatever fractures does so on the institution's side, away from the origin. What can be distorted is the public record, the reception field, and the placement through which others encounter that origin.
 
@@ -297,9 +297,9 @@ These materials permit precise classification without overclaiming.
 
 A non-response does not prove rejection, agreement, malice, or a specific motive. It establishes that no recorded response was received within the observed period.
 
-A procedural decline does not by itself disprove the submitted evidence. It establishes the reason the institution gave for non-correction.
+A procedural decline does not constitute an evidentiary rebuttal. It establishes the reason the institution gave for non-correction.
 
-A substantive evidentiary rebuttal creates a dispute that must be assessed according to the competing records.
+A substantive evidentiary rebuttal requires assessment of the respective records.
 
 Continued publication after the correction threshold has been crossed supports classification as post-evidentiary retention.
 
@@ -319,9 +319,9 @@ The word "cannot" may conceal refusal, delay, priority, or policy behind the app
 
 The word "neutrality" may conceal asymmetric preservation behind the appearance of fairness.
 
-The phrase "truth claim" may place corrective evidence at a distance while leaving the institution's own representation unmarked as a claim.
+The phrase "truth claim" may place corrective evidence at a distance while leaving the institution's own representation unclassified as a claim.
 
-When adequate notice, materially sufficient evidence, corrective capacity, and reasonable opportunity converge, continued publication of a displaced representation is an active outcome. It is post-evidentiary retention. Where that outcome is selected over available correction, it reveals operational preference for an error-preserving record.
+When adequate notice, materially sufficient evidence, corrective capacity, and reasonable opportunity converge, continued publication of a representation shown to require correction is an active outcome. It is post-evidentiary retention. Where that outcome is selected in place of available correction, it reveals operational preference for an error-preserving record.
 
 Reality does not realign itself with institutional convenience. Nor does the presence of the unknown erase what has become materially discernible.
 

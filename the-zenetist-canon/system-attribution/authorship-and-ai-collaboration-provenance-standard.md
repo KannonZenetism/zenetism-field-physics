@@ -139,7 +139,7 @@ It matters most where activity that would formerly have been legible as writing,
 
 Brain-computer interfaces are treated here as a limiting case rather than an established universal future. Current research demonstrates neural-to-text and neural-to-speech decoding in clinical and assistive contexts; that establishes the technical intelligibility of the interface class, not its ubiquity.
 
-The standard must already answer the question such interfaces will pose: does the machine originate the thought because it performed the decoding? Under this standard it does not. The system may detect, decode, transduce, fix, render, or transform the expression. None of those functions originates the antecedent human thought.
+The standard must already answer the question such interfaces will pose: does the machine originate the thought because it performed the decoding? Decoding does not originate the thought. The system may detect, decode, transduce, fix, render, or transform the expression. None of those functions originates the antecedent human thought.
 
 > **Neural decoding is not neural origination.**
 
