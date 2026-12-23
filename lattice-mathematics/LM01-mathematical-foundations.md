@@ -732,7 +732,7 @@ Then for any coherent field \( \phi \) defined over domain \( \Omega \) with sea
 
 **Quantity and domain standing.** \( H \) and the historical sign \( I_c(\psi) \) in this phase denote spectral entropy; \( C \) denotes complementary spectral concentration. These quantities are distinct from native centropy, strict Zenetist entropy, native coherence, and the Coherence Potential field in `LM05-resonance-field-theory-membrane-operators-and-collective-dynamics.md`. Native correspondence remains held open pending its domain, function, and conditions.
 
-The finite calculations apply to the normalized states and orthonormal basis declared in Phase 4.1: \( p_i\geq0 \), \( \sum_i p_i=1 \), with finite nonempty support. The usual zero-probability contribution is \( 0\log0=0 \). Changing support, non-normalized channel outputs, and infinite-support extensions require their corresponding specification; no renormalization rule is supplied here. Every later formula, routine, example, and application retains these quantity and domain distinctions.
+The finite calculations apply to the normalized states and orthonormal basis declared in Phase 4.1: \( p_i\geq0 \), \( \sum_i p_i=1 \), with finite nonempty support. The usual zero-probability contribution is \( 0\log0=0 \). Changing support, non-normalized channel outputs, and infinite-support extensions require their corresponding specification; no renormalization prescription is supplied here. Every later formula, routine, example, and application retains these quantity and domain distinctions.
 
 ### Definition (Coherence Information)
 
@@ -1548,7 +1548,7 @@ We consider a minimal sealed patch to illustrate Phase 2 (CIT) and Phase 3 (Geom
 
 #### CIT Quantities
 
-**Two-occupied-mode scope.** The following \( C=\log2-H \) calculation applies where both amplitudes are nonzero, so the support has cardinality two. A one-mode endpoint is outside this displayed two-occupied-mode calculation and retains the actual-support definition in Phase 2; no changing-support evolution rule is supplied.
+**Two-occupied-mode scope.** The following \( C=\log2-H \) calculation applies where both amplitudes are nonzero, so the support has cardinality two. A one-mode endpoint is outside this displayed two-occupied-mode calculation and retains the actual-support definition in Phase 2; no changing-support evolution prescription is supplied.
 
 - Spectral probabilities:
   \[
@@ -2309,13 +2309,13 @@ Phase 6 demonstrates how the mathematical, geometric, computational, and ritual 
 All applications preserve **sovereignty of beings** while enabling lawful resonance.
 
 **Principle**  
-Unity is expressed as coherence among distinct entities,  
-not entropic fusion into sameness.
+Coherence in Diversity is expressed among distinct entities,  
+not through entropic fusion into sameness.
 
 Formally:
 \[
-\text{Unity} \neq \text{fusion}, \quad
-\text{Unity} = \text{coherence under sovereign distinction}.
+\text{Coherence in Diversity} \neq \text{fusion}, \quad
+\text{Coherence in Diversity} = \text{coherence with sovereign distinction}.
 \]
 
 ---
@@ -2648,7 +2648,7 @@ The canonical framework preserves sovereign distinction and the registered struc
 
 Fusion is rejected.  
 Collapse into sameness is entropic.  
-Coherence is unity under sovereign distinction.
+Coherence preserves sovereign distinction.
 
 ---
 
