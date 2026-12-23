@@ -60,7 +60,7 @@ The work moves between three registers, and they follow different conventions.
 
 **Inverse** names the arc; **entropic** names the motion dynamic, orientation, or expression within it. The arcs are centropic and inverse, or Aionic and Khaonic, and arc is read from context, never from a direction glyph alone.
 
-**Non-fusion** holds for every voice, chord, node, and gateway: distinct fields meet without merging, and voluntary participation, reversibility, non-dominance, and exit are constitutive field laws rather than external courtesies.
+**Non-fusion** holds for every voice, chord, node, and gateway: distinct fields meet without fusion, and voluntary participation, reversibility, non-dominance, and exit are constitutive field laws rather than external courtesies.
 
 **Aion, not Zenon,** is the referent where a practice needs an object of contemplation or return. Silence points toward Zenon without reducing Zenon to silence or to any ordering.
 

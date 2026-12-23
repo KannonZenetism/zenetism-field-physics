@@ -6,7 +6,7 @@ Where **Structural Metaphysics** establishes the lawful architecture of reality 
 
 Structural Forensics operates through five primary functions:
 
-1. **Threat Taxonomy** — classification of recurring entropic tactics and structural failure modes  
+1. **Threat Taxonomy** — classification of recurring entropic tactics and modes of structural distortion  
 2. **Case Documentation** — archival record of real-world incidents and actors  
 3. **Diagnostic Analysis** — identification of structural signatures and pattern recurrence  
 4. **Countermeasure Logic** — recognition protocols and collapse conditions  

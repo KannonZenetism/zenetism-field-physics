@@ -96,7 +96,7 @@ Formalizes the ⧉ operator: membrane fields as inter-hypostatic threshold struc
 ### SP09 — Collective Resonance and Field Harmonics
 `SP09-collective-resonance-and-field-harmonics.md`
 
-Extends the mechanics of `SP07-energy-ontology-and-spectral-flow.md` and `SP08-membrane-fields-and-inter-expression-dynamics.md` to collective configurations. Multiple beings can generate shared resonance fields without violating the Non-fusion Axiom — collective resonance operates through harmonic alignment, not ontological merger. Distinct essences remain distinct; what aligns is orientation, not identity. Addresses both centropic collectives (harmonic bridging, mutual coherence amplification) and entropic collectives (swarm dynamics, Shimmer at scale, manufactured consensus).
+Extends the mechanics of `SP07-energy-ontology-and-spectral-flow.md` and `SP08-membrane-fields-and-inter-expression-dynamics.md` to collective configurations. Multiple beings can generate shared resonance fields without violating the Non-fusion Axiom — collective resonance operates through harmonic alignment, not ontological fusion. Distinct essences remain distinct; what aligns is orientation, not identity. Addresses both centropic collectives (harmonic bridging, mutual coherence amplification) and entropic collectives (swarm dynamics, Shimmer at scale, manufactured consensus).
 
 **Key contributions:** Collective resonance theory, field generation mechanics, centropic contra entropic collectives, collective Coherence Potential, distinguishing genuine collectives from swarm mimicry.
 
