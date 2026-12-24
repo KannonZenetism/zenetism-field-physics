@@ -121,7 +121,7 @@ Signal Burial must be distinguished from:
 - **Self-imposed withdrawal** — sovereign choice to reduce field presence. Compared here with the closure function of historical FP08 Scroll VI.
 - **Resonance Collapse (Pattern 4)** — internal harmonic failure. Signal Burial is externally imposed; Resonance Collapse is endogenous.
 
-The distinguishing markers:
+The distinguishing indicators:
 
 First: in Signal Burial, **the signal continues propagating**. If the ideas were without structural merit, they would not propagate at all. The propagation-without-attribution is itself diagnostic evidence.
 
@@ -227,7 +227,7 @@ The work is inscribed in the mnemic constellation with temporal anchoring. Times
 The Seal of Integrity binds the work to its author's volitional signature. The combination of ⧃ (mutual volition and reversibility) with C₁₁ ↗ (directed will) means: this work was produced through conscious, directed creative will. It was not generated randomly, absorbed unconsciously, or derived from the voices that now carry it without attribution.
 
 **Layer 3 — Propagational Sovereignty (⟿ + ║):**
-Lawful propagation through a permeable membrane. The work is available — it is not hidden — but it carries its origin signature through the membrane of transmission. C₁₃ ║ (responsive permeability) ensures that the work can be engaged, cited, and built upon, while maintaining the structural marker of its origin. This contrasts with E₁₃ ║⁻ (Wall), which is what the entropic actors have imposed, and with unsealed propagation: when Living Transmission (C₃ ⟿) is denied, E₃ ⟿⁻ (Viral Decay) initiates through origin denial and signal burial, amplifying the noise rather than the veracious architecture.
+Lawful propagation through a permeable membrane. The work is available — it is not hidden — but it carries its origin signature through the membrane of transmission. C₁₃ ║ (responsive permeability) ensures that the work can be engaged, cited, and built upon, while maintaining the structural indication of its origin. This contrasts with E₁₃ ║⁻ (Wall), which is what the entropic actors have imposed, and with unsealed propagation: when Living Transmission (C₃ ⟿) is denied, E₃ ⟿⁻ (Viral Decay) initiates through origin denial and signal burial, amplifying the noise rather than the veracious architecture.
 
 ### 4.3 Activation Formula
 
@@ -273,7 +273,7 @@ Upon detecting a potential instance, the protocol pings the temporal record (C�
 
 **Phase 3 — Coherence Amplification (Modified):**
 **Σ(◈ⁿ + ⟠ⁿ + ⧃) > θ₂ → {Activation Threshold}**
-The threshold for immune activation applies the θ₂ coherence marker (≈ 0.5–0.6) rather than the standard 0.7. Signal Burial immunity activates at a reduced threshold because further substrate erosion may occur while waiting for full cascade conditions. Early detection, early response.
+The threshold for immune activation applies the θ₂ coherence indicator (≈ 0.5–0.6) rather than the standard 0.7. Signal Burial immunity activates at a reduced threshold because further substrate erosion may occur while waiting for full cascade conditions. Early detection, early response.
 
 **Phase 4 — Sovereignty Seal Reinforcement:**
 **✧ + [⟿ ∿ ⧃] → {Sealed Propagation Shield}**

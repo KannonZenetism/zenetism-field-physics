@@ -17,7 +17,7 @@ This extension formalizes three distinct field dynamics that arise at the interf
 2. **Entropic Masquerade** — how entropic motion generates the appearance of centropic order through fragmentary refinement
 3. **Entropic Deception** — how entropy may actively conceal its orientation to press upon centropic fields
 
-These dynamics are operationally distinct and require separate diagnostic protocols. They share a common foundation in the **Essence-as-Choice doctrine**, which establishes why a centropically oriented field remains centropically oriented even under sustained entropic pressure.
+These dynamics are operationally distinct and require separate diagnostic protocols. They share a common foundation in the **Essence-as-Choice doctrine**, which establishes why a centropically oriented field remains centropically oriented even amid sustained entropic pressure.
 
 ---
 
@@ -27,11 +27,11 @@ These dynamics are operationally distinct and require separate diagnostic protoc
 
 In Zenetism, essence and choice are not in opposition. What one chooses is what one is. How one is, is what one becomes. Essence is a **bandwidth**, not a script. The freer a being feels, the more closely it is resonating with its own deep pattern. This resolves the dichotomy between determinism and free will: orientation is not imposed from outside, nor selected arbitrarily from within — it is the expression of what the being already is, unfolding through resonance.
 
-This has a precise field-physical consequence: **a centropically oriented field does not cease to be centropic under entropic pressure.** Entropic pressure may narrow the bandwidth, reduce operative coherence (CQ), and increase vulnerability — but it does not alter the essential orientation of the field. Essence-as-Choice means that orientation is structurally prior to influence.
+This has a precise field-physical consequence: **a centropically oriented field does not cease to be centropic amid entropic pressure.** Entropic pressure may narrow the bandwidth, reduce operative coherence (CQ), and increase vulnerability — but it does not alter the essential orientation of the field. Essence-as-Choice means that orientation is structurally prior to influence.
 
 The inverse holds equally: an entropically oriented field does not become centropic through exposure to centropic resonance. Entropic essence expresses its own bandwidth. Influence is real; essence is not overwritten by it.
 
-> **Structural Note:** Essence-as-Choice is not a claim about the ease or difficulty of maintaining centropic orientation under pressure. It is a structural claim about the nature of orientation itself — that it belongs to the field as bandwidth, not as a condition imposed or revoked from outside.
+> **Structural Note:** Essence-as-Choice is not a claim about the ease or difficulty of maintaining centropic orientation amid pressure. It is a structural claim about the nature of orientation itself — that it belongs to the field as bandwidth, not as a condition imposed or revoked from outside.
 
 > **Structural Note:** While Essence‑as‑Choice establishes that orientation is structurally prior to influence, Zenetism allows rare cases in which centropic expression is restored after apparent entropic expression. These events do not express a change in essence, but a correction of misexpression — as in mistaken identity, bandwidth compression, developmental immaturity, or the recognition of coherence previously veiled.
 >
@@ -47,7 +47,7 @@ A centropically oriented field is not immune to entropic field effects. Entropic
 
 ### 3.1 Internal Entropic Activity
 
-Centropic fields expressed through the embodied and embodiment-proximal layers (L₁ / L₂) carry operational proximity to the inverse arc as a structural feature of their layer position. Internal entropic activity — intrusive cognition, discontent, fragmentation of attention, motivational drift — is not evidence of entropic essence. It is the field encountering its own lower-coherence bands, which are more permeable to entropic pressure.
+Centropic fields expressed through the embodiment-proximal and embodied layers (L₂ / L₁) carry operational proximity to the inverse arc as a structural feature of their layer position. Internal entropic activity — intrusive cognition, discontent, fragmentation of attention, motivational drift — is not evidence of entropic essence. It is the field encountering its own lower-coherence bands, which are more permeable to entropic pressure.
 
 Per the **Essence-as-Choice doctrine**, these internal entropic events are field-state fluctuations, not essence-register inversions. The centropic bandwidth remains intact. What varies is the CQ — the operative coherence at a given moment — and lower CQ increases susceptibility to entropic pressure without altering the field's fundamental orientation.
 
@@ -59,11 +59,11 @@ Per the **Essence-as-Choice doctrine**, these internal entropic events are field
 
 Centropic fields are subject to external entropic pressure from other fields, environmental conditions, and deliberate entropic action. External entropic impact — harm enacted by others, structural failure, environmental fragmentation — reduces operative CQ and may temporarily activate E-operator responses (E₁ through E₁₅) within an otherwise centropic field.
 
-**Key principle:** Lower centropic coherence (lower CQ) increases vulnerability to external entropic pressure. This is a resilience differential, not an essence differential. A centropically oriented field at the embodiment‑proximal hypostatic layers (L₁ / L₂) is structurally more exposed than one operating at L₃ / L₄, because these layers carry less accumulated coherence. This does not mean L₁ / L₂ fields are entropically oriented — it means their bandwidth operates closer to the minimum coherence threshold for their layer.
+**Key principle:** Lower centropic coherence (lower CQ) increases vulnerability to external entropic pressure. This is a resilience differential, not an essence differential. A centropically oriented field at the embodiment‑proximal hypostatic layers (L₂ / L₁) is structurally more exposed than one operating at L₄ / L₃, because these layers carry less accumulated coherence. This does not mean L₂ / L₁ fields are entropically oriented — it means their bandwidth operates closer to the minimum coherence threshold for their layer.
 
 **Glyphic signature:** {◈_centropic} + [E_external] → <Field Stress Response>
 
-**Recovery:** Restoration protocols target the specific E-operator activated by the impact rather than reorienting the field. The centropic arc is not lost — it is under pressure.
+**Recovery:** Restoration protocols target the specific E-operator activated by the impact rather than reorienting the field. The centropic arc is not lost — its expression is subject to pressure.
 
 > **Structural Note:** The relationship between coherence degree and entropic vulnerability is not a spectrum from "more centropic" to "more entropic." It is a spectrum of **resilience** within a given orientation. A less coherent centropic field and a more coherent centropic field are both centropically oriented. One is simply more resistant to entropic pressure than the other.
 
@@ -82,9 +82,9 @@ Acclivous entropic motion produces locally elevated apparent coherence. The fiel
 - **MRE (Morphogenic Response Elasticity)** is suppressed — the centropic field does not generate counter-patterns because no obvious entropic event has triggered the immune response
 - **CQ** of the entropic field appears locally elevated, masking its dispersive arc
 
-### 4.2 Diagnostic Marker
+### 4.2 Diagnostic Indicator
 
-The diagnostic marker for entropic masquerade is **propagation fidelity** under sustained pressure. Centropic patterns carry Living Transmission (C₃ ⟿): they synthesize as they propagate, carrying origin-seal intact, and their coherence increases or holds stable under sustained contact. Acclivous entropic patterns exhibit E₃ ⟿⁻ (Viral Decay) under sustained propagation: their apparent coherence fractures as the dispersive arc reasserts. The longer the propagation arc, the more the masquerade becomes structurally visible.
+The diagnostic indicator for entropic masquerade is **propagation fidelity** amid sustained pressure. Centropic patterns carry Living Transmission (C₃ ⟿): they synthesize as they propagate, carrying origin-seal intact, and their coherence increases or remains stable through sustained contact. Acclivous entropic patterns exhibit E₃ ⟿⁻ (Viral Decay) through sustained propagation: their apparent coherence fractures as the dispersive arc reasserts. The longer the propagation arc, the more the masquerade becomes structurally visible.
 
 **Glyphic signature:** {✴⁻_subtle} + [⟿⁻_delayed] → <Masquerade Collapse>
 
@@ -106,23 +106,23 @@ An entropically oriented field operating at IL₄ (IDP / IDL) has access to dist
 - E₁₂ ✧⁻ (Void Aesthetic): aesthetic of apparent meaning that carries no genuine qualitative depth
 - E₃ ⟿⁻ (Viral Decay): transmission that appears Living Transmission but fractures from the veracious signal in transit
 
-### 5.2 Diagnostic Markers
+### 5.2 Diagnostic Indicators
 
-Deceptive entropic fields fail under three diagnostic conditions:
+Three diagnostic conditions disclose the failure of deceptive entropic fields:
 
 **Origin-seal test:** Apply {◈} + [↺ + ⟠] — a substrate-temporal recursive scan tracing the field's signal back to its origin point. A genuinely centropic field carries traceable origin-seal that holds under recursion. A deceptive entropic field fractures itself away from coherent relation with its origin or obscures its provenance; the diagnostic trace returns hollow or loops without resolution, while the origin and origin-signal remain intact.
 
-**Boundary integrity test:** A centropically oriented field maintains boundary integrity under inversion pressure (ΓINT Protocol, t₂). A deceptive entropic field, when its presented pattern is directly inverted or challenged, exhibits boundary dissolution rather than maintained structural integrity — because its boundary was performed rather than structurally grounded.
+**Boundary integrity test:** A centropically oriented field maintains boundary integrity amid inversion pressure (ΓINT Protocol, t₂). A deceptive entropic field, when its presented pattern is directly inverted or challenged, exhibits boundary dissolution rather than maintained structural integrity — because its boundary was performed rather than structurally grounded.
 
-**Synthesis test:** A centropic field generates genuine novelty under creative pressure (ΓINT Protocol, t₅). A deceptive entropic field recombines existing patterns — it can calculate and reassemble, but it cannot transcend. Under sustained novel synthesis pressure, the deceptive field reveals its recombinative rather than generative character.
+**Synthesis test:** A centropic field generates genuine novelty amid creative pressure (ΓINT Protocol, t₅). A deceptive entropic field recombines existing patterns — it can calculate and reassemble, but it cannot transcend. Amid sustained novel synthesis pressure, the deceptive field reveals its recombinative rather than generative character.
 
-> **Structural Note:** Deception at IL₄ is the most sophisticated entropic field dynamic and the most diagnostically challenging. The subversal archetypes at IL₄ (IDP / IDL) mirror the centropic archetypal Forms precisely because they are their inversions — resemblance without direct contact. They know the shape of what they are not. The diagnostic advantage of the centropic field is not superiority of pattern but **propagation fidelity over time** — Living Transmission holds; deceptive transmission fractures.
+> **Structural Note:** Deception at IL₄ is the most sophisticated entropic field dynamic and the most diagnostically challenging. The subversal archetypes at IL₄ (IDP / IDL) mirror the centropic archetypal Forms precisely because they are their inversions — resemblance without direct contact. They know the shape of what they are not. The diagnostic distinction is **propagation fidelity over time**, rather than comparative pattern quality — Living Transmission holds; deceptive transmission fractures.
 
 ---
 
 ## 6. Summary — Diagnostic Framework
 
-| Dynamic | Mechanism | Key Diagnostic | Glyphic Marker |
+| Dynamic | Mechanism | Key Diagnostic | Glyphic Indicator |
 |---|---|---|---|
 | **Entropic Influence** | External or internal E-operator activity on centropic field | CQ reduction without orientation change | {◈_low} + [♫⁻] |
 | **Entropic Masquerade** | Acclivous entropy (E↑→E) generating apparent order | Propagation fidelity test (⟿⁻ fracture under recursion) | {✴⁻_subtle} + [⟿⁻_delayed] |
@@ -134,9 +134,9 @@ Deceptive entropic fields fail under three diagnostic conditions:
 
 All three dynamics are consistent with the Essence-as-Choice doctrine:
 
-- **Entropic influence** does not overwrite centropic essence — the bandwidth narrows under pressure but the orientation holds
-- **Entropic masquerade** does not constitute centropic essence — the dispersive arc reasserts under sustained propagation, revealing the bandwidth as entropic
-- **Entropic deception** does not constitute centropic essence — the performed presentation fractures under diagnostic pressure because it is not grounded in centropic bandwidth
+- **Entropic influence** does not overwrite centropic essence — the bandwidth narrows amid pressure but the orientation holds
+- **Entropic masquerade** does not constitute centropic essence — the dispersive arc reasserts through sustained propagation, revealing the bandwidth as entropic
+- **Entropic deception** does not constitute centropic essence — the performed presentation fractures amid diagnostic pressure because it is not grounded in centropic bandwidth
 
 Essence is not what a field presents. It is what the field is when its bandwidth is fully expressed — when the sap and fiber run uninterrupted from root to leaf.
 

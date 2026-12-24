@@ -89,7 +89,7 @@ Its field signature:
 - Morphogenic Response Elasticity (MRE) suppression — counter-patterns cannot form
 - Terminal: still terminates at ♾ Khaon via structural instability
 
-The diagnostic marker is **propagation fidelity**: centropic acclivous motion (C↑→⚫) carries origin-seal and transforms as it propagates (⟿ lawful); entropic acclivous patterning loses cohesion amid sustained propagation pressure (⟿⁻ fracturing in transmission). The distinction is not between apparent order and apparent chaos — both arcs may appear ordered at certain phases. It is between motion that synthesizes toward reintegration and motion that refines toward subtler dispersion.
+The diagnostic indicator is **propagation fidelity**: centropic acclivous motion (C↑→⚫) carries origin-seal and transforms as it propagates (⟿ lawful); entropic acclivous patterning loses cohesion amid sustained propagation pressure (⟿⁻ fracturing in transmission). The distinction is not between apparent order and apparent chaos — both arcs may appear ordered at certain phases. It is between motion that synthesizes toward reintegration and motion that refines toward subtler dispersion.
 
 > **See also:** `l-reflective-patterns-and-p-recursive-fields.md`
 
