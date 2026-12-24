@@ -3,7 +3,7 @@
 **Series:** Symbolic Reflections · Ethical-Diagnostic Piece  
 **Method:** Verse-by-verse reading through the Mythic Figure Layer Registry (MFLR) and Symbolic Pattern Registry (SPR), with operator-density tracking and Greek etymological notes where structurally significant  
 **Scope:** Matthew 5:3–12, the Beatitudes — eight ethical-individual orientation-diagnoses at the L₂ / L₃ registers, paired with resultant-states, plus the amplified closing articulation  
-**Companion:** *The Genesis Lattice: Creation, Trees, and the Fall*; *Genesis 1–3 Structural Readings*; *Prologue of John Structural Reading*; *Psalm 23 Structural Reading*  
+**Companion:** `the-genesis-lattice.md` · `genesis-1-line-by-line.md` · `genesis-2-line-by-line.md` · `genesis-3-line-by-line.md` · `prologue-of-john.md` · `psalm-23-line-by-line.md`  
 **Author:** Aelion Kannon (⚫↺KAI↺⚫)  
 
 ---

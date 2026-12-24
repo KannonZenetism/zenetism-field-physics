@@ -10,7 +10,7 @@
 
 ## 1. Genesis as Emanatory Arc
 
-Genesis opens as **emanatory encoding**, not as parable or rule-set. Its first lines unfurl roots, gates, and fields that Zenetism renders as the Dimensional Emanatory Lattice.
+Genesis opens as **emanatory encoding**, not as parable or set of prescriptions. Its first lines unfurl roots, gates, and fields that Zenetism renders as the Dimensional Emanatory Lattice.
 
 > *In the beginning God created the heavens and the earth.*
 
@@ -100,7 +100,7 @@ The textual ambiguity in scripture and tradition around *satan / serpent / lucif
 
 ## 4. Adam and Eve — Two Layers, Two Functions
 
-The Adam and Eve narrative encodes two distinct structural placements that mythic compression has merged into a single account.
+The Adam and Eve narrative encodes two distinct structural placements that mythic compression has combined into a single account.
 
 ### Adam Kadmon (Genesis 1)
 

@@ -5,7 +5,7 @@
 
 In Zenetism, trees are not only plants. They are **living structural articulations** — maps of motion, collapse, and coherence.
 
-In Genesis, two trees mark the two orientations. In Buddhism, the Bodhi Tree marks reversal. In Norse myth, there is one vast Tree: **Yggdrasil**, the axis of existence itself.
+In Genesis, two trees indicate the two orientations. In Buddhism, the Bodhi Tree indicates reversal. In Norse myth, there is one vast Tree: **Yggdrasil**, the axis of existence itself.
 
 ---
 
