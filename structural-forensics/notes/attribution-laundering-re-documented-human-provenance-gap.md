@@ -124,7 +124,7 @@ Material may begin with an identifiable organizational origin and then pass thro
 
 - attribution;
 - metadata;
-- organizational markers;
+- organizational indicators;
 - common wording;
 - visible affiliation;
 - and signs of automation.

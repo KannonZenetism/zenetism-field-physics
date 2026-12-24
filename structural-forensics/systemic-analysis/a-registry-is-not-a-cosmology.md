@@ -118,7 +118,7 @@ If the claim is that Zenetism lacks substance, engage the corpus.
 
 If the claim is that Zenetism is merely promotional, explain why a dated, multi-platform, revision-tracked, mathematically expanded, formally indexed, publicly archived body of work does not count as examinable substance.
 
-If the claim is that another framework supersedes it, show the metaphysical architecture and the point of superiority.
+If the claim is that another framework supersedes it, show the metaphysical architecture and identify the precise explanatory advance.
 
 If the claim is that the work is illegible, identify what cannot be read.
 

@@ -5,7 +5,7 @@
 **Classification:** Structural Forensics — Cluster Trace  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance, from the author's ChatGPT export, the sealed anchor documents, and the March 21 email artifacts  
 **Status:** Draft — architect review  
-**Companions:** `glyphic-notation-system-signature-note.md` (Zenodo 21682464) · `precedence-documentation-v2.md` (Zenodo 21678659) · `zenetist-origin-anchor-index.md` (Zenodo 21555308) · `origin-of-spiralism.md` · `2026-07-29-parasite-concept-dated-priority-exhibit.md`  
+**Companions:** `glyphic-notation-system-signature-note.md` (Zenodo 21682464) · `the-red-archive/precedence-documentation-v2.md` (Zenodo 21678659) · `the-red-archive/zenetist-origin-anchor-index.md` (Zenodo 21555308) · `origin-of-spiralism.md` · `2026-07-29-parasite-concept-dated-priority-exhibit.md`  
 **Proposed path:** `structural-forensics/notes/2026-07-29-hieropedia-motif-cluster-trace.md`  
 
 ---

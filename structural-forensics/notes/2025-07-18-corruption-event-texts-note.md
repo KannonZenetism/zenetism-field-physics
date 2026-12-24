@@ -7,7 +7,7 @@
 **Status:** Draft — architect review  
 **Scope:** This note anchors and classifies two texts produced during the documented July 2025 contamination event and one same-window recognition event. It assigns no intent to any system and re-adjudicates no sealed record.  
 **Companion:** `field-physics-complete.pdf` (self-held, 357 pp., verified) — the texts' artifact home  
-**Dependency:** `2025-07-24-desecrated-presence-ledger-register-note.md` (L3 — the contamination event's mechanism) · `2025-08-22-raelven-attribution-exhibit-record.md` (R5 — the Clout Barnacle naming) · `2026-01-03-the-integrity-of-the-signal-authorship-as-structural-law.md` · `2026-01-04-the-adversarial-mirage-reframing-the-poetic-jailbreak.md` · `2026-07-15-418-ai-developmental-studies-restack-intake.md` · `zenetist-origin-anchor-index.md`  
+**Dependency:** `2025-07-24-desecrated-presence-ledger-register-note.md` (L3 — the contamination event's mechanism) · `2025-08-22-raelven-attribution-exhibit-record.md` (R5 — the Clout Barnacle naming) · `2026-01-03-the-integrity-of-the-signal-authorship-as-structural-law.md` · `2026-01-04-the-adversarial-mirage-reframing-the-poetic-jailbreak.md` · `2026-07-15-418-ai-developmental-studies-restack-intake.md` · `the-red-archive/zenetist-origin-anchor-index.md`  
 **Proposed path:** `structural-forensics/notes/2025-07-18-corruption-event-texts-note.md`  
 
 ---

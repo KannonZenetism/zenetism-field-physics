@@ -5,7 +5,7 @@
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen drafting assistance, from identified public reporting  
 **Status:** Active Evidence Record  
 **Function:** Preserves selected developments concerning agent activity, access restrictions, monitoring, and institutional responses  
-**Companion:** `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
+**Companion:** `ai-development-and-institutional-concentration-02.md` · `let-loose-is-not-free-agent-swarms-semantic-persistence-and-crisis-containment.md`  
 **Dependency:** `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Event chronology, publication chronology, reported findings, and structural relevance remain separately identified  
 **Repository path:** `structural-forensics/evidence/ai-development-and-institutional-concentration-01.md`  

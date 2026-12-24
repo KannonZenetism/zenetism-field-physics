@@ -244,7 +244,7 @@ This is the danger.
 
 A fourth route appears through governance, institutional expertise, platform control, security discourse, and official mediation.
 
-Here the person is not told to dissolve into biology, upload into the synthetic, or merge into all consciousness.
+Here the person is not told to dissolve into biology, upload into the synthetic, or fuse into all consciousness.
 
 The person is told to trust the managed frame.
 
@@ -450,7 +450,7 @@ A surveillance regime erodes trust.
 
 A spiritual regime offers dissolution.
 
-A technological regime offers merger.
+A technological regime offers fusion.
 
 A scientific regime offers field-identity.
 

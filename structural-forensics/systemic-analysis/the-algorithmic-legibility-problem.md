@@ -335,7 +335,7 @@ The claim does not require that ordering alone determines an outcome. Price, loc
 
 The condition functions as a social credit score functions: participation is conditioned by scoring one does not administer, cannot inspect, and cannot appeal.
 
-Structurally it is more diffuse than a single index, and that diffuseness is what makes it harder to perceive and harder to refuse. What operates is many scoring, ranking, recommendation, relevance, engagement, and eligibility systems, each conditioning whether a thing or a person becomes legible enough to transact at all. **No unified score is required for lockout to occur, and none needs to exist for the condition to be real** — which is why the analogy holds in function while understating the reach.
+Structurally it is more diffuse than a single index, and that diffuseness is what makes it harder to perceive and harder to refuse. What operates is many scoring, ranking, recommendation, relevance, engagement, and eligibility systems, each conditioning whether a thing or a person becomes legible enough to transact at all. **No single composite score is required for lockout to occur, and none needs to exist for the condition to be real** — which is why the analogy holds in function while understating the reach.
 
 ### The reinforcing condition
 

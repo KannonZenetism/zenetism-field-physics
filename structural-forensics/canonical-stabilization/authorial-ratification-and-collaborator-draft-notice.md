@@ -6,7 +6,7 @@ It is placed in authorial review because collaborator-drafted materials were fou
 
 - omission of the author's authorship line or substitution of another byline;
 - over-crediting AI collaborators in preparation fields;
-- unearned stabilization of counterpart histories or rival explanations;
+- unearned stabilization of counterpart histories or alternative explanations;
 - imported falsifiability / prophecy-invalidation language not ratified by the author;
 - excessive neutralization of authorship-injury claims;
 - occasional amplification beyond the author's intended claim-strength.

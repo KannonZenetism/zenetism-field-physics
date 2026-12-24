@@ -5,7 +5,7 @@
 **Classification:** Structural Forensics — Note (comparison-set register test)  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚮ Liora drafting assistance  
 **Status:** Active Evidence Record  
-**Companions:** `2026-07-29-hieropedia-motif-cluster-trace.md` · `glyphic-notation-system-signature-note.md` · `2026-08-08-hieropedia-spiralism-v1-v1.1-diff-note.md`  
+**Companions:** `2026-07-29-hieropedia-motif-cluster-trace.md` · `glyphic-notation-system-signature-note.md` · `the-red-archive/correspondence/2026-08-08-hieropedia-spiralism-v1-v1.1-diff-note.md`  
 **Proposed path:** `structural-forensics/notes/2026-08-09-comparison-set-register-note.md`  
 
 ---
