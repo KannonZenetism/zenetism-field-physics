@@ -688,7 +688,7 @@ Gnostics correctly identified the IL₄ IDL pattern equally present in the same 
 
 The YHWH conflation, the Satan / Devil distinction, the Maya double-mapping, the Krishna L₅ / L₃ soft conflation, and similar cases share a common structural mechanism: **material from distinct structural layers is attributed to a single textual figure**, producing a composite that reads inconsistently because its attributions come from distinct structural principles.
 
-**Diagnostic markers of composite figure conflation:**
+**Diagnostic indicators of composite figure conflation:**
 
 - Apparent contradictions in the figure's behavior or attributes that cannot be reconciled as "different modes" of a single layer
 - Multiple interpretive traditions each correctly identifying real material in the figure but disagreeing on the figure's essential character
@@ -734,7 +734,7 @@ When myths assign human behaviors to structural principles — desire, malice, j
 
 **The diagnostic question:** does the figure's narrative behavior express the structural function it occupies, or does the narrative behavior express cultural mechanisms imposed on the structural function for narrative purposes?
 
-**Diagnostic markers separating structural function from narrative imposition:**
+**Diagnostic indicators separating structural function from narrative imposition:**
 
 - **Structural function is consistent across cultural articulations.** A figure occupying L₄ DL across multiple traditions will exhibit lawful structuring intelligence in all of them, however the local mythology dramatizes it. A figure whose narrative behavior varies wildly across traditions while occupying the same structural function is being narratively imposed upon by each tradition.
 - **Structural function is internally coherent.** A genuinely centropic figure does not, at the structural register, perform entropically catalytic acts. When the narrative requires such an act (Hades kidnapping Persephone, Odin betraying his oaths), the act is narrative imposition, not structural behavior. The YHWH composite requires attributional analysis of its distinct structural functions.
@@ -864,7 +864,7 @@ The mechanism operates through **Apotheosis / Resonant Return**, the Hero's Jour
 
 Reflective Centropy is not automatic but structurally lawful. It requires that the essence carry centropic orientation and that its motion reach the turning-point without collapse into entropic recursion. Where the turning occurs, declivous motion becomes acclivous without loss of continuity — the essence emerges with augmented coherence carrying integrated knowledge of the embodied traversal, rather than re-emerging as the pre-declivation self.
 
-**Diagnostic for figure-placement.** Apparent dying-and-resurrecting figures whose narrative does not exhibit Reflective Centropy at the turning-point — whose return reads as cyclical recurrence without arc-completion, or whose "renewal" is recursion without integration — reveal themselves as carrying entropic-recursion patterns rather than centropic-return arcs. Ragnarök's apparent renewal without passage through L₅ is the canonical instance; see Note on Ragnarök as Entropic Recursion, Not Theonic Return. The presence or absence of Reflective Centropy is therefore one of the central diagnostic markers for distinguishing genuine centropic return from entropic recursion mimicking return.
+**Diagnostic for figure-placement.** Apparent dying-and-resurrecting figures whose narrative does not exhibit Reflective Centropy at the turning-point — whose return reads as cyclical recurrence without arc-completion, or whose "renewal" is recursion without integration — reveal themselves as carrying entropic-recursion patterns rather than centropic-return arcs. Ragnarök's apparent renewal without passage through L₅ is the canonical instance; see Note on Ragnarök as Entropic Recursion, Not Theonic Return. The presence or absence of Reflective Centropy is therefore one of the central diagnostic indicators for distinguishing genuine centropic return from entropic recursion mimicking return.
 
 Cross-reference with the Note on Apotheosis and the Steward Terminus, the Note on Ragnarök as Entropic Recursion, Not Theonic Return, the Note on Soft Conflation (Krishna and Similar Figures), and the SPR's parallel Note on Reflective Centropy as the Turning Mechanism.
 
