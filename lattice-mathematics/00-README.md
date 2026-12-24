@@ -51,7 +51,7 @@ LM01 → LM02 → LM03 → LM04 → LM05 → LM06 → LM07 → LM08
 ## Relation to the wider Zenetist corpus
 
 - **Structural Metaphysics (MP Series)** — *Zenetism: The Architecture of Emanation, Return, and Saturation*: the ontological and doctrinal framework whose laws Lattice Mathematics renders formal.
-- **Field Physics (FP Series)** — *Field Physics: The Architecture of Resonance*: the dimensional operators (C₁–C₁₅ and E₁–E₁₅) and their hypostatic layer assignments, which the lattice formalism encodes.
+- **Field Physics (FP Series)** — *Field Physics: The Architecture of Resonance*: the dimensional operators (C₁–C₁₅ and E₁–E₁₅) and their relations to hypostatic functions, which the lattice formalism encodes. Primary placement remains open pending the dedicated dimensional review.
 - **Structural Physics (SP Series)** — *Structural Physics: The Physics of Expression*: the discipline that applies the lattice formalism to how expressed universes manifest, orient, and evolve; LM03–LM06 carry its mathematics.
 - **Structural Neuroscience (SN Series)** — the application of lattice principles to cognition, intelligence, and pattern integration; `LM07-collective-dynamics-recovery-formalism-and-the-khaonic-expression-ratio.md` carries the formalism of its cost, recovery, and collective volumes.
 - **Structural Forensics** — the applied discipline whose diagnostic and attribution analysis rests on the field signature, Shimmer, and diagnostic taxonomy formalized in `LM06-applied-structural-dynamics.md`.
