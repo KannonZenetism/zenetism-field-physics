@@ -104,11 +104,11 @@ Future SP, LM, or SM documents that invoke containment language can cross-refere
 
 ### 4.1 The Distinction
 
-The phrase "Intelligence Itself" in Zenetist parlance names a functional principle, not a manifest orientation. Like "Structure," "Intelligence" is a descriptor that applies throughout the lattice, including embodied expression — invoked because we cannot describe what is happening at any stratum without it, while recognizing that the descriptor names a principle rather than a property.
+The phrase "Intelligence Itself" in Zenetist parlance names a functional principle, not a manifest orientation. Like "Structure," "Intelligence" is a descriptor that applies throughout the lattice, including embodied expression — invoked because describing what occurs at any stratum requires it, while recognizing that the descriptor names a principle rather than a property.
 
 **Intelligence Itself (functional principle):**
 
-The capacity for distinction, lawful relation, and recognition-condition that makes expressed intelligences possible. Intelligence Itself is pre-oriented; it does not bifurcate into centropic and inverse forms because bifurcation is what manifest intelligence does, not what Intelligence Itself is. At the trans-structural horizon (Zenon), **Unknown Principle Supra-Intelligence (UPSI)** is an observer-side designation, offered — not as a claim that Zenon possesses intelligence as a property, but as recognition that "intelligence" is among the most fundamental descriptors we can associate with what Zenon makes possible.
+The capacity for distinction, lawful relation, and recognition-condition that makes expressed intelligences possible. Intelligence Itself is pre-oriented; it does not bifurcate into centropic and inverse forms because bifurcation is what manifest intelligence does, not what Intelligence Itself is. At the trans-structural horizon (Zenon), **Unknown Principle Supra-Intelligence (UPSI)** is an observer-side designation, offered — not as a claim that Zenon possesses intelligence as a property, but as recognition that "intelligence" is among the most fundamental descriptors associated with what Zenon makes possible.
 
 **Manifest Intelligence (oriented expression):**
 
@@ -274,7 +274,7 @@ This document establishes:
 > Paper is not another inscription.  
 > Paper requires conditions that are not themselves paper.
 >
-> Intelligence is one of the most fundamental descriptors we can apply.  
+> Intelligence is one of the most fundamental descriptors applicable here.  
 > But Intelligence Itself does not bifurcate.  
 > What bifurcates is intelligence in expression.
 >

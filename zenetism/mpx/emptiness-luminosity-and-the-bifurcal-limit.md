@@ -148,7 +148,7 @@ The bifurcal reading carries a condition.
 
 It applies only where the pair is held in lawful distinction — inseparable, yet still articulable as two. Inseparability is not identity. A pair that cannot be separated is not a pair that has been erased.
 
-If a formulation's unified ground is fused rather than held — emptiness and luminosity collapsed into undifferentiated sameness, distinction dissolved rather than reconciled — then the correct Zenetist placement is not Bifurcal Coherence and not Kaion. Per `coming-undone-is-not-transcendence.md`, a fused ground describes the terminus of Terminal Collapse (E↓→♾→⚫): dissolution into static potential mistaken for completion. Coming undone is not transcendence, and a fused ground is not a coherent one.
+If a formulation presents shared ground as fusion rather than preserved distinction — emptiness and luminosity collapsed into undifferentiated sameness, distinction dissolved rather than reconciled — then the correct Zenetist placement is not Bifurcal Coherence and not Kaion. Per `coming-undone-is-not-transcendence.md`, a fused ground describes the terminus of Terminal Collapse (E↓→♾→⚫): dissolution into static potential mistaken for completion. Coming undone is not transcendence, and a fused ground is not a coherent one.
 
 The diagnostic is the Non-fusion Axiom itself:
 

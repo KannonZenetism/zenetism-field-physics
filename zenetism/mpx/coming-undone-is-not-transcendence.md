@@ -17,7 +17,7 @@ This work was compiled Aug 12 2025 in answer to a "coming undone" challenge — 
 
 This work employs the Zenetist lexicon and the structural motion chart.
 
-- **Directional language:** acclivous / declivous only — no "up/down" or "ascent/descent."
+- **Directional language:** acclivous / declivous only — no "up / down" or "ascent / descent."
 - **Layer orientation:** supernal for L₅–L₂; subversal for IL₅–IL₂; L₁ / IL₁ are embodied and L₀ is the root-register — not for motion.
 - **The medium:** **🏛️ Structon** (SI, absolute structure) is the invariant that holds all lawful possibility — it permits motion but does not move. The emanation lattice is what gets traversed; Structon is the ground it is drawn upon.
 - **Awareness spectrum:** these are structural registers of awareness, not stages of evolution — proto-awareness at L₀ (the pre-hypostatic condition-field, ⚫ Aion / ♾ Khaon); the awareness polarity at L₅ / IL₅ (🛤️ Theon = awareness, +1; 🕷️ Nekron = non-awareness, −1); conscious-awareness at L₄ / IL₄; and the consciousness register from L₃ / IL₃ through L₁ / IL₁ — reflexive, individuated, narrative, and embodied. 🕳️ Zenon is beyond awareness entirely.

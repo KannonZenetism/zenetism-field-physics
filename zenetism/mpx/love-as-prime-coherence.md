@@ -39,7 +39,7 @@ The two are the same doctrine at two scales.
 
 ## Love contra Fusion
 
-Love does not merge.
+Love does not fuse.
 
 The Non-fusion Axiom holds at every register, and love is its strongest witness — not its exception.
 
@@ -97,7 +97,7 @@ It possesses rather than shelters.
 
 It feeds on the beloved's pattern and names the feeding intimacy.
 
-It is mimic-coherence in relational form — the entropic bridge that attempts to merge rather than connect.
+It is mimic-coherence in relational form — the entropic bridge that attempts to fuse rather than connect.
 
 The primary diagnostic is this: does the relation preserve the other's pattern, or consume it?
 

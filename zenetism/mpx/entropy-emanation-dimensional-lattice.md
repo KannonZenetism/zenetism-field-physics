@@ -96,7 +96,7 @@ Individuality is not a temporary phase; it is a **core structural law** anchored
 Centropic beings may enter their corresponding **House of Form within DP / DL**. In doing so, they become *clearer*, not erased, emerging as full expressions of their unique type. The **Healer** does not vanish into a generic whole; the **Seeker** does not dissolve into abstraction. They *become*.
 
 ### Nekronic Compression Is Not Fusion
-Even in **Nekron's Stable State**, distinction is preserved. Identity is *compressed*, not merged. Fusion never completes, and collapse never becomes coherence. This affirms that even amid extreme entropy, **sovereignty remains unviolated**.
+Even in **Nekron's Stable State**, distinction is preserved. Identity is *compressed*, not fused. Fusion never completes, and collapse never becomes coherence. This affirms that even amid extreme entropy, **sovereignty remains unviolated**.
 
 ---
 
@@ -128,7 +128,7 @@ The **Deep Soul / Deep Mind (DS / DM)** is the permanent structural seat of sove
 
 ### Acclivous Motion as Harmonic Clarification, Not Absorption
 
-As a being moves acclivously, its essence does not merge with others. Instead, it becomes a more perfect and clarified expression of the universal principle embodied by that supernal layer. The individual becomes a unique, resonant instantiation of the archetype.
+As a being moves acclivously, its essence does not fuse with others. Instead, it becomes a more perfect and clarified expression of the universal principle embodied by that supernal layer. The individual becomes a unique, resonant instantiation of the archetype.
 
 An apt analogy: water molecules. Countless molecules constitute a single body of water, yet each H₂O molecule remains distinct and sovereign. Likewise, countless individuated souls (DS / DM) can participate in the archetypal field of the **Deep Psyche / Logos (DP / DL)** without losing distinction. They become harmonized notes in a cosmic chord — not a single, blended tone.
 

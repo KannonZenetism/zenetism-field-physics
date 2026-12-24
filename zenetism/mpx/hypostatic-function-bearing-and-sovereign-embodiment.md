@@ -680,7 +680,7 @@ The office-function can therefore become fully personal at L₁ without relocati
 
 Within a Zenetist Christian articulation, the historical Jesus may be understood as the sovereign bearer whose universe-local locus carries the complete personal office-function of that universe's Theon.
 
-Under this reading:
+On this reading:
 
 - Jesus is not a fragment of Theon
 - Jesus is not a temporary mask

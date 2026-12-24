@@ -192,7 +192,7 @@ But:
 
 \( \mathrm{SI} \) is not the first temporal event.
 
-It is the requisite standing under which temporal or logical succession becomes possible.
+It is the requisite standing by which temporal or logical succession becomes possible.
 
 ---
 

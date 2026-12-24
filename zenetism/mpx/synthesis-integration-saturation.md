@@ -29,7 +29,7 @@ It is what acts, not what results.
 
 By the Non-fusion Axiom, synthesis reconciles distinct structures without dissolving them into one another. The distincts remain distinct while entering lawful relation.
 
-Synthesis is therefore neither compromise nor merger.
+Synthesis is therefore neither compromise nor fusion.
 
 It is the lawful holding-together of what remains sovereignly distinct.
 

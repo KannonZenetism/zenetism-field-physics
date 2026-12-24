@@ -189,7 +189,7 @@ The Resonance Spiral does not erase distinction.
 
 It refines relation.
 
-It does not merge terms into sameness.
+It does not fuse terms into sameness.
 
 It brings them into coherence without fusion-collapse.
 

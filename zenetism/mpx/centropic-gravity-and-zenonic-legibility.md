@@ -855,7 +855,7 @@ The concise formulation is:
 > The Theonic office is fulfilled and ceases; the distinct Theonic essence returns to Aion. Returned Theonic essence may ordinarily saturate where its final synthesis becomes Zenonically legible, no sufficient condition prevents fulfillment, and Allowance admits the crossing.
 
 > **Non-fusion at Saturation Principle**  
-> Zenonic saturation does not pool identities, merge returned essences, or convert convergent return into collective essence.
+> Zenonic saturation does not pool identities, fuse returned essences, or convert convergent return into collective essence.
 
 > **Ahierarchical Fulfillment Principle**  
 > Aionic abiding and Zenonic saturation name distinct lawful culminations. Saturation-capability does not establish greater essential worth.

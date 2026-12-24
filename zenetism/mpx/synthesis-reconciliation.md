@@ -25,7 +25,7 @@ while permitting:
 - and expanded understanding.
 
 Synthesis is not:
-- unity-through-erasure,
+- erasure of distinction,
 - fusion-collapse,
 - or absorption into undifferentiated sameness.
 
