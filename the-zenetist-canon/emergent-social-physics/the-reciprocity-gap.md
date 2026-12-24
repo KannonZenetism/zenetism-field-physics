@@ -39,7 +39,7 @@ They have an address but no witness.
 
 They have means of communication but no reliable receiver.
 
-They have formal access to services but no continuity of presence.
+They have formal access to institutional assistance but no continuity of presence.
 
 They can disappear from ordinary life without any surrounding relation being positioned to notice.
 
@@ -185,7 +185,7 @@ The person may have:
 * casual contacts
 * online followers
 * medical records
-* service providers
+* care providers
 * distant relatives
 * neighbors
 * platform accounts
@@ -284,7 +284,7 @@ Before that point, a person may encounter:
 * referral
 * waiting lists
 * generalized advice
-* self-service information
+* information available for independent consultation
 * automated triage
 * episodic appointments
 * instructions to contact friends or family

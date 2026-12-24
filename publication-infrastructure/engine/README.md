@@ -317,7 +317,7 @@ The live reference test performs public reads only.
 
 It does not write to Zenodo.
 
-Stage 3A tests clear the production credential environment and fully simulate the production-draft plan, recovery, continuation, and verification channels locally. Stage 3B tests use scripted local responses for every production transport operation and explicitly fail if the deterministic path attempts a real request. Neither suite contacts either Zenodo environment.
+Stage 3A tests clear the production credential environment and fully simulate the production-draft plan, recovery, continuation, and verification channels locally. Stage 3B tests employ scripted local responses for every production transport operation and explicitly fail if the deterministic path attempts a real request. Neither suite contacts either Zenodo environment.
 
 ## Public-Interface Boundaries
 

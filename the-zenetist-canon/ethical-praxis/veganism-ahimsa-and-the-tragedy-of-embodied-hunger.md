@@ -258,7 +258,7 @@ Within a literalist Biblical frame, this claim is not as simple as it is often p
 
 The original creation narrative does not center slaughter as the ideal state.
 
-The permission to eat animals appears after the flood, within a world already marked by violence, rupture, and fear.
+The permission to eat animals appears after the flood, within a world already characterized by violence, rupture, and fear.
 
 The text itself says that fear and dread of humanity would fall upon the animals.
 

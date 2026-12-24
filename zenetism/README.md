@@ -72,7 +72,7 @@ The vocabulary and formatting of this corpus are held in a small set of files. T
 
 Corrections follow these files, not precedent in the text. The Attribution section distinguishes structural acknowledgement from the legal license conditions.
 
-Note that two folders share the name **canonical-stabilization**. The one under `the-zenetist-canon/` holds the four standards, which apply corpus-wide across all six disciplines even though the metaphysics files themselves sit here rather than there. The one inside this folder holds the records of stabilization work done on this corpus.
+Note that two folders share the name **canonical-stabilization**. The one within `the-zenetist-canon/` holds the four standards, which apply corpus-wide across all six disciplines even though the metaphysics files themselves sit here rather than there. The one inside this folder holds the records of stabilization work done on this corpus.
 
 ---
 

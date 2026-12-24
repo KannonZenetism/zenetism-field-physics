@@ -68,7 +68,7 @@ The work moves between three registers, and they follow different conventions.
 
 ## Standards
 
-The vocabulary and formatting of this corpus are held in a small set of files. They apply across all six disciplines and are held in the repository under `the-zenetist-canon/canonical-stabilization/`:
+The vocabulary and formatting of this corpus are held in a small set of files. They apply across all six disciplines and are held in the repository folder `the-zenetist-canon/canonical-stabilization/`:
 
 - `terminological-lockdown-protocol.md` — restricted vocabulary, replacements, and the reasoning behind each restriction
 - `conceptual-lockdown-protocol.md` — structural constraints on what may lawfully be claimed

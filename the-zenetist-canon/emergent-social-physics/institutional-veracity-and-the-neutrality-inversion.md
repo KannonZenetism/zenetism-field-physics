@@ -268,7 +268,7 @@ Where evidence is insufficient, it should state what is insufficient.
 
 Where policy blocks a correction category, it should acknowledge that the policy — rather than the evidence — determined the outcome.
 
-Where an existing statement no longer warrants unqualified presentation, it should be revised, removed, attributed, or marked as unresolved.
+Where an existing statement no longer warrants unqualified presentation, it should be revised, removed, attributed, or designated as unresolved.
 
 In the Structural Forensics register, correction is an act of placement. A claim receives no more and no less weight than its evidence warrants. Neutrality is not refusal to place. It is disciplined placement without predetermined preference.
 

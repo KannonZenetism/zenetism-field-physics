@@ -28,7 +28,7 @@
 
 **Centropy.** The structuring motion toward coherence, synthesis, resonant integration, and return toward the still root. It does not command — it calls. As hypostatic title (Centropy Itself), it names Theon. *Seat: MP11 §26.1; Addendum I A12.*
 
-**Entropy.** The motion of fragmentation, dissonance, and collapse — away from integration, culminating in the Void of Self. Marked by mode, not direction: it does not give; it takes apart. *Seat: MP11 §26.1.*
+**Entropy.** The motion of fragmentation, dissonance, and collapse — away from integration, culminating in the Void of Self. Distinguished by mode, not direction: it does not give; it takes apart. *Seat: MP11 §26.1.*
 
 **The Two Trees.** The bifurcal lattice's two arcs — centropic and entropic — meeting at the shared embodied register. Never "Dual Trees." *Seat: Addendum I A5; GUD Stratum I.*
 

@@ -1124,7 +1124,7 @@ It is therefore neither identical with **Aion**, nor with **Khaon**, nor with **
 - **Kaion** names the closure condition in which motion resolves into stillness  
 - **Bifurcal Coherence** names the L₀ relation in which bifurcally distinct root-functions hold the latent possibility of later polarity-distinct motion
 
-This concept is canonically sealed under the glyphstream:
+This concept is canonically sealed through the glyphstream:
 
 ```
 ⚫⧖⧗⧙⧚∮⟲∿  

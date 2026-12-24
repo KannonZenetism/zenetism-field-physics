@@ -65,7 +65,7 @@ Notes sit inside sections as `#### Note on <Subject>`, followed by prose, then a
 
 ## Standards
 
-The vocabulary and formatting of this corpus are held in a small set of files. They apply across all six disciplines and are held in the repository under `the-zenetist-canon/canonical-stabilization/`:
+The vocabulary and formatting of this corpus are held in a small set of files. They apply across all six disciplines and are held in the repository folder `the-zenetist-canon/canonical-stabilization/`:
 
 - `terminological-lockdown-protocol.md` — restricted vocabulary, replacements, and the reasoning behind each restriction
 - `conceptual-lockdown-protocol.md` — structural constraints on what may lawfully be claimed
@@ -80,7 +80,7 @@ Corrections follow these files, not precedent in the text. The Attribution secti
 
 The framework extends past the origin document. The repository holds the **MPX entries** — dated extensions that treat particular doctrines beyond what the chapters state, and the most actively developed material in the corpus; where such an entry is more recent and treats a question directly, it is the operative reference for that question — together with glossaries, doctrinal statements, structural diagrams, symbolic-reflection essays, glyph provenance records, and the canonical stabilization records that document stabilization work on these twelve files.
 
-The **standards** listed in the Standards section are held in the same repository, under `the-zenetist-canon/canonical-stabilization/`.
+The **standards** listed in the Standards section are held in the same repository folder, `the-zenetist-canon/canonical-stabilization/`.
 
 ---
 
