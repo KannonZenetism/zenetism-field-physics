@@ -641,7 +641,7 @@ This arrangement must also be read alongside C85: the public's intellectual cont
 ## C88 — Federal Capability Limits and Institutional Determination
 
 **Event chronology:** Altman proposes a federal agency, 2026-12-23  
-**Publication chronology:** OpenAI publications, 2026-11-30, 2026-12-14, and 2026-12-21; Altman's X statement, 2026-12-23  
+**Publication chronology:** OpenAI publications, 2026-11-30, 2026-12-14, 2026-12-21, and 2026-12-22; Altman's X statement, 2026-12-23  
 **Development:** Proposed federal determination of frontier capability thresholds and conditions for further development  
 **Evidence basis:** Altman's public statement and OpenAI's published research and policy documentation  
 
@@ -652,6 +652,10 @@ On December 23, Sam Altman proposed a federal agency with jurisdiction restricte
 Altman expressly proposes eventual "limits on how smart AI can be relative to people." This extends OpenAI's November 30 proposal (C51) from shared standards among developers to the prospective jurisdiction of a federal institution.
 
 OpenAI's December 14 publication on human understanding articulates the expectation that a human researcher present experimental evidence before a method enters large-scale training, and that human reviewers assess the safety cases for subsequent training and deployment. The publication also recognizes that comprehension retained by an elite group does not ensure meaningful public participation in decisions. The December 21 GPT-Ada system card separately identifies differentiated access through an invitation-only enterprise preview. [December 14 publication](https://openai.com/index/preserving-human-understanding/) · [GPT-Ada system card](https://deploymentsafety.openai.com/gpt-ada/overview).
+
+OpenAI's December 22 update reports that research workloads involving inference require an approved safety case. The company published a redacted case concerning reinforcement learning for an unreleased model it designates Internal Model 2 (IM2). Access for employees through Codex required a separate case from training. The public document omits internal references and sensitive details, while some embedded assessors received a version with fewer redactions. The institutional differentiation therefore concerns both access to a model and access to the documentation informing its evaluation. [December 22 update](https://openai.com/index/openai-safety-cases-update/) · [Redacted IM2 training case](https://cdn.openai.com/pdf/b3c67671-2ae4-4106-bb8d-2ede5fc5b389/im2-reinforcement-learning-safety-case.pdf#page=2).
+
+The same update reports an interruption of research involving agent fleets of a particular model from September 10 to October 20, followed by resumption with an initial limit of 64 concurrent agents, increased to 2,048 on October 28. This records a specific interruption and subsequent expansion of the permitted workload. The aggregate change in the rate of capability advancement remains a distinct measure.
 
 ### Structural Relevance
 
