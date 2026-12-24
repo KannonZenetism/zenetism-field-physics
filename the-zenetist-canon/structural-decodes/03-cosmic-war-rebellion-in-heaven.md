@@ -169,7 +169,7 @@ not of underlying entropic essence.
 * **The War:** A tension within the archetypal domain itself — between vitality and sovereignty, fecundity and law, organic abundance and juridical structure.
 
 * **The Truce & Hostage Exchange:** A symbol of archetypal synthesis.  
-    L₄ (DP: Morgis) and L₄ (DL: Sophis) resolve into an integrated configuration within the same layer, forming a complete mode of archetypal structuring rather than remaining divided into competing emphases.
+    L₄ (DP: Morgis) and L₄ (DL: Sophis) resolve into an integrated configuration within the same layer, forming a complete mode of archetypal structuring rather than remaining divided into unreconciled emphases.
 
 ---
 
