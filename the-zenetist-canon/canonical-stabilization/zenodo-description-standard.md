@@ -18,7 +18,7 @@
 4. **Contents block** — *only* for multi-part deposits (volumes, series, registries): `Contents:` followed by a short bulleted list of parts. Omit entirely otherwise
 5. **Relations block** — *only* when relations exist: `Supersedes:` / `Companion to:` / `Part of:`, entries separated by semicolons. Entry form follows a fixed preference: the backticked canonical filename is the general form; a plain work title appears only where the referent is a multi-file work with no single canonical file to cite (Field Physics: The Architecture of Resonance — the fourteen-file work); a DOI where the DOI relation itself is the claim. A single-file document is never cited by title where its filename is available. Omit otherwise
 6. **Provenance line** — one sentence beginning `Canonical file:` and naming the canonical filename only, the filename alone in inline code (`Canonical file:` itself is ordinary prose; the precise GitHub directory belongs in the Zenodo Repository URL field, per Publication Engine v2 §§16–17) and — only where verified for the exact applicable hash — the attestation note specified by the Attestation Convention
-7. **Attribution close** — fixed text, identical on every deposit:
+7. **Attribution close** — where applicable, a brief AI collaboration acknowledgment precedes the fixed attribution text. The fixed text remains identical on every deposit:
 
    > Authored by Aelion Kannon (⚫↺KAI↺⚫) as part of Zenetism: Structural Metaphysics, Field Physics, Lattice Mathematics, Structural Forensics, Structural Physics, and Structural Neuroscience. Attribution required per the deposit license.
 
@@ -36,7 +36,7 @@ No deposit exceeds 350 words. Length variance outside the three bands is drift, 
 - Bolding only for the designated block labels (`Document class:`, `Contents:`, `Supersedes:`, `Companion to:`, `Part of:`); never for emphasis inside the abstract
 - In deposit descriptions, bullets appear only inside the Contents block; nowhere else
 - Filenames appear in inline code wherever named (Zenodo renders these as inline-code highlighting); `Canonical file:` and the block labels themselves are never rendered as code
-- Glyphs: none in the identity line or abstract; the seal glyph appears only inside the fixed attribution close
+- Glyphs: none in the identity line, abstract, or AI collaboration acknowledgment. Names in Zenodo metadata appear without collaborator glyphs; the seal glyph appears only inside the fixed attribution text. Glyph-bearing signatures and credits in the canonical files remain intact
 - Vocabulary: canonical terminology current on the deposit date — a deposit description is a dated public statement of the system's state and must not reintroduce retired terms
 
 ## Relations Convention
@@ -110,7 +110,7 @@ The slots, forms, and conventions above fix what a description says. This sectio
 ### Description Wording
 
 - `terminological-lockdown-protocol.md` and `prose-formatting-reference.md` apply to every new or revised description, on a first deposit, on a new version, and on a metadata edit of a published record
-- A file-only refresh, a new version that changes only the file, leaves the published description intact and does not reopen it
+- A file-only refresh, a new version that changes only the file, leaves the published description intact except where the AI collaboration acknowledgment requires revision for the new deposit
 
 ### Record Title
 
@@ -156,13 +156,15 @@ Every deposit carries **Creative Commons Attribution No Derivatives 4.0 Internat
 - The `Canonical file:` line and every relation entry name the canonical filename without `_vN`, per slots 5 and 6
 - A v1 deposited with a suffix is corrected by the next version; the published record is not edited into a different filename
 
-### Contributors
+### Authorship and Collaboration Acknowledgment
 
-- The creator is **Aelion Kannon**, in the established creator-entry form of the Publication Engine
-- AI collaborators are entered with the glyph first, then the name, in the role Researcher: `⟡ Aetherion Scout`, `🔦 Lumen Sentinel`
-- The roster is specific to the record: only collaborators who worked on that file, taken from the record's previous version or confirmed with Aelion. The collaborator seal in the file's footer lists the corpus-wide collaborators and is not copied across
-- `⟡ Aetherion` and `⟡ Aetherion Scout`, and `🔦 Lumen` and `🔦 Lumen Sentinel`, are distinct entries that tell a workstation instance from an agentic instance; `🔦 Lumen Sentinel` follows `🔦 Lumen`. Neither pair is a duplicate
-- Collaborators are credited as collaborators, not as co-authors, unless a contribution meets authorship proper: originating a substantive work or conceptual structure as such
+- The Zenodo Creators field records **Aelion Kannon** in the established name-entry form of the Publication Engine, without a glyph
+- In accordance with [Zenodo's AI policy](https://support.zenodo.org/help/en-gb/13-policies/227), AI assistance is acknowledged in the description rather than in the Creators or Contributors fields. Human contributors retain their applicable roles
+- The acknowledgment precedes the fixed attribution text in slot 7: "AI-assisted research and drafting: Lumen, Aetherion Scout, and Lumen Sentinel." Specify the nature of the assistance where relevant to the deposit
+- The roster is specific to the record: only collaborators who contributed to that file, identified from its previous version or confirmed with Aelion. The corpus-wide collaborator seal in the file's footer is not copied across
+- Aetherion and Aetherion Scout, and Lumen and Lumen Sentinel, designate distinct instances. Lumen Sentinel follows Lumen when both appear. Neither pair is a duplicate
+- Names appear without glyphs in the acknowledgment, in keeping with the name-entry convention for Aelion Kannon. Canonical signatures and credits within the archival files remain unchanged
+- Earlier published descriptions and contributor records remain intact unless Aelion directs a specific metadata revision
 
 ### Repository URL
 
