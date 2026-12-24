@@ -168,7 +168,7 @@ Kaion is not an emanative source.
 
 Kaion is not \( \chi = 1 \) as a stable state inside expression.
 
-Kaion names the limit condition of motion where centropic integration and entropic collapse both resolve into stillness without fusion.
+Kaion names pre-emanatory stillness and the condition in which centropic integration and entropic collapse both culminate in stillness without fusion.
 
 Kaion preserves the Non-fusion Axiom.
 
@@ -182,7 +182,7 @@ Thus:
 \text{Kaion} = \text{convergence without fusion}
 \]
 
-Kaion is the silence following motion, not the source from which motion begins.
+Kaion names stillness before emanation and after the resolution of motion, not the origin of motion.
 
 ---
 

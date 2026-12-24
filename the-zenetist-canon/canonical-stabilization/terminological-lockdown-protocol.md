@@ -678,8 +678,8 @@ Frozen equilibrium is stagnative, not intrinsically entropic. Its relation to Lo
 
 Kaion is the Convergence Principle:
 - convergence without fusion,
-- stillness without identity-collapse,
-- and the limit condition of motion.
+- pre-emanatory stillness and post-traversal resolution without identity-collapse, distinct in causal placement,
+- not the emanative origin or Bifurcal Coherence itself.
 
 Kaion is not a stable equilibrium-state operating within ordinary expression-space.
 

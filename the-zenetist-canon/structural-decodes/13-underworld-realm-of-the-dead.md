@@ -89,7 +89,7 @@ This reading concerns the Harrowing as an embodied intervention rather than a po
 
 * **Focus:** A distorted map of the Declivous Entropic path.
 
-* **Sisyphus (Tartarus):** A mythic interpretation of Declivous Entropic Procession. The "eternal, pointless loop" is the **IL₂ (ISS: Echthros)** soul's experience of its own adversarial, declivous continuation into the IL₂ / IL₃ layers of mirrored, hollow reality.
+* **Sisyphus (Tartarus):** A mythic interpretation of Declivous Entropic Procession. The "eternal, pointless loop" is the **IL₂ (ISM: Skotos)** perception of its declivous entropic procession through the IL₂ / IL₃ layers of mirrored, hollow reality.
 
 * **The Geography:** Tartarus represents the deeper IL layers where entropic essences experience recursive deconstruction as they proceed declivously through IL₂ → IL₃ → IL₄ → IL₅.
 

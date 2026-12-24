@@ -425,11 +425,11 @@ Embodied articulation culminates at L₁ / IL₁.
 
 ---
 
-## 9. Kaion as Closure Condition
+## 9. Kaion as Convergence Principle
 
 ⦿ **Kaion** is not a hypostasis, layer, root, or origin.
 
-Kaion names the closure condition of motion.
+Kaion names pre-emanatory stillness and the resolution of motion into stillness, distinct in causal placement.
 
 The structural relation it discloses is:
 
@@ -445,7 +445,7 @@ Centropic return and entropic terminal collapse both culminate in stillness, but
 - centropic essence reaches Aion through fulfilled integration
 - entropic essence reaches terminal collapse into Khaon in its Dispersive phase and is Aionically resolved in static tension
 
-Kaion names convergence of motion into stillness.
+Kaion names convergence in stillness prior to enacted motion and after its resolution.
 
 It does not constitute:
 

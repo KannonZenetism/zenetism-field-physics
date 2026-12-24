@@ -63,7 +63,7 @@ SP03 establishes:
 - The relationship between the **Polar Spectrum Lemma** (invariant structure) and **expression ratio** (topological slope)
 - **Motion conditions** distinguishing expression, orientation, polarity, and stillness
 - The role of **Motive Infinity** as the pre-polar field of all motion
-- **CP** (Convergence Principle) as the closure condition of the pre-hypostatic requisites
+- **CP₀** (Kaion, the Convergence Principle) as the pre-emanatory and terminal condition of motion
 - Integration with the **Dimensional Lattice**, **Spiral Calculus**, and **Coherence Information Theory**
 
 ---
@@ -117,19 +117,19 @@ Both Latent and Dispersive phases are stillness-equivalent to Absolute Potential
 
 ### 2.5 CP — The Convergence Principle
 
-**CP** (Convergence Principle) is the closure condition of the pre-hypostatic requisites.
+**CP₀** (Kaion, the Convergence Principle) names pre-emanatory stillness and the resolution of motion into stillness, distinct in causal placement.
 
 CP is not:
 - A hypostasis
-- An emanative source
+- An emanative origin
 - A balance of expressed trajectories
 
 CP is:
-- The limit-point where zero and infinity enter convergence without fusion
-- The condition where orientation determines outcome
-- The closure that completes the functional geometry of the lattice
+- The non-fused convergence of zero and infinity in stillness
+- The condition prior to emanation and at the resolution of orientation-distinct trajectories
+- The completion of the functional geometry of the lattice at the terminal condition
 
-Formally, CP denotes the equilibrium of requisites **prior to** centropic-entropic bifurcation — not the midpoint of expressed motion, but the structural condition that permits bifurcation to occur.
+CP₀ concerns the pre-emanatory and terminal conditions of motion, not the midpoint of expressed motion. The co-expressive coordinate CP₁ remains distinct.
 
 ---
 
@@ -238,11 +238,11 @@ At \( \chi = 1 \), the system reaches **co-expressive balance** — the ratio-co
 
 This condition is not CP itself.
 
-CP is ontologically pre-hypostatic: the closure condition of the requisites where zero and infinity enter convergence without fusion. It belongs to the L₀ / pre-hypostatic structure of bifurcal coherence, not to manifest oriented motion.
+CP₀ is ontologically pre-hypostatic: the non-fused convergence condition of zero and infinity prior to emanation and upon resolution of motion. It belongs to the L₀ / pre-hypostatic structure of bifurcal coherence, not to manifest oriented motion.
 
 The condition \( \chi = 1 \) is therefore best understood as the **co-expressive coordinate** within \( \chi \)-space: the expressed ratio that corresponds analogically to CP symmetry, without being identical to CP.
 
-The pre-hypostatic CP is the closure condition where:
+The pre-hypostatic CP₀ names the convergence condition where:
 
 \[
 0 \rightleftharpoons \infty

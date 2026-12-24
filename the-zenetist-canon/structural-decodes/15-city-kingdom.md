@@ -93,7 +93,7 @@ It is a **Collective Soma**, whose architecture, order, and destiny structurally
 
 * **Walls:** Perpetually defended — the eternal work of preserving Centropic coherence in a volatile cosmos.
 
-* **Fate:** Collapses at **Ragnarok**, not from internal corruption, but from the **terminal accumulation of cosmic Entropic load** (the "Single Trajectory" reaching its end-phase), fulfilling its purpose through valiant coherence.
+* **Fate:** Collapses at **Ragnarok**, from the **terminal accumulation of cosmic Entropic load** (the "Single Trajectory" reaching its end-phase). The coherence of its defenders remains distinct from the terminal collapse of Asgard; Ragnarok itself does not articulate centropic completion.
 
 ---
 

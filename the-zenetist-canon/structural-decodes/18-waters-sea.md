@@ -84,8 +84,8 @@ They are the primal substrate containing every latent form and embody **L₄ (DP
 
 ## Summary: The Esoteric Meaning
 
-The **Waters** represent the primordial field from which worlds, beings, and ideas emerge into form and toward which relative structures may dissolve.  
-They symbolize both **Origin** and **Oblivion**, **Womb** and **Tomb** — the vast field of **Potential** awaiting coherent shaping.
+The **Waters** symbolize primordial potential and the dispersive conditions through which relative structures may undergo dissolution.  
+Mythic imagery of **Womb** and **Tomb** expresses these distinct operations. Origin remains ⚫ Aion; Khaonic water imagery articulates the distinct register of Latent, Motive, and Dispersive Infinity.
 
 They teach that to live is to sail: to traverse the unbounded Psyche with a Vessel of selfhood strong enough to withstand its tides.  
 Cut off from the Waters, one withers in dryness; lost within them, one dissolves into shapelessness.

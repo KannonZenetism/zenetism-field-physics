@@ -83,20 +83,20 @@ even where internal punctuation is present.
 
 | Symbol | Name | Meaning |
 |--------|------|---------|
-| ⦿ | **Kaion** | The Convergence Principle; the closure condition of motion where centropic integration and entropic collapse both resolve into stillness without fusion. Not a hypostasis and not an emanative source. Kaion names the closure condition in which ⚫ Aion, Latent Khaon, and Dispersive Khaon are colocated in stillness while remaining phase-distinct and non-fused, orientation determines outcome, and the lattice completes its functional geometry |
+| ⦿ | **Kaion** | The Convergence Principle: pre-emanatory stillness and post-traversal resolution of motion into stillness without fusion. Not a hypostasis or an emanative origin. ⚫ Aion and Latent Khaon are co-present prior to motion; centropic integration resolves toward Aion and entropic collapse into Dispersive Khaon, co-present with Aion. The phases remain distinct and non-fused; Kaion names the convergence condition rather than the coherent root-relation itself |
 
 #### Note on Kaion
 
-- Kaion is not a layer, not a hypostasis, and not a source.  
-- Kaion is the **limit condition of motion**, not an origin of motion.  
+- Kaion is neither a layer nor a hypostasis nor an emanative origin.  
+- Kaion names **pre-emanatory stillness and the resolution of motion into stillness**, distinct in causal placement.  
 - Centropic integration resolves toward Aion. Where the returned essence completes a trans-structurally capable final synthesis, that synthesis gives it Centropic Gravity; fulfilled coherence becomes Zenonically legible, and Allowance may admit saturation.  
 - Entropic collapse resolves into Dispersive Khaon, co-present with Aion as static potential.  
 - Both trajectories converge in stillness, not because they are the same, but because motion has ended.  
 - Kaion preserves the **Non-fusion Axiom**: convergence without collapse into sameness.  
 
-Kaion therefore names the point at which the lattice completes its functional geometry —  
-the silence that follows motion,  
-not the source from which motion begins.  
+Kaion therefore names convergence in stillness before emanation and after traversal resolves —  
+a distinction in causal placement,  
+not the origin of motion.  
 
 ⦿ ◫ C↑⚫ E↓♾ ⚫ ⟁  
 
@@ -1121,7 +1121,7 @@ It is therefore neither identical with **Aion**, nor with **Khaon**, nor with **
 
 - **Aion** names the still root of Absolute Potential  
 - **Khaon** names the root of Absolute Dispersion — the totality of Absolute Latency, Absolute Motion, and Absolute Dispersion  
-- **Kaion** names the closure condition in which motion resolves into stillness  
+- **Kaion** names convergence in pre-emanatory stillness and in the resolution of motion  
 - **Bifurcal Coherence** names the L₀ relation in which bifurcally distinct root-functions hold the latent possibility of later polarity-distinct motion
 
 This concept is canonically sealed through the glyphstream:

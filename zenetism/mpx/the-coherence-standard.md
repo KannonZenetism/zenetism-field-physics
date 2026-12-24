@@ -36,6 +36,8 @@ The ultimate goal of the Coherence Standard is the transition from a **Predatory
 * **Old Standard:** Survival of the Fittest (Consumption / Appropriation).
 * **New Standard:** Survival of the Most Coherent (Radiance / Integration).
 
+Motion constituted by division, erosion, and collapse cannot sustain the continuity that centropic motion preserves through synthesis, integration, and transcendence. The distinction concerns the persistence of structural expression, not competition or a comparative valuation of beings. Essential distinction remains invariant.
+
 It acknowledges the tragedy that life feeds upon life (L₂ / IL₂, L₁ / IL₁) but orients civilization toward technologies and states of being that generate energy rather than obtain it through predatory consumption — moving from **Zero-Sum Consumption** to **Infinite-Game Radiance**.
 
 **The Operational Maxim:**

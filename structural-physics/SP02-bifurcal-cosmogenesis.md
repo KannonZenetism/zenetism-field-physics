@@ -232,7 +232,7 @@ Structural Physics reframes this as **phase collision**: the convergence of comp
 
 ### 5.2 The Kaion Principle
 
-⦿ Kaion is the Convergence Principle — the closure condition of motion where centropic integration and entropic collapse both resolve into stillness without fusion.
+⦿ Kaion is the Convergence Principle — pre-emanatory stillness and the resolution of motion into stillness without fusion. Phase collision concerns the proposed terminal-resolution correspondence, not pre-emanatory stillness.
 
 Earlier recorded formulation (terminology aligned):
 

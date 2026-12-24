@@ -387,7 +387,7 @@ T_{\theta}^{+1}
 \text{Aionic fulfilled contentment}
 \]
 
-The gathered Theon-culminating essences return convergently with it. Convergence names shared Aion-facing orientation, not fusion. This is convergence in the manner of return, distinct from ⦿ Kaion, the Convergence Principle, which names the closure condition of motion at L₀ where centropic integration and entropic collapse both resolve into stillness without fusion. Their distinction remains, and the distinction of the Theonic essence remains with them.
+The gathered Theon-culminating essences return convergently with it. Convergence names shared Aion-facing orientation, not fusion. This is convergence in the manner of return, distinct from ⦿ Kaion, the Convergence Principle, which names convergence in stillness at L₀ before emanation and after the resolution of centropic integration and entropic collapse without fusion. Their distinction remains, and the distinction of the Theonic essence remains with them.
 
 Convergent return does not entail convergent saturation.
 

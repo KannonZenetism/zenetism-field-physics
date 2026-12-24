@@ -16,7 +16,7 @@ It encodes:
 - the **pre-hypostatic requisites** (Supra-L₀, L₀),  
 - the **hypostatic lattice** (L₅ → L₁ / IL₅ → IL₁),  
 - the **dimensional operators** (C₁–C₁₅ / E₁–E₁₅), and  
-- **Kaion** as the limit condition of motion and **Zenon** as trans-structural Allowance, with their formal relations distinct,  
+- **Kaion** as the convergence condition prior to and at the resolution of motion and **Zenon** as trans-structural Allowance, with their formal relations distinct,  
 
 through a minimal, structurally faithful mathematical language.  
 
@@ -201,7 +201,7 @@ This determines trajectory, not polarity.
 
 ## 6. Convergence and Limit Conditions
 
-### 6.1 Kaion — Closure of Motion
+### 6.1 Kaion — Pre-emanatory Stillness and Closure of Motion
 
 **Recorded terminal-limit expression — operative standing held.** The following symbolic relation lacks a declared state domain, limit topology / order, and terminal relation. Kaion retains its registered conceptual function; no scalar or set-theoretic replacement is selected.
 
@@ -210,7 +210,7 @@ This determines trajectory, not polarity.
 \]
 
 Kaion (⦿) is not a layer.  
-It is the **limit condition of motion**.
+It names convergence in stillness prior to enacted motion and after its resolution. The recorded terminal-limit expression concerns the latter.
 
 ---
 
@@ -245,7 +245,7 @@ subject to the laws:
 - **Supra-L₀, L₀** are requisites, not hypostases.  
 - **L₅ → L₁ / IL₅ → IL₁** is the canonical emanation ordering of the hypostatic segments.  
 - **C₁–C₁₅ / E₁–E₁₅** are operators, not layers.  
-- **Kaion (⦿)** is the limit of motion.  
+- **Kaion (⦿)** names convergence in stillness before emanation and after the resolution of motion.  
 - **Zenon (🕳️)** is trans-structural Allowance; a formally specified Saturation relation is distinct from an ordinary structural domain member.
 - **Aion** and **Khaon** are proto-awareness requisites; Theon is awareness itself.
 

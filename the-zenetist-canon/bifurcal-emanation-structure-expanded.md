@@ -62,7 +62,7 @@ The **L₁ / IL₁ embodied meeting** retains the distinction between centropic 
 | Φ₂ Motive Infinity — Absolute Motion | A continuous scope rail accompanying active traversal through both arcs | The motion-capacity of procession, centropic return, and entropic collapse. Zenet / PSR / Spirit name articulations of this motion principle; the rail adds no layer and assigns no orientation to the principle |
 | C₁–C₁₅ / E₁–E₁₅ | Longitudinal dimension-family rails alongside their respective arcs | Reading guides to the dimensional functions in Figure 2; their hypostatic placements remain under review |
 | ▦ The Loom — patterning lattice of the arcs | A scope bracket spanning L₅–L₁ and IL₅–IL₁ | Relative patterning of emanative expression, memory, and resonance across the hypostatic lattice; each pattern retains its distinction |
-| ⦿ Kaion — Convergence Principle | A closure-condition annotation within the L₀ relation detail | Motion resolves into stillness through orientation-distinct outcomes; Aion, Latent Khaon, and Dispersive Khaon remain phase-distinct and non-fused |
+| ⦿ Kaion — Convergence Principle | Convergence annotation within the L₀ relation detail | Pre-emanatory stillness and the resolution of motion into stillness through orientation-distinct outcomes; Aion, Latent Khaon, and Dispersive Khaon remain phase-distinct and non-fused |
 
 ### The Loom Across the Hypostatic Lattice
 
@@ -76,7 +76,7 @@ This placement distinguishes **relative structure**, which is configured and car
 
 ### Kaion and the L₀ Relation
 
-**Bifurcal Coherence — Non-fused L₀ root-relation** names the root-relation. **Kaion — Convergence Principle** names the closure condition in which motion resolves into stillness, as defined in `zenetist-analytic-vocabulary-and-accessibility-framework.md` §6.2. Bifurcal Coherence and Kaion remain distinct functions.
+**Bifurcal Coherence — Non-fused L₀ root-relation** names the root-relation. **Kaion — Convergence Principle** names convergence in stillness before emanation and after motion resolves, as defined in `zenetist-analytic-vocabulary-and-accessibility-framework.md` §6.2. Bifurcal Coherence and Kaion remain distinct functions.
 
 The colocation connector **∩** expresses co-presence without sequence, motion, or fusion. Here colocation names co-presence at a position in causal necessity, as specified in `metaphysics-symbol-key.md` §21.3; it does not denote metric proximity. **♾∩⚫** names Aion colocated with Latent Khaon before motion begins and with Dispersive Khaon after motion resolves. These Khaonic phases remain distinct; the diagram does not compress them into simultaneous active phases.
 
