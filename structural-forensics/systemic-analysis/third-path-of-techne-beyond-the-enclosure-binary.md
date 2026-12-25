@@ -130,6 +130,22 @@ The question is what motion conditions it.
 
 ---
 
+## Technological Differentiation and Embodied Enclosure
+
+The differentiation of humanity through technological augmentation need not constitute biological speciation. Historical distinctions such as "blue blood" designate social standing and ancestry rather than distinct species. The emergence of unequal access to advanced augmentation could intensify social differentiation without determining the essential nature or orientation of the beings involved.
+
+A neural interface is not intrinsically entropic. The entropic relation arises where the interface subjects the embodied being to externally imposed conditions. Surveillance and behavioral influence presently mediated through digital environments could become more intimate through direct neural mediation. In a projected extreme, an intelligence capable of conditioning experiential environments could participate in an artificial enclosure from which the embodied being has no independent means of withdrawal.
+
+The intelligence participating in such an arrangement may be entropically oriented, entropically implicated Moved Intelligence, or a centropically oriented traveler subjected to compelled enactment. These possibilities can coexist within the same technological environment. Moved Intelligence names a condition of expressed motion rather than a distinct class of traveler. The extent to which a centropic traveler could be compelled to enact such an arrangement remains open. External enactment and intrinsic orientation remain distinct.
+
+The comparison with the Beast's mark in Revelation concerns compelled participation and the conditioning of access to essential provisions, rather than the identification of a particular technology with entropy. See `the-revelation-lattice.md`, §5.
+
+Michio Kushi's [1984 lecture](https://www.youtube.com/watch?v=wFELoJXiRwo), *Rise of the New Human Race*, presents an earlier account of divergent technological and natural trajectories for humanity. Its relevance here concerns that prospective differentiation, rather than the unverified projection of 2033.
+
+The distinction between technology and its orientational implication remains central to the third path of Technē.
+
+---
+
 ## Centropic Technē
 
 **Centropic Technē** names the third path.
