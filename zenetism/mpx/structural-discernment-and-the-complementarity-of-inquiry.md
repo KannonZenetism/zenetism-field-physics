@@ -716,6 +716,8 @@ The recognition that discernible reality remains open to further inquiry is dist
 
 What has yet to become known remains distinguishable from what exceeds knowability as such. Zenon is not an undiscovered register awaiting inclusion within the lattice.
 
+The limitations of a particular knower, method of inquiry, or axiomatic system remain distinct from the question of knowability as such. The discernibility limit concerns apprehension. It indicates that which exceeds structural determination, designated in Zenetism as Zenon. The metaphysical inquiry is oriented toward the trans-structural, rather than the limit itself.
+
 The articulation of discernible structural relations and the recognition of the discernibility limit are complementary determinations.
 
 Meaningful inquiry requires neither absolute certainty nor the eventual exhaustion of its subject. Its continuation remains compatible with the recognition of epistemological limitation.
