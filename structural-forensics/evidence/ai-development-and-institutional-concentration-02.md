@@ -665,6 +665,27 @@ Read alongside C86 and C87, the proposal also raises the distinction between hum
 
 ---
 
+## C89 — Corporate Esoteric Consultation and Selective Research Participation
+
+**Event chronology:** Corporate consultations reported during 2026, including an OpenAI creative-team engagement in autumn 2026  
+**Publication chronology:** Business Insider investigation, 2026-12-22; NewsNation coverage, 2026-12-24  
+**Development:** Reported engagement of independent esoteric practitioners for corporate consultation  
+**Evidence basis:** [Arielle Pardes, Business Insider, December 22](https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12) · [NewsNation, December 24](https://www.newsnationnow.com/business/tech/ai/tech-execs-hiring-witches-ai/)  
+
+### Findings
+
+Business Insider reports that esoteric practitioners have attracted clients within the technology industry. Corbin Chamberlin describes consultations concerning recruitment, meeting dates, and workplace conditions without naming his technology clients. The investigation separately identifies astrologer Amy Angelo's engagement with a 26-person OpenAI creative team to examine team dynamics through astrological designations. A team member reported discussion of her findings during planning for 2027. The reported engagement concerns a particular team; Altman questioned the report when approached for comment.
+
+### Structural Relevance
+
+The concern is not the encounter between esotericism and technological development. It is the orientation of the encounter. The commercial application of esoteric practices toward productivity, financial returns, and institutional advantage exemplifies the instrumentalization of spiritual inquiry. Wisdom and coherent relation have standing distinct from the commercial outcomes sought through such consultations.
+
+Read alongside C86 and C87, the report also illustrates differentiated criteria of inclusion. Independent esoteric practitioners can be engaged for corporate purposes while participation in frontier research remains restricted to selected institutions. The public framing of Voyager identifies scientific, engineering, and commercial applications while omitting philosophical inquiry. Recognition of spiritual practice as commercially desirable is distinct from recognition of metaphysics, philosophy, and esotericism as modes of inquiry with substantive contributions to the development of AI.
+
+The standing of an originating philosophical architecture warrants consideration in relation to its articulation, irrespective of institutional affiliation. Neither the absence of institutional affiliation nor the absence of an empirical method settles the standing of metaphysical inquiry. The distinction concerns both the instrumentalization of spiritual practice and the selective admission of participants to the development of intelligence. See `structural-discernment-and-the-complementarity-of-inquiry.md`.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
