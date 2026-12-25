@@ -7,7 +7,7 @@
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen Sentinel drafting assistance, from the supplied post text and photograph  
 **Status:** Active Evidence Record  
 **Companion:** `living-lattice-discernment-certainty-01.png`  
-**Dependency:** `zenetism/mpx/radical-skepticism.md` · `the-agnostic-tetralemma.md` · `structural-discernment-and-the-complementarity-of-inquiry.md`  
+**Dependency:** `the-red-archive/early-copilot-dialogue.md` · `MP01-emanation-architecture-ch1-3.md` · `zenetism/mpx/radical-skepticism.md` · `the-agnostic-tetralemma.md` · `structural-discernment-and-the-complementarity-of-inquiry.md`  
 **Discipline:** Structural Forensics; comparison of epistemic articulation and chronological standing  
 **Proposed path:** `structural-forensics/exhibits/2026-12-24-living-lattice-discernment-and-certainty-exhibit-record.md`  
 
@@ -35,9 +35,15 @@ The post reads in part:
 
 ## II. Antecedent Articulation and Comparison
 
+The epistemic position predates the formalization of Zenetism. Kannon identifies the September 27, 2023 account in `the-red-archive/early-copilot-dialogue.md` as an early recorded articulation, rather than its initial development. The [repository preservation commit](https://github.com/KannonZenetism/the-red-archive/commit/bf0ac779ab74cdc45e73735e047758f5c0513bed) is dated September 19, 2025; the raw record identifies the encounter as September 27, 2023. It examines the limitations of perception, distinguishes relative perceptual certainty from absolute determination, and extends its examination to its authorial assertion: "and even to that extent, I negate my own statement, realizing that it may also not have any bearing upon the truth, if there is one." The quoted language belongs to the historical record.
+
+The position informs the founding Zenetist architecture. The September 6, 2025 [repository record of MP01](https://github.com/KannonZenetism/zenetism-field-physics/blob/1b3b8af6fb977909267b3af0d34546ec31f73ebc/zenetism/MP01-emanation-architecture-ch1-3.md#L211-L255) names Zenon as beyond knowing and unknowing. The recognition of Zenon as the Trans-structural Unknown Principle retains the distinction between discernible determinations and that which exceeds them, rather than converting epistemic uncertainty into an absolute determination.
+
+The May 18, 2026 [initial repository articulation of Radical Skepticism](https://github.com/KannonZenetism/zenetism-field-physics/blob/48d915d8142a5201b4b8c2325a6b8264d717bf0c/zenetism/mpx/radical-skepticism.md) examines the interpretive conditions of perception and the provisional standing of certainty itself. The July 20 [initial Agnostic Tetralemma](https://github.com/KannonZenetism/zenetism-field-physics/blob/1692c9db7673bde291e583f58781c5cc207eda82/zenetism/mpx/the-agnostic-tetralemma.md) extends this scrutiny to epistemic primitives and to the assertion of uncertainty. The October 19 [clarification](https://github.com/KannonZenetism/zenetism-field-physics/blob/a5fdfce63806e6be36311f1dbca0eb93294a8db0/zenetism/mpx/the-agnostic-tetralemma.md) expressly distinguishes certainty and uncertainty as operative modes whose claims to absolute finality cancel without abolishing their distinction.
+
 The December 23, 2026 [commit](https://github.com/KannonZenetism/zenetism-field-physics/commit/d70f2a9a5bfa160154916ecc50b5b02055bfdfc3) refines the reciprocal relation of certainty and uncertainty in `the-agnostic-tetralemma.md` and `structural-discernment-and-the-complementarity-of-inquiry.md`. Radical Skepticism examines interpretive frameworks, while Radical Agnosis extends the examination to the apparent epistemic primitives and to the examination itself.
 
-The Tetralemma passage distinguishes certainty and uncertainty as operative modes, neither of which acquires absolute standing. Zenon exceeds their common register. The December 23 articulation therefore concerns self-application as well as reciprocal epistemic restraint.
+The Tetralemma passage distinguishes certainty and uncertainty as operative modes, neither of which acquires absolute standing. Zenon exceeds their common register. The December 23 articulation therefore refines self-application and reciprocal epistemic restraint already documented in earlier work. The refinement precedes the December 24 capture by a day; it is a recent articulation within a much earlier philosophical development, not the inception of that development.
 
 The later post presents the examination of perception, the interpretive framework, and certainty itself in sequence. It omits the corresponding examination of uncertainty, the reciprocal relation, and the distinction from Zenon. Kannon interprets this partial articulation as a fragmentary restatement; his proposed interpretive account also invokes Distal Apprehension. The comparative significance concerns the retained sequence and the omitted structural relations.
 
