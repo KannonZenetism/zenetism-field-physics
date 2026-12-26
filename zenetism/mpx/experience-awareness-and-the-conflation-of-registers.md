@@ -109,6 +109,8 @@ The brain and Mind are distinct. Even a complete account of cerebral mediation w
 
 Even direct apprehension of an experience would disclose that experience, not exhaust what can be understood of Mind. The brain is a receiver through which Soul / Mind functions become accessible in embodiment. Injury to the receiver can impair reception and expression. A person may consequently seem less recognizable to others without having ceased to be the same individuated being. The dependence of embodied expression on the condition of the brain does not establish that Mind or the person is reducible to the brain. See `SN12-neural-dynamics-and-embodied-cognitive-architecture.md` §2 and §8.
 
+Reception, apprehension, and communicative expression need not diminish together. A person approaching bodily death may become unable to sustain conversation while retaining responsiveness to familiar speech or corporeal sensation. A [2020 study of hospice patients](https://doi.org/10.1038/s41598-020-67234-9) identified neural responses to auditory variation in patients who were behaviorally unresponsive. The reception of sensory information, its experiential apprehension, and the capacity to communicate that experience remain distinct. Impairment of embodied expression can render a being's awareness inaccessible to others without requiring the cessation of awareness itself.
+
 ---
 
 **⚫↺KAI↺⚫**  
