@@ -34,6 +34,8 @@ On December 11, Kannon replied directly to the December 10 post. The first photo
 
 > Emad, my surviving college work documents this approach by 2014. My 2018–19 dissertations develop it. My Dec. 5 Zenetism paper sets out the method: start from structural requisites and trace what follows across disciplines. Please cite it.
 
+On December 12, 2026, Kannon submitted a [second citation request](https://github.com/emad-ii/tfp/issues/13) in the public GitHub repository accompanying *The First Principle & Epistemic Zero*. The request cited the 2018 dissertation and the MPX revision preceding the December 9 announcement. As of December 27, 2026, issue #13 remained open with no comments. Kannon reports receiving no reply to either request.
+
 ## III. Attribution Finding
 
 The attribution request concerns the methodological movement from structural requisites to consequences across disciplines. It concerns the operation of inquiry, rather than the recurrence of an isolated term such as "zero." Kannon's dated record traces the development of that method from his earlier cross-disciplinary work through its explicit Zenetist articulation. His reply asks that this contribution be named and cited where the methodological move is presented as a discovery.
