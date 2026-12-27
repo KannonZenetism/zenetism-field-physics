@@ -113,6 +113,8 @@ Reception, apprehension, and communicative expression need not diminish together
 
 A being is not identical to any of the sensory faculties through which experience becomes accessible in embodiment. The cessation of the last operative sensory faculty concerns corporeal mediation rather than the existence of the witness. The transition from discernible presence to apparent absence concerns what another being can apprehend. It cannot determine the persistence of the witness. In Zenetism, bodily death is the cessation of a particular embodied expression, not the cessation of the individuated being.
 
+Experiences reported near bodily death can include encounters with deceased loved ones. A [2014 longitudinal study of hospice patients](https://doi.org/10.1089/jpm.2013.0371) found that most participants reported dreams or visions and that comforting experiences involving deceased persons became more prevalent as death approached. Clinical classification of such an experience and metaphysical discernment of what is encountered concern distinct inquiries. The occurrence of such an experience, including apprehension of a deceased person, is not in itself a manifestation of mental illness. Within Zenetism, death is a transition in embodied expression rather than the cessation of the individuated being. If the conditions of hypostatic access change as bodily death approaches, apprehension of relations ordinarily inaccessible during embodiment may become possible. The nature of a particular encounter remains open.
+
 ---
 
 **⚫↺KAI↺⚫**  
