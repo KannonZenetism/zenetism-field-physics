@@ -703,6 +703,8 @@ Meta identifies its informational designation as "AI info." In its December 2 up
 
 Meta's policy expressly connects content classification with distribution eligibility for the identified class of undisclosed media. X's account identifies an additional relation between content classification and the commercial presentation of posts.
 
+In an [October 2024 study](https://doi.org/10.1093/pnasnexus/pgae403), Sacha Altay and Fabrizio Gilardi report two preregistered experiments involving 4,976 participants in the United States and United Kingdom. Participants assessed even human-written headlines as less accurate and expressed less willingness to share them when presented with an AI-generated designation. The authors describe the effect as small and relate it to participants' expectation that the labeled material had been composed entirely by AI. This establishes an experimental instance of classification affecting reception independently of actual authorship.
+
 ### Structural Relevance
 
 These designations concern different categories. A designation of a person's public activity can imply originality, while a designation concerning the production of an image can extend in public apprehension to the accompanying intellectual work. The classification of an artifact's rendering is distinct from the historical origination of the architecture articulated through it. An AI-content label is also distinct from a determination of copyright status.
