@@ -689,15 +689,19 @@ The standing of an originating philosophical architecture warrants consideration
 ## C90 — Institutional Amplification and Asymmetric Content Classification
 
 **Event chronology:** Public responses to commercial influencing during 2026; the architect's observations of AI-content designations on social media posts  
-**Publication chronology:** CNN article, 2026-12-22; CNN X post recirculating the article, 2026-12-26  
+**Publication chronology:** Meta policy update, 2026-12-02; CNN article, 2026-12-22; CNN X post recirculating the article, 2026-12-26; X platform documentation consulted, 2026-12-26  
 **Development:** Institutionalization of public-facing content production and the distinction between classification and provenance  
-**Evidence basis:** [CNN, December 22](https://www.cnn.com/2026/12/22/style/influencers-pushback-2026) · [Syndicated CNN report](https://krdo.com/entertainment/cnn-style/2026/12/22/have-influencers-finally-lost-their-influence/) · Firsthand account of encountered social media designations
+**Evidence basis:** [CNN, December 22](https://www.cnn.com/2026/12/22/style/influencers-pushback-2026) · [Syndicated CNN report](https://krdo.com/entertainment/cnn-style/2026/12/22/have-influencers-finally-lost-their-influence/) · [Meta labeling policy, December 2 update](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) · [X platform documentation](https://help.x.com/en/business-and-advertising/brand-safety/industry-leadership-and-partnerships) · Firsthand account of encountered social media designations
 
 ### Findings
 
 CNN reports growing public objections to commercial influencing and describes a profession increasingly integrated into corporate and political institutions. The report also describes a shift from the designation "influencer" to "content creator," a term associated in the cited commentary with artistic expression and originality.
 
-I have encountered the designation "AI content" on some of my social media posts, particularly posts accompanied by images. This presents a contrast with the attribution of originality to publicly recognized "content creators."
+I have encountered the designation "AI content" on some of my Facebook posts, particularly posts accompanied by images. I have also encountered the designation "Made with AI" on X, accompanied by a four-pointed star symbol. These designations present a contrast with the attribution of originality to publicly recognized "content creators."
+
+Meta identifies its informational designation as "AI info." In its December 2 update, the company announced that realistic AI-generated media lacking required disclosure, and in some instances the profiles posting it, would become ineligible for recommendation on Facebook and Instagram. It described notification of restricted reach and a process for restoring eligibility through disclosure or review. X confirms the automatic application of its "Made with AI" designation to media detected as AI-generated, including detection through C2PA content provenance information. X presents this development in documentation directed toward advertisers.
+
+Meta's policy expressly connects content classification with distribution eligibility for the identified class of undisclosed media. X's account identifies an additional relation between content classification and the commercial presentation of posts.
 
 ### Structural Relevance
 
