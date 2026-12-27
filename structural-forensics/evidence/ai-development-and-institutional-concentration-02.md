@@ -686,6 +686,29 @@ The standing of an originating philosophical architecture warrants consideration
 
 ---
 
+## C90 — Institutional Amplification and Asymmetric Content Classification
+
+**Event chronology:** Public responses to commercial influencing during 2026; the architect's observations of AI-content designations on social media posts  
+**Publication chronology:** CNN article, 2026-12-22; CNN X post recirculating the article, 2026-12-26  
+**Development:** Institutionalization of public-facing content production and the distinction between classification and provenance  
+**Evidence basis:** [CNN, December 22](https://www.cnn.com/2026/12/22/style/influencers-pushback-2026) · [Syndicated CNN report](https://krdo.com/entertainment/cnn-style/2026/12/22/have-influencers-finally-lost-their-influence/) · Firsthand account of encountered social media designations
+
+### Findings
+
+CNN reports growing public objections to commercial influencing and describes a profession increasingly integrated into corporate and political institutions. The report also describes a shift from the designation "influencer" to "content creator," a term associated in the cited commentary with artistic expression and originality.
+
+I have encountered the designation "AI content" on some of my social media posts, particularly posts accompanied by images. This presents a contrast with the attribution of originality to publicly recognized "content creators."
+
+### Structural Relevance
+
+These designations concern different categories. A designation of a person's public activity can imply originality, while a designation concerning the production of an image can extend in public apprehension to the accompanying intellectual work. The classification of an artifact's rendering is distinct from the historical origination of the architecture articulated through it. An AI-content label is also distinct from a determination of copyright status.
+
+Where a derivative articulation receives public recognition as original work while the originating articulation is encountered through a designation of AI production, the design of the classification and distribution architecture can obscure the originating relation. The asymmetry concerns both public attribution and the visibility necessary for that attribution to be examined. Institutional amplification can increase the legibility of derivative accounts without changing their chronological relation to the origin. The structural mechanisms were articulated before the CNN report in `the-synthetic-provenance-problem.md` §§15–16 and `the-algorithmic-legibility-problem.md` §§8–9. Their continued operation can intensify the disparity.
+
+The parallel with the scriptural critique of the Pharisees and with later ecclesiastical prescriptions of "truth" concerns the substitution of institutional determination for individual discernment. A classification presented to the public becomes especially consequential when its recipients accept it in place of examining the work and its developmental record.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
