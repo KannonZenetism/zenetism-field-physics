@@ -443,6 +443,16 @@ IL₁ time is time falling apart. Not the steady tick of L₁'s clock, but the c
 
 ---
 
+### 7.3 Engagement and Experienced Duration
+
+The experienced duration of an interval while it is lived and the duration attributed to it retrospectively need not vary together. An engrossing activity may seem brief while it occurs, yet the period encompassing meaningful engagement may subsequently seem expansive. Anticipation of another such experience may also prolong the felt duration of the intervening interval. Conversely, days in which little evokes interest may seem prolonged while lived, even as years composed of those days seem to have passed rapidly.
+
+Reduced engagement is distinct from reduced novelty, memory formation, or the rate of sensory processing. A familiar activity may retain profound significance, while a novel experience may evoke little interest. The relation between a being and its experience may therefore contribute to experienced time apart from the quantity of information apprehended or recalled. These differences concern temporal experience rather than alteration of measured sequential duration.
+
+A [2015 experience-sampling study](https://pubmed.ncbi.nlm.nih.gov/25701720/) identified a relation between momentary temporal experience, affective states, and activities that engaged attention, with no significant age difference in the reported pace of present time. These observations support examining engagement as a distinct factor.
+
+---
+
 ## 8. Summary: The Temporal Spectrum
 
 ### 8.1 Quick Reference
