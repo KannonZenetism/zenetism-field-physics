@@ -51,6 +51,8 @@ Propst and colleagues randomized 130 patients receiving office-based pessary car
 
 Rare but serious complications illustrate the significance of the material relation. Rapp and colleagues documented a case of concurrent vesicovaginal and bilateral ureterovaginal fistulas associated with a retained pessary. Pereira and colleagues reported two cases of rectovaginal fistula associated with ring pessaries, in which removal and surgical correction were undertaken. [F4](https://doi.org/10.1016/j.urology.2020.04.049) and [F5](https://doi.org/10.1097/LGT.0000000000000629). The reports establish the documented complications and their particular clinical trajectories; population incidence and the suitability of an intervention in another case require different evidence.
 
+An adverse mechanical relation may originate with the initial fitting of a device or develop through subsequent changes in tissue condition. The technical feasibility of removing an embedded device and the physiological capacity to tolerate its removal are distinct. Documented removal procedures vary with the device's construction, the extent of tissue involvement, and the clinical condition of the person receiving care. [F7](https://doi.org/10.1007/s00192-006-0089-7) and [F8](https://doi.org/10.18203/2320-1770.ijrcog20253564).
+
 Mechanical support is not equivalent to anatomical restoration. A sustained benefit and a developing adverse material condition may coexist. Longitudinal responsibility for assessment concerns continuity of care as well as the condition of the intervention. The clinical designation of a retained device does not assign responsibility to the person receiving care.
 
 ### 3.3 Pharmacological Exposure within a Changing Configuration
@@ -107,6 +109,8 @@ Presently observable function, the capacity that sustains it, the ability to acc
 - F4. Rapp DE, Congleton JY, Boatman K, Karp N, Krupski T. Bilateral Ureterovaginal Fistulas and Vesicovaginal Fistula in Setting of Retained Pessary. *Urology*. 2020;141:e11–e13. [DOI](https://doi.org/10.1016/j.urology.2020.04.049).
 - F5. Pereira GMV, et al. Rectovaginal Fistula in Women With Pessary for Pelvic Organ Prolapse: A Case Series and Literature Review. *Journal of Lower Genital Tract Disease*. 2021;25(4):318–325. [DOI](https://doi.org/10.1097/LGT.0000000000000629).
 - F6. Ashby M, Fleming B, Wood M, Somogyi A. Plasma morphine and glucuronide (M3G and M6G) concentrations in hospice inpatients. *Journal of Pain and Symptom Management*. 1997;14(3):157–167. [DOI](https://doi.org/10.1016/S0885-3924(97)00020-1).
+- F7. Fernando RJ, Sultan AH, Thakar R. Management of the neglected vaginal ring pessary. *International Urogynecology Journal and Pelvic Floor Dysfunction*. 2007;18(1):117–119. [DOI](https://doi.org/10.1007/s00192-006-0089-7).
+- F8. Joshi B, Kaur J. Incarcerated vaginal ring pessary: a case report. *International Journal of Reproduction, Contraception, Obstetrics and Gynecology*. 2025;14(11):4049–4051. [DOI](https://doi.org/10.18203/2320-1770.ijrcog20253564).
 
 ---
 
