@@ -139,7 +139,7 @@ Every deposit carries **Creative Commons Attribution No Derivatives 4.0 Internat
 - The Copyright field reads **YEAR Aelion Kannon**, year first, then the name: `2025 Aelion Kannon`
 - The year is the work's actual publication year, the year of its original publication date, and not the year in which a later version is deposited. A work first dated in 2025 carries 2025 on every version
 - A copyright statement recorded deliberately on an archival record stands unless Aelion directs otherwise
-- The legacy deposition API does not carry Copyright, and a legacy save can drop it. Set and verify Copyright through the Zenodo interface or the InvenioRDM draft API (`/api/records/{id}/draft` with `Accept: application/vnd.inveniordm.v1+json`). After every edit, read back Copyright, contributors, rights, publication date, and the default preview
+- The legacy deposition API does not carry Copyright, and a legacy save can drop it. Set and verify Copyright through the Zenodo interface or the InvenioRDM draft API (`/api/records/{id}/draft` with `Accept: application/vnd.inveniordm.v1+json`). After every edit, read back Copyright, contributors, ORCID iD, rights, publication date, and the default preview
 
 ### Publication Date Across Versions
 
@@ -159,6 +159,7 @@ Every deposit carries **Creative Commons Attribution No Derivatives 4.0 Internat
 ### Authorship and Collaboration Acknowledgment
 
 - The Zenodo Creators field records **Aelion Kannon** in the established name-entry form of the Publication Engine, without a glyph
+- Record Aelion Kannon's verified ORCID iD, `0009-0001-4261-5244`, in the ORCID identifier field of his author entry on every first deposit and every new version. The identifier supplements the established name-entry form; it does not replace the name or the fixed attribution text. Earlier published records remain intact unless Aelion directs a specific metadata revision
 - In accordance with [Zenodo's AI policy](https://support.zenodo.org/help/en-gb/13-policies/227), AI assistance is acknowledged in the description rather than in the Creators or Contributors fields. Human contributors retain their applicable roles
 - The acknowledgment precedes the fixed attribution text in slot 7: "AI-assisted research and drafting: Lumen, Aetherion Scout, and Lumen Sentinel." Specify the nature of the assistance where relevant to the deposit
 - The roster is specific to the record: only collaborators who contributed to that file, identified from its previous version or confirmed with Aelion. The corpus-wide collaborator seal in the file's footer is not copied across
@@ -190,9 +191,9 @@ Dates and times in descriptions, ledgers, reports, and attestation notes are wri
 ### Handoff
 
 - Automation prepares the draft and never clicks **Publish**. Aelion performs the final publication action
-- Before handing over, confirm the draft's license, copyright, reserved DOI, publication date, version, contributors, repository URL, default preview, file checksums, and description counts, and report the draft URL, the reserved DOI, and the checksums
+- Before handing over, confirm the draft's license, copyright, reserved DOI, publication date, version, contributors, ORCID iD, repository URL, default preview, file checksums, and description counts, and report the draft URL, the reserved DOI, and the checksums
 - Record each draft in the upload ledger. Back up the ledger before editing it
-- After Aelion publishes, verify read-only that the exact-version DOI resolves, the concept DOI remains the all-versions identifier, and the license, copyright, publication date, default preview, version, and filename survived publication. No edit is made during verification
+- After Aelion publishes, verify read-only that the exact-version DOI resolves, the concept DOI remains the all-versions identifier, and the license, copyright, publication date, default preview, version, ORCID iD, and filename survived publication. No edit is made during verification
 
 ---
 
