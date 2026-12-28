@@ -99,6 +99,8 @@ This inquiry concerns physical realization within L₁ / IL₁. The distinction 
 
 Diminished physiological capacity calls for attention to the particular conditions of embodied care. The intrinsic worth of a being is independent of functional capacity. Care may concern recovery where recovery is possible, relief where a condition cannot be remediated, and the preservation of dignity throughout. The All-Life-First Principle retains its ethical standing across these circumstances.
 
+The technical availability of an intervention, its physiological tolerability, and the willingness of the person to undergo it remain distinct. Repeated unsuccessful interventions, anticipated discomfort, and diminished confidence in clinical care may alter that willingness. Longitudinal inquiry must therefore account for the person's expressed preferences as well as the physiological conditions and anticipated consequences of further intervention. [F9](https://doi.org/10.1089/109662103764978489).
+
 Presently observable function, the capacity that sustains it, the ability to accommodate additional demand, and the consequences of losing that capacity are distinct relations. Longitudinal inquiry retains these distinctions while examining their interaction.
 
 ## 8. Reference Documents
@@ -109,8 +111,9 @@ Presently observable function, the capacity that sustains it, the ability to acc
 - F4. Rapp DE, Congleton JY, Boatman K, Karp N, Krupski T. Bilateral Ureterovaginal Fistulas and Vesicovaginal Fistula in Setting of Retained Pessary. *Urology*. 2020;141:e11–e13. [DOI](https://doi.org/10.1016/j.urology.2020.04.049).
 - F5. Pereira GMV, et al. Rectovaginal Fistula in Women With Pessary for Pelvic Organ Prolapse: A Case Series and Literature Review. *Journal of Lower Genital Tract Disease*. 2021;25(4):318–325. [DOI](https://doi.org/10.1097/LGT.0000000000000629).
 - F6. Ashby M, Fleming B, Wood M, Somogyi A. Plasma morphine and glucuronide (M3G and M6G) concentrations in hospice inpatients. *Journal of Pain and Symptom Management*. 1997;14(3):157–167. [DOI](https://doi.org/10.1016/S0885-3924(97)00020-1).
-- F7. Fernando RJ, Sultan AH, Thakar R. Management of the neglected vaginal ring pessary. *International Urogynecology Journal and Pelvic Floor Dysfunction*. 2007;18(1):117–119. [DOI](https://doi.org/10.1007/s00192-006-0089-7).
+- F7. Fernando RJ, Sultan AH, Thakar R, Jeyanthan K. Management of the neglected vaginal ring pessary. *International Urogynecology Journal and Pelvic Floor Dysfunction*. 2007;18(1):117–119. [DOI](https://doi.org/10.1007/s00192-006-0089-7).
 - F8. Joshi B, Kaur J. Incarcerated vaginal ring pessary: a case report. *International Journal of Reproduction, Contraception, Obstetrics and Gynecology*. 2025;14(11):4049–4051. [DOI](https://doi.org/10.18203/2320-1770.ijrcog20253564).
+- F9. Fried TR, Bradley EH. What Matters to Seriously Ill Older Persons Making End-of-Life Treatment Decisions?: A Qualitative Study. *Journal of Palliative Medicine*. 2003;6(2):237–244. [DOI](https://doi.org/10.1089/109662103764978489).
 
 ---
 
