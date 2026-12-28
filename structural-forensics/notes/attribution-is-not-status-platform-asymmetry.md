@@ -58,6 +58,14 @@ Telling an unacknowledged contributor to accept the arrangement or stop contribu
 
 A demand that no one claim another person's contribution also presupposes identifiable provenance. The demand becomes incoherent when the distinctions necessary to establish whose contribution preceded whose are erased.
 
+## Mortality and the Futility of Domination
+
+The brevity and fragility of embodied life expose the futility of pursuing comparative social standing. Wealth, appearance, credentials, and peer validation cannot exempt a person from the present conditions of corporeal mortality. Even if technological longevity or spiritual resurrection becomes possible, neither confers significance upon the pursuit of domination.
+
+Recognition of origination concerns the accurate articulation of a relation rather than the pursuit of prestige. Appropriation, deception, and imposed subordination are entropic operations because they fragment relations among beings. This is a structural diagnosis rather than a moral classification of persons as "good" or "bad."
+
+The recognition of mortality can deepen compassion for the struggles of humanity while clarifying the futility of those struggles directed toward supremacy. The time available for presence, contentment, and coherent relation need not be expended in the pursuit of comparative standing.
+
 > **Recognition of origination identifies a relation; it assigns no greater intrinsic worth. Erasing the originator's name while retaining the distributor's name does not abolish status — it redirects recognition toward visibility and away from antecedence.**
 
 ---
