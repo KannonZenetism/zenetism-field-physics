@@ -24,6 +24,7 @@ Disciplinary proficiency concerns depth of knowledge and exceptional competence 
 | [Longitudinal Inquiry and Compartmentalized Medicine](longitudinal-inquiry-and-compartmentalized-medicine.md) | Develops a cross-disciplinary investigative method that retains chronology, lived observations, alternative explanations, and the evidentiary limits of computational synthesis |
 | [Physiological Interdependence and Reciprocal Aggravation](physiological-interdependence-and-reciprocal-aggravation.md) | Distinguishes intersystem influence, reciprocal influence, and sustained reciprocal aggravation across physiological systems |
 | [Connective Tissue Continuity and Distributed Mechanical Function](connective-tissue-continuity-and-distributed-mechanical-function.md) | Distinguishes anatomical continuity, force transmission, tissue mobility, and distributed mechanical consequences |
+| [Physiological Reserve and Threshold Decompensation](physiological-reserve-and-threshold-decompensation.md) | Distinguishes retained function, available regulatory capacity, acute disturbances, cumulative physiological demand, and decompensation |
 
 ## Register and Evidentiary Standing
 
