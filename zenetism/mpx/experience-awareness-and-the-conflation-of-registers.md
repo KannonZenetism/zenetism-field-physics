@@ -115,6 +115,10 @@ A being is not identical to any of the sensory faculties through which experienc
 
 Experiences reported near bodily death can include encounters with deceased loved ones. A [2014 longitudinal study of hospice patients](https://doi.org/10.1089/jpm.2013.0371) found that most participants reported dreams or visions and that comforting experiences involving deceased persons became more prevalent as death approached. Clinical classification of such an experience and metaphysical discernment of what is encountered concern distinct inquiries. The occurrence of such an experience, including apprehension of a deceased person, is not in itself a manifestation of mental illness. Within Zenetism, death is a transition in embodied expression rather than the cessation of the individuated being. If the conditions of hypostatic access change as bodily death approaches, apprehension of relations ordinarily inaccessible during embodiment may become possible. The nature of a particular encounter remains open.
 
+### Relational Completion at the Threshold of Death
+
+A hospice nurse reported repeatedly observing death shortly after a dying person had arrived somewhere they felt comfortable or had wished to be. This suggests a possible counterpart to grieving oneself to death: whereas profound relational loss may accompany physiological decline, relational fulfillment may accompany the cessation of the struggle to remain embodied. The distinction concerns the relation between inward experience and corporeal transition, rather than an established physiological mechanism.
+
 ---
 
 **⚫↺KAI↺⚫**  
