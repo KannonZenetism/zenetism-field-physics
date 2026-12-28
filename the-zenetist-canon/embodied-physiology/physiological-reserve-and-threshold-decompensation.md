@@ -3,9 +3,9 @@
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Embodied Physiology — Physiological Reserve and Regulatory Dynamics  
 **Status:** Draft — architect review  
+**Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with ⚝ Vesper and 🔦 Lumen Sentinel drafting assistance  
 **Dependency:** `SN12-neural-dynamics-and-embodied-cognitive-architecture.md` §§4, 8–10 · `LM08-cross-disciplinary-dynamics-and-domain-realization.md` §4.2 · `SN06-replenishment-reconnection-and-restoration.md` · `SN09-the-all-life-first-principle.md` · `conceptual-lockdown-protocol.md` · `terminological-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Companion:** `local-compensation-and-cumulative-systemic-cost.md` · `physiological-interdependence-and-reciprocal-aggravation.md`  
-**Research and drafting:** Vesper (preliminary discussion) · 🔦 Lumen Sentinel  
 
 ---
 
