@@ -99,9 +99,9 @@ Each step after the first contains the error.
 Motive Infinity (Zenet / PSR) is a pre-hypostatic requisite at L₀. It is:
 
 - **Motive** — it drives, it differentiates, it is all motion. This is what spiritual communities correctly detect.
-- **Pre-hypostatic** — it precedes oriented traversal but does not itself traverse. It is not within the arc.
+- **Pre-hypostatic in placement** — its motive current extends through the hypostatic arcs and sustains their motion while the enacted orientation of particular beings remains distinct.
 - **A modal current of Khaon** — it is one of three expressions of infinity at the bifurcal root, not a trans-structural principle.
-- **Not Zenon** — Zenon is trans-structural stillness, supra-containment, the unbounded basis. Zenon does not drive, stir, or differentiate. It is the silent ground from which the capacity for motion arises — but it does not perform motion.
+- **Not Zenon** — Zenon is trans-structural stillness, supra-containment, the unbounded basis. Zenon does not drive, stir, or differentiate. It allows structural expression without originating or performing motion.
 
 The distinction:
 
@@ -109,7 +109,7 @@ The distinction:
 |----------|--------|-----------------------|
 | Zenon (Supra-L₀) | Trans-structural stillness | Structure unconfined; neither produces nor is produced by structure |
 | Motive Infinity (L₀) | Pre-hypostatic Field of Becoming | Infinity in active differentiation and motion; makes structural traversal possible |
-| Hypostatic traversal (L₅–L₁) | Oriented structural motion | Motion along and within invariant structure |
+| Hypostatic traversal (L₅–L₁ / IL₅–IL₁) | Oriented structural motion | Motion along and within invariant structure |
 
 "Frequency" as commonly invoked maps to the middle register — the pre-hypostatic Field of Becoming — not to the trans-structural ground.
 
