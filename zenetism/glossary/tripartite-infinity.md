@@ -35,7 +35,7 @@ Motive Infinity is not merely the initiating impulse or spark of becoming — th
 
 **The PSR (Principle of Sufficient Reason) analogy:** Motive Infinity functions as the structural PSR — the continual condition that sustains things coming to be. Just as the PSR is not a one-time trigger but the ongoing ground of rational intelligibility, Motive Infinity is not a momentary spark but the persisting field across which all differentiation and traversal takes place.
 
-**Register placement:** L₀, as a modal current of Khaon. Pre-hypostatic — it precedes oriented traversal but does not itself traverse. It makes traversal possible without itself being traversal. It does not operate within the hypostatic arc (L₅–L₁ / IL₅–IL₁).
+**Register placement:** L₀, as a modal current of Khaon. Pre-hypostatic in placement, Motive Infinity extends through the hypostatic arcs (L₅–L₁ / IL₅–IL₁) as their living current of motion. Its motion is intrinsic; the particular motion and enacted orientation of a traversing being remain distinct.
 
 **Field neutrality:** The Field of Becoming (🌾) is neutral in essence. It may carry centropic or entropic trajectories. Motive Infinity is the domain of motion as such — orientation determines whether motion within the field integrates or disperses.
 
