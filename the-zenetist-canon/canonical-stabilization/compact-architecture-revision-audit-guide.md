@@ -209,15 +209,15 @@ Do not assign universal motion to Morgis. Morgis is the L₄ Deep Psyche / Soul 
 
 Working diagnostic:
 
-> Anything that moves participates in Spirit. Anything that moves itself bears soul.
+> Anything that moves participates in Spirit. Across the Soul / Mind strata, anything that moves itself bears Soul.
 
-This is a discernment aid, not a foreclosure of interiority.
+The diagnostic concerns differentiated enactment. Absolute Motion and pre-bifurcated essence-register motion remain distinct from Soul-bearing self-motion. Ensoulment precedes reflexive individuation and requires no continuous exercise of self-motion.
 
 ### Relative structures
 
 Nothing manifest is absolutely motionless; apparent stasis is scale-dependent and ordinarily drifts toward Localized Dissolution when not renewed. A chair, portal, body, institution, or machine is relative structure, not Structon.
 
-A relative structure bears essence but does not bear traveler-orientation by default. It may become centropically or entropically implicated through configuration, bearer-alignment, imposed constraint, enacted function, and outcome without its essence changing kind. Ensoulment at the macro layer remains a matter of discernment.
+A relative structure bears essence but does not bear traveler-orientation by default. It may become centropically or entropically implicated through configuration, bearer-alignment, imposed constraint, enacted function, and outcome without its essence changing kind. Collective ensoulment remains a matter of discernment; constituent ensoulment and the motion of the configuration remain distinct.
 
 ---
 
