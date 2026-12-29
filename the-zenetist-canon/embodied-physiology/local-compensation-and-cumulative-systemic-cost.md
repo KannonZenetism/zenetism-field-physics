@@ -71,6 +71,14 @@ For ten hours of exposure, the two regional records are:
 
 B reduces the stipulated burden at the initiating region while increasing the burden at the adjoining region. The comparison establishes the possibility of divergent regional trajectories in the construction. The scores represent assumptions of the example. Comparing or aggregating them across regions would require justified weighting, relevant outcomes, and an account of adaptation and recovery.
 
+### 3.3 Antecedent Vulnerability and Persistent Muscular Recruitment
+
+Mechanical support, resting muscular tone, and functional capacity are distinct. Diminished muscular or connective tissue support may coexist with excessive muscular tension. Inherited tissue characteristics may contribute to susceptibility without determining an identical physiological expression among relatives. Genetic research on pelvic organ prolapse identifies associations involving connective tissue, whereas the familial relation between prolapse and hypertonicity remains a question of investigation. [A8](https://doi.org/10.1038/s41467-022-31188-5).
+
+A possible developmental sequence involves diminished initial support, mechanical strain exceeding available tolerance, and subsequent protective muscular recruitment that persists as the physiological configuration changes. Reports of hard-flaccid syndrome following mechanical strain provide a clinical context for investigating this sequence. [A9](https://doi.org/10.1186/s12610-020-00105-5). In hard-flaccid syndrome, persistent muscular contraction that impairs relaxation constitutes continuing functional impairment, not restoration. It may also change mechanical demand.
+
+The reason an intervention is sought also requires distinction from the physiological operation it is intended to change. Limited sexual interest or aversion to tactile contact is not equivalent to impaired pelvic muscular or vascular function. An intervention directed toward a misidentified physiological deficit may introduce an acquired impairment where none was previously established.
+
 ## 4. The Cumulative Question
 
 The observation interval matters. Repeated loading may interact with recovery, changing capacity, and other activity. Exposure duration is not equivalent to damage. Pain intensity is not equivalent to exposure. A posture that appears asymmetric may be adaptive, incidental, structurally determined, or associated with impairment. Assessment must compare those alternatives.
@@ -106,6 +114,8 @@ Local preservation and encompassing restoration are different questions. An inve
 - A5. Krause F, Wilke J, Vogt L, Banzer W. Intermuscular force transmission along myofascial chains: a systematic review. *Journal of Anatomy*. 2016;228:910–918. [DOI](https://doi.org/10.1111/joa.12464).
 - A6. McEwen BS. Stress, adaptation, and disease. Allostasis and allostatic load. *Annals of the New York Academy of Sciences*. 1998;840:33–44. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9629234/).
 - A7. Ajimsha MS, Shenoy PD, Surendran PJ, Jacob P, Bilal MJ. Evidence of in-vivo myofascial force transfer in humans: a systematic scoping review. *Journal of Bodywork and Movement Therapies*. 2022;32:183–195. [DOI](https://doi.org/10.1016/j.jbmt.2022.05.006).
+- A8. Pujol-Gualdo N, et al. Advancing our understanding of genetic risk factors and potential personalized strategies for pelvic organ prolapse. *Nature Communications*. 2022;13:3584. [DOI](https://doi.org/10.1038/s41467-022-31188-5).
+- A9. Abdessater M, Kanbar A, Akakpo W, Beley S. Hard flaccid syndrome: state of current knowledge. *Basic and Clinical Andrology*. 2020;30:7. [DOI](https://doi.org/10.1186/s12610-020-00105-5).
 
 ---
 
