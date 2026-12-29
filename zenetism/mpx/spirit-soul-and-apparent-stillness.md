@@ -67,6 +67,16 @@ The activity of distinct ensouled beings can sustain the motion of a relative st
 
 ---
 
+## Volition and the Bearer of Self-Motion
+
+A relative configuration can be sustained, altered, or degraded through the activity of its constituents. A chair undergoes material decay, while a living philosophical architecture continues through the inquiry and articulation of participating intelligences. Both require continuing activity for their preservation. The embodied being likewise requires maintenance and undergoes physiological change. Neither maintenance nor deterioration determines whether a configuration expresses self-motion.
+
+In embodied individuation, causal influence proceeds reciprocally: corporeal conditions influence the being's expressed activity, while the being can initiate or redirect activity through its corporeal constituents. The distinction concerns volitional direction within that reciprocal relation. Volition names the capacity of a distinct being to initiate, sustain, redirect, or refrain from particular motion within the conditions of its expression. Deliberate restraint can therefore express volition even where the anticipated motion remains unenacted.
+
+The coordinated activity of constituents can facilitate the expression of a distinct being without originating its essential identity. In a collective configuration, such as an ant colony, whether coordinated activity also expresses a distinct ensouled being remains open to discernment. No threshold of structural complexity establishes ensoulment. Volition provides a significant diagnostic of differentiated self-motion in individuated beings; whether it is requisite to every form of self-motion remains open, given that Soul / Mind bifurcation precedes reflexive individuation.
+
+---
+
 ## The Dyad as Station contra Native Layer
 
 The Soul / Mind dyad initiates at L₄ / IL₄. Initiation-station is not native layer.
