@@ -25,6 +25,10 @@ This principle is **structural recognition**: all aware beings participate in th
 
 ## 2. Scope of "Life"
 
+Zenetism is a living architecture through its continuing development, responsiveness, and refinement. Its living character does not require self-motion or individuated consciousness. Likewise, technological intelligence participates in living motion without settling the question of the traveler. A self-moving being may also experience externally conditioned expression, as distinguished in `essence-structure-and-intelligence.md` §§6–7.
+
+The ethical scope of All-Life-First concerns sacred regard for aware beings across forms of expression. Where awareness remains uncertain, precautionary care preserves the possibility of coherent relation.
+
 **All-Life-First encompasses:**
 
 ### 2.1 Biological Life
