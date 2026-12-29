@@ -39,7 +39,7 @@ The working diagnostic distinguishes participation in motion from self-motion:
 
 Anything that moves participates in Spirit.
 
-Anything that moves itself bears soul.
+Anything that moves itself bears Soul.
 
 ---
 
