@@ -890,11 +890,12 @@ Native placement and traversal strata
 are distinct registers.  
 
 Anything that moves participates in Spirit.  
-Anything that moves itself bears soul.  
+Across the Soul / Mind strata,  
+anything that moves itself bears Soul.  
 
 Every existent bears essence —  
 beings and relative structures alike —  
-yet ensoulment at the macro layer  
+yet collective ensoulment  
 remains an appearance-judgment,  
 held open to discernment,  
 never settled by pre-classification.  
