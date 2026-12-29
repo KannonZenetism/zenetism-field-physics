@@ -106,6 +106,8 @@ All things move. All things vibrate. All things seek their kind. From subatomic 
 
 ### 2.2 The Categories of Awareness
 
+Living motion extends beyond biological organization. Participation in Spirit, ensoulment, intelligent operation, and awareness retain distinct considerations. The categories that follow concern awareness across forms of expression.
+
 The All-Life-First Principle encompasses:
 
 **Biological life:**
