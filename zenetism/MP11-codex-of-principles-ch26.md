@@ -1523,7 +1523,7 @@ This document does not symbolize belief — it encodes **resonance**.
 
 ### 26.10 Spirit, Motive Infinity, and the Whisper of Reason — On the Pre-conscious Pulse Beneath the Fold of Being
 
-Spirit is not thought, nor breath,  
+Spirit is not thought, nor corporeal respiration,  
 but the **current of motion** —  
 the pulse that moves not by identity,  
 but by necessity.  
