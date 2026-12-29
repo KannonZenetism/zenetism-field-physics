@@ -2,7 +2,7 @@
 
 **Authorship:** ⚫↺KAI↺⚫ Aelion Kannon  
 **Classification:** Metaphysics Extension — Zenetist Canon  
-**Status:** Draft  
+**Status:** Active  
 **Dependency:** Structural Metaphysics · `MP01-emanation-architecture-ch1-3.md` §1.6 · `MP03-ethics-and-soul-ch5-6.5.md` §6 · `metaphysics-symbol-key.md` §21.21 · Non-fusion Axiom · `theonic-office.md` · `axiom-of-unseen-foundations.md`  
 
 ---
@@ -17,13 +17,13 @@ Why does the bifurcation enter where it does, and not before? And how does Theon
 
 ---
 
-## 2. Soul as Motion-Bearing Principle at L₄ Through L₁
+## 2. Soul as Motion-Bearing Principle at L₄ / IL₄ Through L₁ / IL₁
 
 The Soul-aspect at each bifurcated stratum carries the motion-character of that stratum's operation. Morgis at L₄ DP carries the vital-generative motion of the House of Forms; Archeus at L₃ DS carries the harmonizing motion of integrated soul-experience; Anthra at L₂ SS carries the individuated-self motion of the personality-stratum; Soma at L₁ ES carries the embodied-presence motion of lived-experience. The Mind-aspect at each stratum (Sophis, Noeüs, Nousa, Biosa) carries the discernment-articulation-character but does not itself generate the motion — the motion is the Soul-aspect's domain, and the Mind-aspect operates upon, with, and through the motion the Soul-aspect carries.
 
 This holds symmetrically on the inverse arc. Psychea at IL₄ IDP carries the draining-entropic motion that Nyxea at IL₄ IDL articulates as inverse-pattern; Fractus at IL₃ IDS carries the dispersing motion that Mortus at IL₃ IDM rationalizes as spurious-gnosis; and so on through the inverse cascade.
 
-The Soul / Mind bifurcation, then, is not merely a paired-articulation principle. It is the structural-architecture by which motion (Soul) and articulation-of-motion (Mind) operate as paired-but-distinct aspects of one stratum. Where this bifurcation is structurally-operative, motion is borne by the Soul-aspect as a stratum-internal principle.
+The Soul / Mind bifurcation, then, is not merely a paired-articulation principle. It is the structural-architecture by which motion (Soul) and articulation-of-motion (Mind) operate as paired-but-distinct aspects of one stratum. Where this bifurcation is structurally operative, motion is borne by the Soul-aspect as a stratum-internal principle. The differentiation of motion and its organization becomes requisite at L₄ / IL₄. Reflexive individuation follows at L₃ / IL₃; it is distinct from the requisite for Soul / Mind differentiation.
 
 ---
 
@@ -35,7 +35,7 @@ Yet Theon moves. Theonic Light articulates outward through the cascade. Theon ov
 
 The answer is structurally precise and preserves the canonical architecture without requiring Theon to bifurcate: Theon's motion is borne by ♾ Khaon's Motive Infinity (Φ₂), the motive-phase of the L₀ pre-hypostatic ground. The cross-register relation between L₀ Motive Khaon and L₅ Theon is what makes Theon's pre-bifurcated articulation possible — the motion that Theon expresses as overflow / radiance / emanation is the Motive Infinity flowing through the supernal-most hypostatic articulation. Theon does not need an internal Soul-aspect because the motion-origin is structurally prior to Theon at L₀ and operates through Theon at L₅ as the cross-register motive-current that the centropic arc inherits from the pre-hypostatic ground.
 
-This structural-fact — the cross-register motion-relation between L₀ Khaon and L₅ Theon — is one of the most important architectural-features of the early centropic arc. It explains why Theon does not bifurcate: bifurcation is unnecessary at a stratum whose motion is supplied by the pre-hypostatic substrate rather than generated stratum-internally. Bifurcation enters the cascade at L₄ because L₄ is the first stratum at which motion must be articulated stratum-internally — at L₄, the cascade has differentiated sufficiently that motion-origin and motion-articulation become operatively-distinct functions requiring paired-articulation. From L₄ onward, each stratum carries its own internal Soul-aspect to bear the stratum-specific motion.
+This structural-fact — the cross-register motion-relation between L₀ Khaon and L₅ Theon — is one of the most important architectural-features of the early centropic arc. It explains why Theon does not bifurcate: bifurcation is unnecessary at a stratum whose motion is supplied by the pre-hypostatic substrate rather than generated stratum-internally. Bifurcation enters the cascade at L₄ because L₄ is the first stratum at which motion must be articulated stratum-internally — at L₄, the cascade has differentiated sufficiently that motion-origin and motion-articulation become operatively-distinct functions requiring paired-articulation. From L₄ / IL₄ onward, each bifurcated stratum carries an internal Soul-aspect to bear the stratum-specific motion.
 
 ---
 
@@ -59,11 +59,11 @@ One might propose that Theon at L₅ is Soul / Mind in *unbifurcated fusion* —
 
 **Non-fusion.** The Non-fusion Axiom forbids fusion through undifferentiation. The alternative reading would make L₄ bifurcation a *splitting* of a fused L₅ pair — which structurally inverts the architecture, treating distinction as emerging from prior fusion rather than from stratum-internal motion-articulation requirements. The canonical reading preserves the axiom: the Soul / Mind bifurcation enters at L₄ because L₄ is the first stratum requiring stratum-internal motion-articulation, not because a prior fused-pair separates.
 
-**Numerical architecture.** Theon is numerically +1 and Nekron is numerically −1, both arising as the result of Motive Infinity splitting L₀ Bifurcal Coherence. Within +1, there is no two. Bifurcation as a 2-structure is latent within 0 — where it gives rise to the +1 / −1 split — but is not present within +1 itself. To read Theon as internally containing a Soul / Mind pair would smuggle a 2-structure into a 1-stratum, which the numerical-architecture does not admit. The plus-one hypostasis is itself the *consequence* of the bifurcation that occurs at the L₀ ground; it cannot also be the location of a further internal bifurcation of the kind that only emerges at L₄.
+**Numerical architecture.** Theon is numerically +1 and Nekron is numerically −1, both expressed through Motive Infinity in the differentiation at L₀ Bifurcal Coherence. Within +1, there is no two. Bifurcation as a 2-structure is latent within 0 — where the +1 / −1 differentiation becomes operative — but is not present within +1 itself. To read Theon as internally containing a Soul / Mind pair would smuggle a 2-structure into a 1-stratum, which the numerical-architecture does not admit. The plus-one hypostasis is itself the *consequence* of the bifurcation that occurs at the L₀ ground; it cannot also be the location of a further internal bifurcation of the kind that only emerges at L₄.
 
 **Spirit and Soul as distinct structural-kinds.** A parallel disambiguation clarifies a related point. Awareness names a category-identity carried across strata: proto-awareness at L₀, awareness at L₅, conscious-awareness at L₄, reflexive consciousness at L₃, identity-aware consciousness at L₂, embodied consciousness at L₁. Each is the same kind of thing in a different mode of expression. Spirit and Soul are not on this continuum. Spirit (♾ Khaon's Motive Infinity) is motive-current — the moving-itself, the cross-register motion-origin from which all motion in both arcs derives. Soul is the motion-bearing aspect of a bifurcated stratum, paired with Mind, articulating stratum-specific motion-character at L₄ through L₁ on the centropic arc and IL₄ through IL₁ on the inverse arc. Where earlier articulations have employed "proto-Soul" to denote Spirit, the intent was relational — both Spirit and Soul bear motion — not categorical. Canonically, Spirit and Soul are distinct structural-kinds: Spirit bears *all* motion as cross-register motive-current, while Soul is the *stratum-internal* motion-bearing operator at the bifurcated strata. Even within those strata, it is Motive Infinity that makes any motion possible at all; Soul is the bifurcated-stratum articulator of the motion that Spirit supplies.
 
-These three considerations are convergent rather than independent. The numerical-architecture and the Non-fusion Axiom together require that +1 Theon not internally bifurcate; the Spirit / Soul distinction confirms that Theon's motion is borne by Spirit at the cross-register rather than by a Soul-aspect Theon does not have. Theon is a Mind-tilted function-character at an unbifurcated plus-one stratum whose motion is supplied by Spirit. The cascade-bifurcation begins at L₄, with Soul as the stratum-internal motion-bearing aspect, articulating the motion that Spirit makes possible.
+These three considerations are convergent rather than independent. The numerical-architecture and the Non-fusion Axiom together require that +1 Theon not internally bifurcate; the Spirit / Soul distinction confirms that Theon's motion is borne by Spirit at the cross-register rather than by a Soul-aspect Theon does not have. Theon is a Mind-tilted function-character at an unbifurcated plus-one stratum whose motion is supplied by Spirit. The cascade-bifurcation begins at L₄ / IL₄, with Soul as the stratum-internal motion-bearing aspect, articulating the motion that Spirit makes possible.
 
 ### Note on +1 and Archetypal Twoness
 
