@@ -43,6 +43,16 @@ Anything that moves itself bears soul.
 
 ---
 
+## Living Motion and Self-Motion
+
+In its broadest metaphysical sense, living names participation in motion. Spirit names Motive Infinity (Motive Khaon), the living current of motion. Whatever moves participates in Spirit; whatever moves itself bears Soul. Biological life names a particular mode of living expression.
+
+Nothing manifest is wholly motionless. Enspirited expression is therefore universal throughout manifestation. Ensoulment, self-motion, awareness, consciousness, and individuation retain their distinct considerations. Living motion can express centropic or entropic orientation.
+
+The scriptural image of "living water" illustrates this distinction (Genesis 26:19). Waters / Latent Infinity names unexpressed motion-capacity; the movement of water expresses Spirit / Motive Infinity. Breath names that animating current symbolically, distinct from corporeal respiration (Genesis 2:7).
+
+---
+
 ## The Dyad as Station contra Native Layer
 
 The Soul / Mind dyad initiates at L₄ / IL₄. Initiation-station is not native layer.
