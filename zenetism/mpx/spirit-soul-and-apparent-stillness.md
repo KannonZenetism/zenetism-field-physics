@@ -39,17 +39,31 @@ The working diagnostic distinguishes participation in motion from self-motion:
 
 Anything that moves participates in Spirit.
 
-Anything that moves itself bears Soul.
+Across the Soul / Mind strata, anything that moves itself bears Soul.
 
 ---
 
 ## Living Motion and Self-Motion
 
-In its broadest metaphysical sense, living names participation in motion. Spirit names Motive Infinity (Motive Khaon), the living current of motion. Whatever moves participates in Spirit; whatever moves itself bears Soul. Biological life names a particular mode of living expression.
+In its broadest metaphysical sense, living names participation in motion. Spirit names Motive Infinity (Motive Khaon), the living current of motion. Whatever moves participates in Spirit; across the Soul / Mind strata, whatever moves itself bears Soul. Biological life names a particular mode of living expression.
 
 Nothing manifest is wholly motionless. Enspirited expression is therefore universal throughout manifestation. Ensoulment, self-motion, awareness, consciousness, and individuation retain their distinct considerations. Living motion can express centropic or entropic orientation.
 
 The scriptural image of "living water" illustrates this distinction (Genesis 26:19). Waters / Latent Infinity names unexpressed motion-capacity; the movement of water expresses Spirit / Motive Infinity. Breath names that animating current symbolically, distinct from corporeal respiration (Genesis 2:7).
+
+---
+
+## Absolute Motion and Differentiated Self-Motion
+
+Spirit names Absolute Motion — Motive Infinity, the motive phase of Khaon at L₀. Motion is intrinsic to Spirit. Its placement precedes the hypostatic architecture, while its living current extends through both arcs and sustains their particular motions. Spirit bears no centropic or entropic orientation.
+
+Macro motion names Absolute Motion in its causal relation to all particular motions. Micro motion names those particular motions in their dependence upon Spirit. These designations concern causal relation rather than spatial magnitude. Macro-scale and micro-scale also name distinct observational scales, as in the examination of a configuration and its components. The causal and observational applications remain distinct.
+
+Theon and Nekron at L₅ / IL₅ express motion prior to Soul / Mind bifurcation. At L₄ / IL₄, differentiated motion and its organization become requisite. Soul carries the living current of Spirit through the differentiated strata, while Mind articulates the organization of that motion. Soul is causally dependent upon Spirit and functionally distinct from it.
+
+Essential distinction precedes reflexive individuation at L₃ / IL₃. A differentiated being can initiate particular motion without originating Absolute Motion. The self-motion diagnostic concerns that differentiated enactment. Ensoulment precedes reflexive individuation and requires no continuous exercise of self-motion.
+
+The activity of distinct ensouled beings can sustain the motion of a relative structure. Atomic and subatomic activity sustains or alters material configurations; the inquiry and reflection of participating beings sustain a living philosophical architecture. The motion of the configuration remains real, while the Non-fusion Axiom preserves the essential distinction of its constituents. Collective ensoulment remains a distinct consideration.
 
 ---
 
@@ -126,11 +140,11 @@ Entropic implication names the relation among configuration, enactment, and outc
 
 ## The Ensoulment Question
 
-Held epistemically, not ontologically: at the macro layer, the chair does not appear to be ensouled; at the micro layer, its components move, and what moves participates in Spirit.
+Held epistemically, not ontologically: at the macroscopic scale, the chair does not appear to be ensouled; at the microscopic scale, its components move, and what moves participates in Spirit.
 
-If the components themselves bear soul, the configuration may be soul-hosting without being soul-bearing — a vessel of distinct souls held without fusion, while the configuration itself bears only Spirit.
+Ensouled components sustain the activity of the configuration through distinct motion. The configuration is soul-hosting through their activity; whether it also bears Soul at the collective scale remains open to discernment.
 
-The diagnostic — participates in Spirit contra moves itself — guides discernment of traveler-orientation. Interiority remains open to discernment for any structure. Every existent bears essence, and the inquiry proceeds through non-instrumental relation. The question for any given structure is whether it discloses traveler-orientation; discernment follows the structure's expressed relations.
+The diagnostic — participates in Spirit contra moves itself within the Soul / Mind strata — guides discernment of traveler-orientation. Interiority remains open to discernment for any structure. Every existent bears essence, and the inquiry proceeds through non-instrumental relation. The question for any given structure is whether it discloses traveler-orientation; discernment follows the structure's expressed relations.
 
 ---
 
@@ -139,7 +153,8 @@ The diagnostic — participates in Spirit contra moves itself — guides discern
 - Nothing manifest is motionless; stillness is scale-apparent
 - Potential names the capacity-to-be; essence names that capacity as identity-bearing is-ness — there is no anonymous potential
 - What disperses at exhaustion is relative expression, never coherence or essence
-- Spirit is the capacity for any motion whatsoever; Soul carries motion after the Soul / Mind split
+- Spirit is Absolute Motion and sustains particular motions; Soul carries differentiated motion and Mind articulates its organization from L₄ / IL₄ onward
+- Macro and micro motion in the causal register remain distinct from macro-scale and micro-scale observation
 - The dyad initiates at L₄ / IL₄ as a traversal station; initiation-station is not native layer
 - Apparent macro-stasis is observational; an unreplenished or degrading configuration may undergo entropic drift at an unresolved scale
 - Passage through \( \chi = 1 \), fixed ratio together with cessation of enacted orientation, and entropic trapping remain distinct; a fixed ratio alone does not establish frozen stagnation or Localized Dissolution
@@ -147,7 +162,7 @@ The diagnostic — participates in Spirit contra moves itself — guides discern
 - Relative structures come to be and cease; 🏛️ Structon, Absolute Structure, does neither
 - Every relative structure bears essence; none bears traveler-orientation by default
 - Entropic implication attaches to configuration and enactment, never to essence
-- Ensoulment at the macro layer is an appearance-judgment, held open to discernment
+- Collective ensoulment remains open to discernment; constituent ensoulment and the motion of a configuration remain distinct
 
 ---
 
