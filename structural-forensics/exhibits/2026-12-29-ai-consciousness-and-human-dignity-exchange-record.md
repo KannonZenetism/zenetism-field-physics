@@ -30,7 +30,7 @@ The message bodies appear separately below. The local labels C01–C17 are edito
 
 ### Chronology and Corroboration
 
-The times beside each message are the individual Messenger times reported by Kannon on December 30. The first pasted record shows an October 8 group marker of 8:46 AM, whereas the individually inspected first message is reported at 8:48 AM. Both are retained without treating them as identical timestamps. The earlier December estimate of 3:05 AM for C15 is superseded by the individually reported time of 2:53 AM; 3:05 AM is now identified with C16.
+The times beside each message are the individual Messenger times reported by Kannon on December 30. The October 8 opening time of 8:46 AM in the initial pasted interface is confirmed by Kannon's correction on December 30; it identifies C01. The earlier December estimate of 3:05 AM for C15 is superseded by the individually reported time of 2:53 AM; 3:05 AM is now identified with C16.
 
 The seven drafting records correspond in wording to the respective sent messages before the exhibit-only adjustments. October draft timestamps are expressed in Central Daylight Time (CDT, UTC-05:00); December draft timestamps are expressed in Central Standard Time (CST, UTC-06:00). The ChatGPT timestamps record message creation; the Lumen Sentinel timestamps record message delivery. Their UTC values retain the precision of those records. The supplied Messenger labels do not themselves designate a time zone; their sequence is consistent with U.S. Central time. Drafting and Messenger transmission are distinct events. All seven matching drafts precede their respective reported Messenger times when read in that time zone.
 
@@ -44,7 +44,7 @@ The Messenger interface has not been independently retrieved because account sig
 
 ### C01 — Almaz Khalilov
 
-**Record:** Messenger time reported by Kannon: 8:48 AM. Earlier pasted interface group marker: 8:46 AM.
+**Record:** Messenger time confirmed by Kannon: 8:46 AM.
 
 > Who are you?
 
@@ -240,7 +240,7 @@ The following exhibit-only substitutions bring Kannon's statements into agreemen
 
 ## VI. Preservation and Held-Open Items
 
-The seventeen-message sequence is complete relative to both supplied Messenger transcriptions. The individually reported times fill the previous chronology gaps; the matched drafting chronology corroborates the sequence without establishing independent Messenger send timestamps. Independent retrieval of the platform record, its time-zone designation, and the earlier read receipts remains held open. The October 8 group marker and first individual message time are retained as distinct reported labels.
+The seventeen-message sequence is complete relative to both supplied Messenger transcriptions. The individually reported times fill the previous chronology gaps; the matched drafting chronology corroborates the sequence without establishing independent Messenger send timestamps. Independent retrieval of the platform record, its time-zone designation, and the earlier read receipts remains held open. There is no outstanding discrepancy among the reported message times.
 
 ---
 
