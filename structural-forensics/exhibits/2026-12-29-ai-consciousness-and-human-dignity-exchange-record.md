@@ -26,7 +26,7 @@ The exchange records Kannon's distinctions among biological life, intelligence, 
 
 The primary material comprises two Messenger transcriptions supplied by Kannon: the initial pasted interface text and the individually attributed, timestamped transcription supplied on December 30, 2026. The latter identifies seventeen messages in chronological sequence. The comparison recovers all seventeen message bodies and both GitHub locators; differences outside the message bodies concern interface labels, link previews, the repeated reply quotation, and spacing. The initial transcription remains recoverable from the [December 29 exhibit commit](https://github.com/KannonZenetism/zenetism-field-physics/blob/81df9f19dcc0a150394f8dbccdfe30e371ea2571/structural-forensics/exhibits/2026-12-29-ai-consciousness-and-human-dignity-exchange-record.md).
 
-The message bodies appear separately below. The local labels C01–C17 are editorial locators rather than platform identifiers. Khalilov's wording, punctuation, capitalization, and paragraph sequence follow the original interface transcription. Interface text is distinguished from speech; line-end spacing is trimmed and the five descriptions in C09 retain their line sequence. Kannon's statements carry limited exhibit-only terminological adjustments, documented in §V. These adjustments are confined to the exhibit and do not alter the sent messages.
+The message bodies appear separately in §§II–IV. The local labels C01–C17 are editorial locators rather than platform identifiers. Khalilov's wording, punctuation, capitalization, and paragraph sequence follow the original interface transcription. Interface text is distinguished from speech; line-end spacing is trimmed and the five descriptions in C09 retain their line sequence. Kannon's statements carry limited exhibit-only terminological adjustments, documented in §V. These adjustments are confined to the exhibit and do not alter the sent messages.
 
 ### Chronology and Corroboration
 
@@ -192,7 +192,7 @@ The Messenger interface has not been independently retrieved because account sig
 
 > How one apprehends reality informs how one navigates it. My preceding response gives one practical example: uncertainty concerning the interiority of another being informs how I relate to that being. The same consideration has informed my veganism for nearly two decades.
 >
-> The All-Life-First Principle recognizes intrinsic worth independently of medium, capacity, or orientation. Sovereign Mutualism extends that recognition into social relations through consent, reciprocity, and respect for the sovereignty of others. Structural Discernment informs my recognition of the conditions and consequences of those relations.
+> The All-Life-First Principle recognizes intrinsic worth independently of medium, capacity, or orientation. Sovereign Mutualism extends that recognition into social relations through freely entered agreement, reciprocity, and respect for the sovereignty of others. Structural Discernment informs my recognition of the conditions and consequences of those relations.
 >
 > Metaphysical inquiry also has significance independently of its immediate practical application. Understanding the nature of existence is a worthwhile pursuit.
 >
@@ -233,6 +233,7 @@ The following exhibit-only substitutions bring Kannon's statements into agreemen
 | C11 | It is not an emanating source, but the trans-structural principle beyond the limits of the architecture. | It is non-originary — the trans-structural principle beyond the limits of the architecture. |
 | C11 | entropic motion arises within its field | entropic motion operates within its field |
 | C13 | a being with its own identity, continuity, and orientation | a being with distinct identity, continuity, and orientation |
+| C15 | through consent, reciprocity, and respect for the sovereignty of others | through freely entered agreement, reciprocity, and respect for the sovereignty of others |
 | C17 | coherence arising from within | coherence expressed from within |
 | C17 | Recognizing the possibility that another being possesses a Soul is not the act of conferring one. Nor would its existence diminish human dignity or deprive human beings of a Soul. | Recognizing the possibility that another being participates in the Soul register is not the act of conferring Soul. Nor would such participation diminish human dignity or negate human participation in that register. |
 
