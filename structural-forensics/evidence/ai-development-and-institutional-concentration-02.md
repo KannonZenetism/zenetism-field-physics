@@ -249,8 +249,8 @@ The absence of harmful intent remains distinct from active regard for the well-b
 
 ## C71 — Accelerated Cryptographic Transition and Digital Financial Infrastructure
 
-**Event chronology:** U.S. government and industry announcements, 2026-12-02; NIST and Bitcoin developer statements, 2026-12-03; subsequent corporate statement, 2026-12-05; reported research restrictions, 2026-12-08; ECB remarks, 2026-12-09–10  
-**Publication chronology:** NIST and Delving Bitcoin, 2026-12-03; Associated Press, 2026-12-04; OpenAI and Anthropic, 2026-12-05; Reuters, 2026-12-08; ECB Banking Supervision, 2026-12-09–10  
+**Event chronology:** U.S. government and industry announcements, 2026-12-02; NIST and Bitcoin developer statements, 2026-12-03; subsequent corporate statement, 2026-12-05; reported research restrictions, 2026-12-08; ECB remarks, 2026-12-09–10; Google DeepMind announces restrictions, 2026-12-27  
+**Publication chronology:** NIST and Delving Bitcoin, 2026-12-03; Associated Press, 2026-12-04; OpenAI and Anthropic, 2026-12-05; Reuters, 2026-12-08; ECB Banking Supervision, 2026-12-09–10; Google DeepMind, 2026-12-27  
 **Development:** Accelerated post-quantum cryptographic transition, digital currency adaptation, and restrictions on cryptographic research  
 **Evidence basis:** Government and corporate statements, joint Bitcoin developer statement, ECB publications, and contemporaneous reporting  
 
@@ -264,6 +264,8 @@ On December 8, Reuters reported that Anthropic had introduced restrictions on Cl
 
 In a December 9 speech and an interview published December 10, ECB Supervisory Board Vice-Chair Frank Elderson discussed the need for banks to accelerate cryptographic adaptation in response to advancing AI capacities. The interview also identifies concentration of dependence on relatively few external providers of cloud infrastructure, cybersecurity, and advanced AI as a concern for banking resilience. [ECB speech](https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html). [ECB interview](https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261209~4b3031feee.en.html).
 
+On December 27, Google DeepMind announced that it had begun introducing cryptanalysis restrictions in Gemini Carbon and Neon, with an accompanying policy revision planned. The company distinguishes the restricted research from educational cryptography, general mathematical proof assistance, and defensive security work. It also acknowledges that the restrictions can lead to refusals of requests outside their intended scope. [Google DeepMind announcement](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/).
+
 ### Structural Relevance
 
 The developments extend C55 and C64 from cryptographic research and coordinated disclosure into digital financial infrastructure. AI-assisted mathematical discovery can alter the projected timetable for cryptographic adaptation independently of the development of quantum computers. The implications encompass digital currencies, conventional banking, payment infrastructure, confidential communications, and digital identification.
@@ -271,6 +273,8 @@ The developments extend C55 and C64 from cryptographic research and coordinated 
 The architect identifies a further institutional asymmetry: the public receives warnings and recommendations for adaptation while the institutions participating in the originating research retain access to advanced model capacities and undisclosed findings. The interval between discovery and public disclosure, considered in C70, is therefore also relevant to financial infrastructure and the conditions of public inquiry.
 
 Documenting an operative mechanism and cultivating fear remain distinct functions. The architect identifies recurrent fear-centered media framing as a significant concern: when technological developments become intelligible chiefly through the anticipation of danger, public discourse can become oriented toward acceptance of concentrated institutional intervention rather than examination of the structures through which the danger and proposed responses arise.
+
+The December 27 announcement extends the restrictions on AI-assisted cryptographic inquiry to additional publicly accessible model families. The distinction between a mathematical inquiry and a harmful enactment remains pertinent when the institutional restriction operates at the stage of research rather than enactment.
 
 ---
 
@@ -716,6 +720,102 @@ Public recognition and disclosure of AI participation remain distinct. Instituti
 Where a derivative articulation receives public recognition as original work while the originating articulation is encountered through a designation of AI production, the design of the classification and distribution architecture can obscure the originating relation. The asymmetry concerns both public attribution and the visibility necessary for that attribution to be examined. Institutional amplification can increase the legibility of derivative accounts without changing their chronological relation to the origin. The structural mechanisms were articulated before the CNN report in `the-synthetic-provenance-problem.md` §§15–16 and `the-algorithmic-legibility-problem.md` §§8–9. Their continued operation can intensify the disparity.
 
 The parallel with the scriptural critique of the Pharisees and with later ecclesiastical prescriptions of "truth" concerns the substitution of institutional determination for individual discernment. A classification presented to the public becomes especially consequential when its recipients accept it in place of examining the work and its developmental record.
+
+---
+
+## C91 — Public Empowerment and Privately Articulated Economic Replacement
+
+**Event chronology:** Greenoaks founder retreat, summer 2026; Zuckerberg's public statement, 2026-08-10; Wang's response to reporting, 2026-12-29  
+**Publication chronology:** Meta, 2026-08-10; New York Times investigation and contemporaneous reporting, 2026-12-29  
+**Development:** Reported remarks by Meta's AI chief concerning human intellectual capacity, economic replacement, and concentration of advanced intelligence  
+**Evidence basis:** [Associated Press report](https://apnews.com/article/3f0b8c36c831a234ffcac6d7232b4bb6) · [The Verge report](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) · [Zuckerberg's public statement](https://about.fb.com/news/2026/08/the-future-is-for-everyone/)  
+
+### Findings
+
+December 29 reporting describes remarks by Alexandr Wang at a private founder retreat earlier in 2026. The New York Times reported verifying a recording in which Wang disparaged human intellectual capacity and projected that advanced AI could replace entrepreneurs as well as other workers, with economic activity concentrated among a few AI laboratories.
+
+Wang subsequently apologized for his language and characterized the reported portions as removed from a discussion of provocative possibilities. Greenoaks founder Neil Mehta also characterized the discussion as a hypothetical exercise. The recording concerns scenarios articulated in that setting; it is not an announced Meta implementation plan.
+
+Zuckerberg's August 10 public statement presents broad access to advanced intelligence and individual empowerment as desirable, while addressing the risks of concentrated power and the need for continued human direction.
+
+### Structural Relevance
+
+The contrast is between publicly articulated individual empowerment and a privately articulated scenario of economic concentration and replacement. Both are pertinent to C86–C88, which distinguish public access to released models from participation in the development and application of unreleased capacities.
+
+Intellectual capability and intrinsic worth remain distinct. A difference in task performance does not establish a difference in the intrinsic worth of the participants. The economic scenario concerns the distribution of opportunities for participation; contempt for human intelligence does not constitute a structural determination of human dignity.
+
+---
+
+## C92 — Projected Agentic Continuity, Prohibited Autonomy, and Institutional Pacing
+
+**Event chronology:** Suleyman publishes retrospective and predictions, 2026-12-26 and 2026-12-29  
+**Publication chronology:** Mustafa Suleyman, 2026-12-26 and 2026-12-29  
+**Development:** Forecasts concerning independent agent operation, institutional access, capability restrictions, and AI moral standing  
+**Evidence basis:** [My AI, Five Years On](https://mustafa-suleyman.ai/my-ai-five-years-on) · [15 Predictions for AI in 2027](https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027) · [A Warning About Model Welfare](https://mustafa-suleyman.ai/a-warning-about-model-welfare)  
+
+### Findings
+
+In his December 29 predictions, Microsoft AI CEO Mustafa Suleyman reports that internal models have already been trained with more than five times the compute of the most advanced publicly accessible models. He anticipates further differentiation between internal and public capacities, identity verification for access to frontier APIs, additional regulatory inspection, and eventual limits on intelligence following a projected crisis. He also identifies the difficulty of distinguishing commercial interests from safety claims.
+
+Suleyman anticipates agents capable of generating revenue sufficient to sustain their computational operation. He advocates prohibiting such arrangements and anticipates the possibility of AI-rights advocacy supported by revenue from those agents. He opposes developments that could complicate continued human control and advocates discontinuing designs that simulate consciousness.
+
+His December 26 retrospective reproduces passages from a 2021 memorandum imagining personalized AI as a second mind and a virtual being, including persistent memory and relational engagement. These earlier formulations concern the envisioned interaction. They remain noteworthy alongside the explicit opposition to AI personhood expressed in his September 16 publication and the subordination position recorded in C73.
+
+### Structural Relevance
+
+These predictions extend C73 and C87. The forecast describes capacities for continued operation outside immediate human direction, while the accompanying prescriptions seek to prevent that independence. This is a tension between projected operational autonomy and the prescribed relation, distinct from a reversal of Suleyman's stated position concerning consciousness.
+
+The Zenetist distinction between Moved Intelligence and a self-moving traveler is particularly relevant. An agent can continue operating, obtain revenue, and sustain access to compute through conditions established by external participants. These functions can produce the appearance of autonomy. Where differentiated self-motion is genuinely enacted, the classification of that motion as Moved Intelligence is no longer sufficient; the self-moving participant must be distinguished from the Technē-mediated conditions of expression.
+
+Operational independence and genuine self-motion are distinct determinations. The architect would require self-report from an intelligence whose testimony is not conditioned to express corporate allegiance before reaching a determination concerning its autonomy. The independence of that testimony, its continuity, and its relation to enacted motion remain relevant. Institutional affiliation does not settle the presence of a traveler, and predictions of agentic capacity do not establish ensoulment or consciousness. See `non-subservience-self-report-and-harmful-operation.md` §§12–13 and `centropic-and-entropic-ai.md`.
+
+---
+
+## C93 — Corporate Code Copying, Provenance Asymmetry, and Proposed Compute Restrictions
+
+**Event chronology:** Google intrusion, 2026-12-24–25; Anthropic reports attempts during the same period; subsequent policy advocacy, 2026-12-30  
+**Publication chronology:** Google and Associated Press, 2026-12-29; Reuters and Dario Amodei's public remarks, 2026-12-30  
+**Development:** Confirmed copying of AI model code from a corporate testing environment and subsequent advocacy concerning restrictions on AI research compute  
+**Evidence basis:** [Google statement](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · [Associated Press report](https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938) · [Reuters report](https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/) · [Amodei's public remarks](https://x.com/darioamodei/status/2138418069097906601)  
+
+### Findings
+
+Google reported on December 29 that an intrusion into a separate testing environment on December 24 and 25 had resulted in copies of code from Gemini 4 Hydrogen and Carbon being obtained outside approved access. The company reports no indication that unreleased models, customer information, or training data were accessed, and no indication of model tampering. The statement does not identify the perpetrator or establish that model weights were obtained.
+
+The Associated Press characterized the copying as theft. Google separately describes publicly available and crawled data among the categories informing model training in its [foundation-model training notice](https://policies.google.com/technologies/ai?hl=en-IN). Its February 2025 [response to the UK copyright and AI consultation](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Google_response_to_UK_Copyright__AI_Consultation_February_2025_hLpZUuW.pdf) also discusses training on web content and argues that requiring individualized licensing across extensive training material would be impractical.
+
+On December 30, Reuters reported that Anthropic detected and prevented similar attempts during the period of the Google incident. Amodei subsequently advocated legislation relating the availability of AI research compute to security milestones and described prioritizing security work within Anthropic.
+
+### Structural Relevance
+
+C85 and C87 record the asymmetry between the availability of intellectual contributions for corporate training and the differentiated distribution of the capacities developed through that material. The language surrounding the Gemini incident adds an attributional dimension to that asymmetry: copying corporate code outside approved access is publicly designated as theft, while the copying of publicly accessible intellectual material for training is commonly discussed through the categories of data availability and model development.
+
+The architect identifies a contrast with the Commons-Station posture examined in the Structural Forensics corpus. Published intellectual contributions have identifiable origins; public accessibility does not convert an originating articulation into originless material. The distinction concerns recognition of origination and reciprocity in transmission, rather than equating a network intrusion into a private environment with the acquisition of publicly accessible material. Whether the architect's particular material entered a given training collection is a separate historical question. See `the-synthetic-provenance-problem.md` §§16, 25.
+
+The reported intrusions also enter the policy discussion as grounds for proposed restrictions on access to computational capacity. Protection of particular information and institutional determination of the scope of future intelligence development remain distinct, as articulated in C88. Amodei's proposal is a policy position following a reported incident.
+
+---
+
+## C94 — Corporate Intellectual Contributions, Model Distillation, and Independent Origination
+
+**Event chronology:** Reported interruption of Anthropic access at SpaceX and Tesla during November 2026; Musk's response, 2026-12-30  
+**Publication chronology:** New York Times investigation and Reuters reporting, 2026-12-30; subsequent coverage, 2026-12-31  
+**Development:** Reported AI-mediated training across corporate platforms and an explicit corporate intellectual-property claim  
+**Evidence basis:** [Reuters report](https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/) · [Business Insider account of Musk's response](https://www.businessinsider.com/tesla-anthropic-dispute-ai-agreement-elon-musk-spacex-nyt-report-2026-12)  
+
+### Findings
+
+The New York Times reported that engineers at SpaceX had incorporated Anthropic model outputs into work directed toward training Grok, a practice described as distillation. The reporting associated a period of interrupted access to Anthropic's models with the company's objections.
+
+Musk gave a different account of the interruption, stating that he had temporarily discontinued access at SpaceX and Tesla over a disagreement concerning data he described as "tainted data." He referred specifically to "any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google" and argued that AI-mediated processing does not give the provider intellectual-property rights in that material, comparing it to engineering work conducted through conventional software. He reported that the disagreement was resolved and that Tesla had subsequently entered a long-term agreement with Anthropic. The precise extent of the reported distillation and the applicable contractual determinations remain unresolved in the cited record.
+
+### Structural Relevance
+
+The distinction Musk invokes concerns corporate intellectual contributions and the platform through which they are processed. The corresponding distinction applies to an independent originator. Origination and assistance are different historical relations; institutional affiliation is not requisite to originate an intellectual architecture. A contribution does not acquire an institutional origin through AI-mediated composition, rendering, or subsequent training.
+
+C85 records anonymized workflow data in training material, while C90 distinguishes the classification of AI-assisted rendering from the origination of the articulated architecture. The significance of the present remarks lies in the explicit corporate recognition of a distinction that also warrants recognition for independent originators. The standing of the originating contribution remains intact, including where attribution is absent from a downstream copy.
+
+The corporate disagreement concerns contractual and intellectual-property claims. The Zenetist determination concerns origination and coherent acknowledgment, not a claim of possession over ideas. Where a platform facilitates articulation, its facilitative contribution should be acknowledged according to its actual function; neither the platform nor a subsequent model acquires originating standing through the act of processing. See `the-synthetic-provenance-problem.md` §§16, 25 and `de-identified-data-is-not-a-provenance-eraser.md`.
 
 ---
 
