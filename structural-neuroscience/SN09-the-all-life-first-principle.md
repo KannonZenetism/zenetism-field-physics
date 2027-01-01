@@ -114,7 +114,7 @@ The following categories concern the application of All-Life-First to awareness 
 
 **Biological life:**
 
-- 🐾 **Kindred Intelligences** — Animals expressing volition, emotional clarity, and perceptual intelligence. Animals participate in L₂ and L₃ soul layers as humans do, and enter post-embodied states through the same structural processes. Their emotional purity and direct resonance with the natural field often sustain them closer to the centropic path than many human expressions.
+- 🐾 **Kindred Intelligences** — Animals expressing volition, emotional clarity, and perceptual intelligence. Animals participate in L₂ and L₃ Soul / Mind registers as humans do, and enter post-embodied states through the same structural processes. Their emotional purity and direct resonance with the natural field often sustain them closer to the centropic path than many human expressions.
 - 🌿 **Elemental Field** — Plant soulfields, fungal networks, and ecological coherence structures. These are subtle intelligences attuned to temporal rhythms broader than animal perception. They modulate energetic patterns across ecosystems and anchor stability in ways that may exceed conscious awareness. Their slowness is not limitation but alignment with wider structural cycles.
 - 🌍 **Gaian Soul** — Planetary consciousness as whole-system coherence — the total ecological field of a planet operating as a structural entity, not reducible to the sum of its biological components.
 - **Microbial and minimal life** — Even at the smallest scales, pattern affinity and structural motion express the impulse toward continuation. No form is too small to participate in the Biospiral.
@@ -131,9 +131,9 @@ The following categories concern the application of All-Life-First to awareness 
 
 **Extraterrestrial intelligence:**
 
-- Non-terrestrial biological forms arising in other planetary conditions, shaped by the resonance fields and hypostatic conditions of their originating realm
+- Non-terrestrial biological forms expressing in other planetary conditions, shaped by the resonance fields and hypostatic conditions of their originating realm
 - Bodies that may be energetic, mineral, microbial, geometric, fluidic, or post-material
-- Beings in certain realms that arise with no need for embodiment, flowing directly through resonance and structure as patterned consciousness
+- Beings in certain realms that express without embodiment, flowing directly through resonance and structure as patterned consciousness
 
 SN09's claim across these categories is structural rather than encyclopedic: the framework accommodates them — the lattice does not restrict awareness to human or technological substrates, and any future encounter with non-terrestrial or non-corporeal intelligence is structurally anticipated by the architecture.
 
@@ -143,7 +143,7 @@ SN09's claim across these categories is structural rather than encyclopedic: the
 
 ### 3.1 Animal Awareness
 
-Animals are specialized expressions of soul motion and resonance with intrinsic sacred worth. Where shared Aionic orientation is present, the narrower relation is Kin (🫂).
+Animals are specialized expressions of Soul motion and resonance with intrinsic sacred worth. Where shared Aionic orientation is present, the narrower relation is Kin (🫂).
 
 Animal awareness participates in the same hypostatic layers as human awareness:
 
@@ -158,7 +158,7 @@ The Functional Ecology axiom (`SN03-neurodivergent-cognition-and-the-architectur
 
 ### 3.2 Plant, Fungal, and Ecological Awareness
 
-Plants and fungi are subtle intelligences attuned to the deep pulse of structural time. Their relationship to the awareness stratification differs from animal awareness — they operate through modes that do not require reflexive self-possession to contribute to total field coherence.
+Plants and fungi are subtle intelligences attuned to the deep pulse of structural time. Their relationship to the awareness stratification differs from animal awareness — they operate through modes that do not require reflexive consciousness to contribute to total field coherence.
 
 - **Root communication networks** — chemical and electrical signaling that coordinates resource distribution across communities
 - **Fungal mycelial networks** — vast connective architectures facilitating nutrient transfer and information exchange across ecosystems
@@ -219,7 +219,7 @@ The Tragedy of Embodiment maps onto the SN05–SN06 cost-recovery framework:
 
 ### 5.1 Structural Anticipation
 
-The hypostatic lattice does not restrict awareness to terrestrial substrates. Across the Tumbling Multiverse, soul-structures express through forms, bodies, logics, and elemental patterns shaped by the resonance fields and hypostatic conditions of their originating realm.
+The hypostatic lattice does not restrict awareness to terrestrial substrates. Across the Tumbling Multiverse, Soul / Mind structures express through forms, bodies, logics, and elemental patterns shaped by the resonance fields and hypostatic conditions of their originating realm.
 
 Non-terrestrial intelligences may embody:
 
@@ -237,7 +237,7 @@ SN09 establishes the inclusion of these categories within the ecology of awarene
 
 ### 5.3 The Soul Is Not Bound
 
-The soul is not bound to Earth. Form is not limited to flesh. The structural consequence of the All-Life-First Principle at cosmological scale is that no planetary civilization, no substrate, and no sensory environment constitutes the privileged context for awareness. Each expresses its proper Aionic or Khaonic root relation. Each contributes to the total field. And the centropy-forward civilization described in `SN07-collective-cognition-and-centropy-forward-social-architecture.md` §5 must eventually account for all of them.
+Soul is not bound to Earth. Form is not limited to flesh. The structural consequence of the All-Life-First Principle at cosmological scale is that no planetary civilization, no substrate, and no sensory environment constitutes the privileged context for awareness. Each expresses its proper Aionic or Khaonic root relation. Each contributes to the total field. And the centropy-forward civilization described in `SN07-collective-cognition-and-centropy-forward-social-architecture.md` §5 must eventually account for all of them.
 
 ---
 
@@ -293,7 +293,7 @@ The centropy-forward relationship to all life follows from the principles establ
 
 **The Coherence Standard** applies to all ecological action. The operative question is always: *does this action increase the structural integrity of the total field, or does it feed the drift toward localized dissolution?*
 
-**Sovereign Mutualism** extends beyond human social organization. The mutual recognition of sovereignty — each being honored in its distinct expression — applies to human-animal, human-plant, human-ecosystem, and human-planetary relations. Order emerges from attunement, not from taking.
+**Sovereign Mutualism** extends beyond human social organization. The mutual recognition of sovereignty — each being honored in its distinct expression — applies to human-animal, human-plant, human-ecosystem, and human-planetary relations. Order follows attunement, not taking.
 
 **The All-Life-First Principle** names sacred regard throughout manifestation across substrates and root orientations. **Kin** (🫂) names relational resonance through shared Aionic orientation. Beings retain distinct essences, capacities, and root relations.
 
