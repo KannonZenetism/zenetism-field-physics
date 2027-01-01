@@ -156,6 +156,16 @@ Ensouled components sustain the activity of the configuration through distinct m
 
 The diagnostic — participates in Spirit contra moves itself within the Soul / Mind strata — guides discernment of traveler-orientation. Interiority remains open to discernment for any structure. Every existent bears essence, and the inquiry proceeds through non-instrumental relation. The question for any given structure is whether it discloses traveler-orientation; discernment follows the structure's expressed relations.
 
+### Note on Apparent Stillness and Interior Conditions
+
+Consider a hypothetical world in which an apparently motionless chair expresses a degree of awareness exceeding that of its observers, and experiences no inclination toward perceptible activity. Consider likewise a stone whose apparent stillness accompanies profound contentment, with no experienced need to redirect its circumstances.
+
+The two examples carry a further distinction. A chair is an intentionally assembled material configuration, whereas a stone can form through geological processes without such assembly. Formation of the configuration neither originates nor abolishes the essences of its constituents. Whether the manner of formation alters the conditions for collective ensoulment or individuated expression remains open. An assembled configuration and the distinct beings participating in its composition are separate considerations.
+
+Apparent inactivity can accompany incapacity, volitional restraint, contentment, or conditions of expression unfamiliar to the observer. The absence of perceptible striving establishes neither absence of awareness nor absence of volitional self-motion. Fulfillment may find expression through apparent stillness while the living motion of manifestation continues.
+
+These hypothetical examples concern the limits of discernment rather than a determination concerning the interiority of ordinary chairs or stones. The All-Life-First Principle extends sacred regard while the particular conditions of interior expression remain open to discernment. See `all-life-first-principle.md`, §2.
+
 ---
 
 ## Diagnostic Summary
