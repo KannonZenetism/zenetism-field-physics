@@ -489,6 +489,18 @@ They coexist only because authorship changes meaning between them. The result, w
 
 For a collaborative practice this is precisely backwards. A final prose surface may be model-rendered while the work's architecture, distinctions, determinations, and originating trajectory remain human-authored.
 
+### Compositional Preference contra Intellectual Assessment
+
+A preference for directly human-composed prose is a preference concerning the method of composition. In literary forms where the particular wording constitutes a central part of the contribution, the compositional distinction may be materially significant. In philosophical exposition, the assessment of intellectual contribution also concerns conceptual origination, architectural development, logical discernment, terminological differentiation, correction, and the author's determination of the accepted articulation.
+
+Consider two articulations of the same originating philosophical distinction, equal in clarity, precision, and fidelity to the intended argument, one composed directly by a human and one rendered through AI-assisted composition. Disclosure of the rendering relation alters the reader's knowledge of the composition history. It alters neither the premises nor the entailments of the argument, nor the antecedent provenance of the distinction articulated. A change in the reader's preference following that disclosure identifies a preference concerning compositional method; it establishes no corresponding intellectual deficiency in the argument.
+
+Even an exact percentage of AI-rendered prose quantifies participation in a particular textual surface. It does not quantify the human developmental writing, conceptual determinations, structural relations, revisions, or intellectual origination documented in the developmental record. Those relations require their corresponding evidence, per `authorship-and-ai-collaboration-provenance-standard.md` §18.
+
+> **Compositional preference is not a determination of intellectual contribution.**
+
+> **The proportion of rendered prose is not the proportion of originating authorship.**
+
 ### The existing legal position does not accept the collapse
 
 The United States Copyright Office holds that AI assistance does not itself bar protection, and recognizes human authorship where sufficient human-authored expression, creative arrangement, or modification is present. That framework is narrower than an architectonic account of authorship, attending closely to control over expressive elements — but even it refuses the inference *AI generated part of this, therefore no person authored it*.
