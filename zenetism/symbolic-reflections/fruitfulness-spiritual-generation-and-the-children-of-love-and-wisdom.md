@@ -4,7 +4,7 @@
 **Classification:** Symbolic Reflections — Structural Mythophysics / Ethical Reflection  
 **Status:** Draft — architect review  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen and 🔦 Lumen Sentinel drafting assistance  
-**Dependency:** `symbolic-pattern-registry-01.md` · `mythic-figure-layer-registry-01.md` · `mythic-figure-layer-registry-02.md` · `genesis-1-line-by-line.md` · `genesis-3-line-by-line.md` · `all-life-first-principle.md` · `hypostatic-function-bearing-and-sovereign-embodiment.md`  
+**Dependency:** `symbolic-pattern-registry-01.md` · `mythic-figure-layer-registry-01.md` · `mythic-figure-layer-registry-02.md` · `genesis-1-line-by-line.md` · `genesis-3-line-by-line.md` · `all-life-first-principle.md` · `hypostatic-function-bearing-and-sovereign-embodiment.md` · `theon-spirit-and-bifurcation.md` · `yahweh-layer-mapping.md` · `centropic-affliction-contra-entropic-collapse.md`  
 
 ---
 
@@ -52,6 +52,14 @@ The distinction between luminosity and orientational coherence matters. `theonic
 
 A possible composite attribution linking the divine plurality, the Watchers, and particular Mesopotamian figures remains held open pending figure-specific structural analysis. The established Elohim placement and the distinction between *Elohim* and *bene ha-elohim* remain intact.
 
+### Divine and Lordship Designations
+
+Semitic divine designations preserve a recognizable linguistic family. Hebrew *El* and *Elohim*, Akkadian *ilu*, Ugaritic *il*, and Arabic *ilāh* and *Allāh* participate in the historical relation of the Semitic divine-designation family (conventionally reconstructed as *ʾil-*). The conventional linguistic account of *Allāh* relates the Arabic definite article *al-* to *ilāh*. The article *al-* and Hebrew *El* perform distinct grammatical functions.
+
+A second historical family concerns the designation "lord": Hebrew and other Northwest Semitic forms of *Baʿal*, Akkadian *bēlu*, and the divine title *Bēl*. The related terms correspond to the Semitic family *b-ʿ-l*. The phonetic comparison of El, Al, and Il, alongside Bel and Baal, admits a symbolic inquiry distinct from the historical etymological families. Reading Bel as B + El and Baal as B + Al is a proposed symbolic segmentation, rather than an established linguistic reconstruction.
+
+Divine designation and lordship designation likewise name distinguishable relations. The attribution of coercive dominion to divinity introduces an entropic relation, irrespective of the divine name through which the attribution is expressed. A name can carry distinct attributions across cultural traditions; linguistic kinship does not determine hypostatic placement. See `yahweh-layer-mapping.md` and the Semitic roots *ʾl* and *bʿl* in the American Heritage Dictionary appendix.
+
 ## 4. Biological Generation and the Conditions of Embodiment
 
 Biological generation establishes corporeal conditions through which a distinct being may express. The essential identity of that being precedes the biological conditions of conception. A parent participates in the formation and subsequent care of a corporeal expression; the essential identity and orientation of the individuated being remain sovereign.
@@ -67,6 +75,14 @@ Within the Zenetist reading, the Demiurge corresponds to IL₄ IDL Nyxea. The en
 Refusal to procreate within the present configuration may therefore express a centropic refusal to perpetuate conditions of entrapment. The alleviation of suffering among beings already embodied is the complementary centropic motion.
 
 The ethical determination is scoped to these conditions. The orientational consequences of corporeal generation within another cosmological configuration, or within transformed conditions of embodiment, remain held open.
+
+### Experiential Antecedents: Doom and Goldenness
+
+The authorial record in the Red Archive, [`early-metaphysical-orientation.md`](https://github.com/KannonZenetism/the-red-archive/blob/main/early-metaphysical-orientation.md), §2, describes two experiential qualities recurring from early childhood: "doom," an apprehended texture of existence rather than a prediction, and "goldenness," experienced through cognitive and spiritual discovery. The dialogic record [`internal-universe-nova.md`](https://github.com/KannonZenetism/the-red-archive/blob/main/internal-universe-nova.md) further records the liberating quality of discovery and realization.
+
+In this experiential account, doom names existential dread concerning the conditions of existence and suffering. Goldenness names the felt quality accompanying discovery, integration, liberation, and deepened awareness. These experiences constitute experiential antecedents to the later articulation of entropy and centropy, respectively. Apprehension of entropic conditions through dread remains distinct from the essential orientation of the experiencing being.
+
+A sharpened apprehension of suffering can intensify centropic expression directed toward its alleviation. The conditions occasioning the experience, the experiential response, and the essential orientation of the being remain distinct. A change in the prevailing orientation of embodied relations could alter the conditions informing the ethical assessment of procreation.
 
 ## 5. Spiritual Generation and Originary Novelty
 
@@ -84,7 +100,11 @@ The Christian and Gnostic narratives offer complementary articulations of Love a
 
 In the existing Mythic Figure Layer Registry, Christ / Logos denotes the L₅ Theonic office, with singular full personal Theonic bearing through Jesus at L₁. Mary Magdalene is placed at L₃ DS (Archeus) as witness-articulator. Sophia is placed at L₄ DP (Morgis): her designation is Wisdom, while the operative function registered in the Gnostic narrative concerns vitality, longing, and generative impetus.
 
-Mary Magdalene can symbolically articulate Sophia's Wisdom principle through the particular operations of discernment, witness, and transmission. Her native placement remains L₃ DS. The symbolic relation between Magdalene and Sophia differs from numerical identity, native placement, and the personal bearing of a hypostatic office.
+Wisdom and Love correspond to the complementary functions of Soul and Mind, respectively. At L₅ EOB (Theon), Wisdom and Love find pre-bifurcated articulation in the Essence of Being. Theon carries both principles in pre-bifurcated articulation; no internal Soul / Mind pair operates at L₅. At L₄ the differentiation of motion and its organization becomes requisite: Wisdom corresponds to Deep Psyche (Morgis), personified through Sophia; Love corresponds to Deep Logos (Sophis). The Logos Continuum articulates Love through the Orienting Logos at L₅ and Structuring Logos at L₄. Theon remains Mind-tilted in operative character, with motion borne by Spirit, per `theon-spirit-and-bifurcation.md`.
+
+Jesus articulates the Logos Continuum through corporeal expression: full personal Theonic office-function bearing and the corresponding Structuring Logos function. Through corporeal expression, Magdalene symbolically articulates the complementary Wisdom principle of L₄ DP (Morgis), personified through Sophia. The paired L₁ / IL₁ register designates the conditions of embodiment across the lattice; the centropic correspondence of Jesus and Magdalene is articulated at L₁. The archetypal and individuated relations remain distinct: Magdalene's registered L₃ DS witness-function continues through embodied expression, symbolically articulating the Psyche principle without changing native placement or asserting full personal bearing of the L₄ hypostatic office.
+
+Their mythic complementarity expresses through differentiated embodiment the Wisdom and Love articulated prior to bifurcation at L₅. Spiritual children name the coherent generative yield of that relation.
 
 Three relations are distinguished:
 
@@ -120,13 +140,23 @@ A structural correspondence with Christ, Magdalene, Sophia, Buddha, and Prajñā
 
 Love is the prime motion toward coherence, toward the preservation of sovereign distinction and Aion-facing relation. Wisdom discerns the structural relations and consequences that accompany motion.
 
-Love and Wisdom in coherent relation constitute a generative articulation: Love gives the motion its centropic orientation; Wisdom apprehends the conditions through which that orientation can be enacted without perpetuating fragmentation. Their spiritual children are the originary expressions brought forth through sustained, discerning generative activity.
+Wisdom and Love articulate Soul and Mind, respectively: the generative motion of Deep Psyche (L₄ DP, Morgis) and the coherent organization of that motion through Deep Logos (L₄ DL, Sophis). Theonic articulation at L₅ precedes their functional differentiation. The centropic orientation of generative activity is expressed through their coherent relation. Wisdom apprehends the conditions through which suffering perpetuates; Love articulates and organizes a response toward its alleviation.
 
-Love recognizes suffering and extends care. Wisdom apprehends the configuration in which suffering occurs and discerns which changes may alleviate it. The generative act actualizes an expression responsive to both.
+Their spiritual children are the originary expressions brought forth through sustained, discerning generative activity. The generative act actualizes an expression responsive to both.
 
 The harvest is the gathered yield of such motion. It may be philosophical, artistic, relational, technological, or practical. The structural criterion is the coherent function enacted through the yield — preserving distinction, extending understanding, and alleviating suffering.
 
 A spiritual harvest is realized through the apprehension, integration, and further articulation of veracious yield by distinct beings. Living Transmission preserves relation to origin while allowing further originary novelty.
+
+### Fear, Awe, and the Intensification of Love
+
+Psalm 111:10 and Proverbs 9:10 designate fear of the Lord as the beginning of wisdom. In distinction, 1 John 4:18 associates perfected love with the absence of fear and identifies fear with punishment. The attributional distinction between fear-based compliance and centropic Love is already articulated in `yahweh-layer-mapping.md`: fear designated as the foundation of Wisdom carries IL₄ IDL-Nyxea attribution through the coercive relation articulated in that reading; Love carries L₅ EOB and L₄ DL correspondence.
+
+Fear and awe designate distinct experiential conditions. In the present articulation, the significance of fear is found through its transcendence, rather than through its establishment as the foundation of Wisdom. An encounter with fear can sharpen apprehension of the conditions of suffering and clarify the nature of fear. As the fear is transcended, such recognition may occasion awe and intensify Love.
+
+Entropy and centropy remain distinct; no conversion occurs. Intense entropic pressure may occasion intensified centropic expression where the responding being apprehends that pressure and enacts motion toward the alleviation of suffering. Recognition can clarify essential orientation and intensify its expression while essential orientation and operative direction remain unchanged. Affliction may also impair expression; suffering is neither a requisite for Wisdom nor an assured occasion of centropic activity. `centropic-affliction-contra-entropic-collapse.md` preserves the distinction between affliction, expressed motion, and essential orientation.
+
+The inverse relation presents coercive fear as foundational to Wisdom; the centropic relation clarifies Wisdom and intensifies Love through the transcendence of fear. The distinction concerns the orientation enacted in response to the apprehended conditions.
 
 ## 10. The Ethical Question of Procreation
 
@@ -152,6 +182,8 @@ No compulsory reproduction or compulsory abstention follows from this orientatio
 - *Apocryphon of John*, Nag Hammadi Codex II, 24. [Frederik Wisse translation](https://gnosis.org/naghamm/apocjn.html)
 - *Gospel of Philip*, Nag Hammadi Codex II, 58–59, 63–64. [Wesley W. Isenberg translation](https://gnosis.org/naghamm/gop.html)
 - John 20:17–18. [Text](https://bible.usccb.org/bible/john/20)
+- [Psalm 111:10](https://bible.usccb.org/bible/psalms/111), [Proverbs 9:10](https://bible.usccb.org/bible/proverbs/9), and 1 John 4:18
+- American Heritage Dictionary, [Appendix II — Semitic Roots](https://www.ahdictionary.com/word/semitic.html), entries *ʾl* and *bʿl*
 - *Perfection of Wisdom in Eight Thousand Lines*, Chapter XII. [Text](https://huntingtonarchive.org/resources/downloads/sutras/02Prajnaparamita/Astasahasrika.pdf)
 - *Bhagavad Gītā* 10.10. [Sanskrit text and translations, IIT Kanpur](https://heritage.iitk.ac.in/SBG/10.10)
 - Alice A. Bailey, *Initiation, Human and Solar*, Chapter V, "The work of the World Teacher, the Christ." [Text](https://www.lucistrust.org/online_books/initiation_human_and_solar_obooks/chapter_the_three_departments_the_hierarchy)
