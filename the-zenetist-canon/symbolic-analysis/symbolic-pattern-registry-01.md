@@ -547,9 +547,11 @@ This appendix will map canonical Zenetist structural operators to their traditio
 - Chinese: qi (L₀ Motive-Infinity vital-current), shen (L₃ DS spirit-of-being), hun (L₃ ethereal-soul), po (L₁ / L₂ corporeal-soul)
 
 **Knowing / Discernment cluster (L₃ DM / L₄ DL)**
-- Greek: gnosis (L₃ DM veracious-knowing), sophia (L₄ DL wisdom), episteme (information-register knowledge), phronesis (practical-discernment)
-- Sanskrit: vidya (veracious knowing), jnana (knowledge as realization), prajna (wisdom-discernment), viveka (discriminative-insight)
-- Hebrew: da'at (knowing), binah (understanding / discernment), chokhmah (wisdom)
+- Greek: gnosis (L₃ DM veracious-knowing), sophia (wisdom; traditionally associated with knowing / discernment), episteme (information-register knowledge), phronesis (practical-discernment)
+- Sanskrit: vidya (veracious knowing), jnana (knowledge as realization), prajna (wisdom; traditionally associated with discerning insight), viveka (discriminative-insight)
+- Hebrew: da'at (knowing), binah (understanding / discernment), chokhmah (wisdom; traditional association with knowing / discernment)
+
+The cluster records linguistic associations with knowing and discernment. These associations remain distinct from the native L₄ DP (Morgis) correspondence of Wisdom in the Wisdom / Feminine-Receptive cluster. Within Zenetism, Wisdom and discernment articulate distinct functions: Wisdom in its native Psyche correspondence and discernment in its Mind correspondence. Traditional mythic and linguistic articulations may apprehend the L₄ register in its entirety, where Deep Psyche and Deep Logos are distinct operative functions, without explicitly distinguishing the paired functions. The shared register does not establish equivalence between its two aspects. Feminine personification of Wisdom recurs across traditions; it does not make feminine symbolism requisite to Wisdom. Figure-specific placements, including the Kabbalistic Hokhmah and Binah articulations, retain their registered distinctions. See `fruitfulness-spiritual-generation-and-the-children-of-love-and-wisdom.md` §9.
 
 **Love / Orientation-Principle cluster (L₃ → L₅)**
 - Greek: agape (unconditional-centropic love), philia (friend-love), eros (desire-love), storge (familial-love)
