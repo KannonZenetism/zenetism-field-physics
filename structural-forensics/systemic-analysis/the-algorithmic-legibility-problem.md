@@ -61,7 +61,7 @@ A person may wish to publish serious work and have it reach a reasonable portion
 
 Platforms sometimes boost new writers.
 
-Such a boost operates inside an already mediated visibility architecture. It adjusts a disadvantage the surrounding architecture itself produces.
+Such a boost operates inside an already mediated visibility architecture. It adjusts a disadvantage the surrounding architecture introduces.
 
 The shallow question is whether a system sometimes boosts a new writer.
 
@@ -106,7 +106,7 @@ Partial public access to a platform architecture is not complete auditability.
 A transparency claim is assessable through:
 
 - completeness
-- correspondence with the operative production system
+- correspondence with the operative deployed system
 - currency
 - disclosed configuration
 - experiment visibility
@@ -178,7 +178,7 @@ This is not reducible to a privacy concern. Privacy asks who may see. Provenance
 
 On August 19 2026 OpenAI previewed **Private Safety Processing** alongside its Zero Data Retention commitment for eligible API deployments, and in doing so documented a distinction the provenance analysis had been holding open.
 
-The publication states that under Zero Data Retention prompts and model responses are not retained after a request is processed, and that customer content is not available to OpenAI personnel for review. It states separately that Private Safety Processing identifies patterns across related interactions rather than evaluating each interaction on its own, and that it draws on customer content **regardless of where that content is stored** — whether on infrastructure the customer controls or in storage OpenAI provides, encrypted with customer-held keys. When a risk is identified, OpenAI receives a narrowly defined signal indicating the type of activity involved, and that signal may determine whether enforcement follows. Personnel do not receive the content even when it is flagged.
+The publication states that under Zero Data Retention prompts and model responses are not retained after a request is processed, and that customer content is not available to OpenAI personnel for review. It states separately that Private Safety Processing identifies patterns across related interactions rather than evaluating each interaction in isolation, and that it draws on customer content **regardless of where that content is stored** — whether on infrastructure the customer controls or in storage OpenAI provides, encrypted with customer-held keys. When a risk is identified, OpenAI receives a narrowly defined signal indicating the type of activity involved, and that signal may determine whether enforcement follows. Personnel do not receive the content even when it is flagged.
 
 The disclosed architecture runs:
 
@@ -233,7 +233,7 @@ This establishes nothing about the relative size of the two contributions. It es
 
 The originating material and what a computational system derives from it are distinct.
 
-A person may retain the historical provenance of an originating structure, dataset, or developmental field while holding little practical capacity to inspect, retrieve, correct, or trace the inferences and derived artifacts produced from it afterward.
+A person may retain the historical provenance of an originating structure, dataset, or developmental field while holding little practical capacity to inspect, retrieve, correct, or trace the inferences and derived artifacts generated from it afterward.
 
 This is **remediation asymmetry**: the capacity to derive and distribute may substantially exceed the originator's capacity to recover the downstream transmission chain, or to reconnect a derivative to the provenance it came from once that chain has become opaque.
 
@@ -259,7 +259,7 @@ The sequence these conditions form runs:
 
 - **Prepublication Contextual Capture** — the system encounters the developmental field
 - **Verification Asymmetry** — the originator cannot see equally far into what the system does with it
-- **Inferential derivation** — the system produces new representations from that field
+- **Inferential derivation** — the system generates new representations from that field
 - **Remediation asymmetry** — those derivatives propagate more readily than the originator can inspect, retrieve, or reconnect them
 - **The synthetic provenance condition** — later derived surfaces come to appear originless or independently originated
 
@@ -276,10 +276,10 @@ Visibility systems may respond to:
 - promotional staff
 - available time
 - platform expertise
-- media-production capacity
+- media preparation capacity
 - or willingness to shape behavior continuously around recommendation systems
 
-An originator may hold chronological and structural precedence while lacking the means required to produce equivalent narrative proliferation.
+An originator may hold chronological and structural precedence while lacking the means required for equivalent narrative proliferation.
 
 What a distribution architecture measures is market legibility: whether a work is positioned, formatted, timed, and amplified in the ways the system reads. That measurement is real, and it determines reach. It measures nothing about the work.
 
@@ -287,7 +287,7 @@ The claim here is not that a work deserves reach. It is that reach and significa
 
 A second asymmetry runs alongside the first. Material promising advantage — a method, an edge, a result obtainable by applying it — is more market-legible than material whose disclosure depends on a change in the one reading it. The first can be evaluated before it is undergone; the second cannot be evaluated until it has been. A distribution architecture reading for engagement reads the first more readily, and that reading is a fact about the architecture rather than about the material.
 
-The second class is not material that **asks** anything. It may ask nothing at all, and simply state what it states. The change is the reader's own, and no text administers it. Material that does administer it — disclosure by grade, degree, or staged initiation, released once a determinate transformation has been performed to someone else's specification — belongs with the first class rather than the second, whatever it promises.
+The second class is not material that **asks** anything. It may ask nothing at all, and simply state what it states. The reader undergoes that change, and no text administers it. Material that does administer it — disclosure by grade, degree, or staged initiation, released once a determinate transformation has been performed to someone else's specification — belongs with the first class rather than the second, whatever it promises.
 
 No ordering of worth is asserted here. The two are distinguished, because a system that reads one well and the other poorly is not reporting their relative worth.
 
@@ -319,35 +319,35 @@ A home may be listed. A work may be published. A person may be permitted to post
 
 ### Ordering as allocation
 
-Where encounter is mediated, ordering does not merely describe demand. It allocates attention, and allocation determines which things are available to be wanted at all. A system that orders is therefore participating in the production of the demand it reports.
+Where encounter is mediated, ordering does not merely describe demand. It allocates attention, and allocation determines which things are available to be wanted at all. A system that orders is therefore participating in the formation of the demand it reports.
 
 ### A cross-domain instance
 
-Housing is the clearest case outside cultural production. Major housing portals describe ranked results, personalized search ranking, recommendation systems, and learning-to-rank scoring built from participant behavior and applied to candidate listings and notifications. These are the platforms' own descriptions of their own architecture.
+Housing is the clearest case outside cultural articulation. Major housing portals describe ranked results, personalized search ranking, recommendation systems, and learning-to-rank scoring built from participant behavior and applied to candidate listings and notifications. These descriptions come from the platforms and concern their operative architectures.
 
 > **Housing availability and housing visibility are no longer the same thing.**
 
 A home may be listed and genuinely available while the intermediary systems through which most buyers search determine how often, to whom, and in what position it becomes legible.
 
-The claim does not require that ordering alone determines an outcome. Price, local demand, financing, condition, and inventory all remain operative. It requires only that distributional mediation materially affects the probability of encounter — and that much the industry's own documentation establishes.
+The claim does not require that ordering alone determines an outcome. Price, local demand, financing, condition, and inventory all remain operative. It requires only that distributional mediation materially affects the probability of encounter — and that much the industry's documentation establishes.
 
 ### The scoring analogy, and what it names
 
 The condition functions as a social credit score functions: participation is conditioned by scoring one does not administer, cannot inspect, and cannot appeal.
 
-Structurally it is more diffuse than a single index, and that diffuseness is what makes it harder to perceive and harder to refuse. What operates is many scoring, ranking, recommendation, relevance, engagement, and eligibility systems, each conditioning whether a thing or a person becomes legible enough to transact at all. **No single composite score is required for lockout to occur, and none needs to exist for the condition to be real** — which is why the analogy holds in function while understating the reach.
+Structurally it is more diffuse than a single index, and that diffuseness is what makes it harder to perceive and harder to refuse. What operates is many scoring, ordering, recommendation, relevance, engagement, and eligibility systems, each conditioning whether a thing or a person becomes legible enough to transact at all. **No single composite score is required for lockout to occur, and none needs to exist for the condition to be real** — which is why the analogy holds in function while understating the reach.
 
 ### The reinforcing condition
 
 Low legibility yields weak engagement signals. Weak engagement signals are then taken as grounds for continued low legibility.
 
-The condition sustains itself without anyone deciding that it should, which is what distinguishes it from suppression. **No act of exclusion is required. The architecture produces exclusion through ordering.**
+The condition sustains itself without anyone deciding that it should, which is what distinguishes it from suppression. **No act of exclusion is required. The architecture effects exclusion through ordering.**
 
 Where distributional advantage is available for purchase, those able to buy or manufacture additional signals exit the loop; those unable to do so remain inside it. This is the mechanism by which the asymmetry of §7 becomes an outcome rather than a disadvantage.
 
 ### Livelihood
 
-Where a person depends on intellectual production for subsistence, and the originating work receives negligible distribution while later popularizations of its fragments become market-legible, the matter is no longer attribution alone. There is a material lockout from the economic consequence of one's own origination.
+Where a person depends on intellectual work for subsistence, and the originating work receives negligible distribution while later popularizations of its fragments become market-legible, the matter is no longer attribution alone. There is a material lockout from the economic consequence of the work that person originated.
 
 ### Machine legibility contra human legibility
 
@@ -394,7 +394,7 @@ This is not a contradiction. It is a **legibility asymmetry between different re
 
 Where machine retrieval substantially exceeds human discovery, an originating artifact may become widely available as computational input before it becomes socially legible as an originating work.
 
-This produces an **Input-Before-Recognition Asymmetry**:
+This constitutes an **Input-Before-Recognition Asymmetry**:
 
 > **originating artifact → high computational retrievability → low human discovery → possible downstream processing / derivation before broad human recognition of the origin**
 
@@ -426,7 +426,7 @@ insufficient to describe its actual distribution condition. The precise question
 
 > **absence of popularity is not absence of opportunity to become legible**
 
-The three conditions form one chain. The **Algorithmic Participation Burden** of §2 states what is demanded of an originator. The **Distributional Asymmetry of Means** of §7 states that the capacity to meet that demand is unequally held. **Algorithmic Lockout** states that inability or refusal to meet it can produce practical exclusion where participation formally remains open.
+The three conditions form one chain. The **Algorithmic Participation Burden** of §2 states what is demanded of an originator. The **Distributional Asymmetry of Means** of §7 states that the capacity to meet that demand is unequally held. **Algorithmic Lockout** states that inability or refusal to meet it can occasion practical exclusion where participation formally remains open.
 
 ---
 
@@ -436,11 +436,11 @@ Three developments arriving together change what a text's origin is taken to be.
 
 **Detection.** Services classify a finished text as AI-generated by examining its surface — phrasing habits, statistical regularities, the characteristic tells of a model's style.
 
-**Watermarking.** From August 2 2026, to comply with the EU AI Act's transparency code, Anthropic embeds a statistical watermark in text generated by Claude models launched on or after that date, applied at the model stratum and worldwide, with signed C2PA provenance metadata attached to generated files. The method follows the SynthID-Text approach. Detection tools are to be published.
+**Watermarking.** From August 2 2026, to comply with the EU AI Act's transparency code, Anthropic embeds a statistical watermark in text generated by Claude models launched on or after that date, applied at the model stratum and worldwide, with signed C2PA provenance metadata attached to generated files. The method follows the SynthID-Text approach. Detection systems are to be published.
 
 **The argument that authorship was never coherent.** People inherit language, work with technologies, write collaboratively, and revise; therefore, the argument runs, the notion of a single human author was always a fiction.
 
-Each is defensible on its own terms. Taken together they perform a substitution.
+Each is defensible within its stated scope. Taken together they perform a substitution.
 
 ### The substitution
 
@@ -517,14 +517,14 @@ The objective is not guaranteed popularity. It is a meaningful opportunity to be
 
 The principle distinguishes opportunity for discovery from guaranteed audience, and both from amplified promotion.
 
-Where echoes of a work draw wide attention while the work itself remains unencountered, the originator is owed acknowledgment at minimum. Absence of preexisting attention should not operate as a recursive reason for continued invisibility.
+Where later articulations of a work's fragments draw wide attention while the work itself remains unencountered, the originator is owed acknowledgment at minimum. Absence of preexisting attention should not operate as a recursive reason for continued invisibility.
 
 ### Verifiable Transparency
 
 Where platforms disclose systems affecting visibility, meaningful auditability should extend as far as practicable to:
 
 - operative determinations
-- production-relevant configuration
+- configuration relevant to operative deployment
 - visibility filters
 - account and content labels
 - material experiments
@@ -592,7 +592,7 @@ Where a system determines what proportion of an interested public encounters a w
 
 Distribution conditions make an origin harder or easier to locate. They do not fracture the relation between a work and its origin.
 
-An originating architecture retains its standing whatever the distribution architecture does. Narrative proliferation purchased or produced by ordering behavior alters what is encountered first; it alters nothing about what was originated when.
+An originating architecture retains its standing whatever the distribution architecture does. Narrative proliferation amplified through payment or ordering behavior alters what is encountered first; it alters nothing about what was originated when.
 
 The provenance analysis holds independently of every claim made here.
 
