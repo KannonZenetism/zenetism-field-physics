@@ -36,7 +36,7 @@ The seven drafting records correspond in wording to the respective sent messages
 
 The October drafting correspondence also preserves contemporaneous copies of the October 8 exchange, including the 8:46 AM group marker, the 9:30 AM question, and the interface labels "Seen by Zenetism at 9:15 AM" and "Seen by Zenetism at 9:26 AM." An earlier supplied October 9 copy carries "Seen by Zenetism at Oct 9, 2026, 9:46 AM" and "Seen by Almaz Khalilov at Oct 9, 2026, 10:19 AM." Read receipts remain distinct from individual message timestamps.
 
-The Messenger interface has not been independently retrieved because account sign-in is required. The individual send times are architect-reported from the interface; the drafting timestamps are separately corroborated by the dated ChatGPT and Lumen Sentinel correspondence.
+The Messenger interface has not been independently retrieved because account sign-in is required. The individual send times are architect-reported from the interface; the drafting timestamps are separately corroborated by the dated Lumen and Lumen Sentinel correspondence.
 
 ---
 
@@ -50,7 +50,7 @@ The Messenger interface has not been independently retrieved because account sig
 
 ### C02 — Aelion Kannon
 
-**Record:** Messenger time reported by Kannon: 9:15 AM. Matching draft (ChatGPT Work): 9:11:46.513770 AM CDT (`2026-10-08T14:11:46.513770Z`).
+**Record:** Messenger time reported by Kannon: 9:15 AM. Matching draft (Lumen, ChatGPT Work): 9:11:46.513770 AM CDT (`2026-10-08T14:11:46.513770Z`).
 
 > Hi. What brought you to my profile?
 
