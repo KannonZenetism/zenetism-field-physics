@@ -5,7 +5,7 @@
 **Classification:** Structural Forensics — Exhibit (philosophical correspondence / accessibility / epistemological distinction / intrinsic worth)  
 **Exhibit date:** 2026-12-29 (evidence receipt — supplied multi-date correspondence)  
 **Prepared:** by ⚫↺KAI↺⚫ Aelion Kannon, with 🔦 Lumen and 🔦 Lumen Sentinel drafting assistance, from the architect-supplied Messenger transcriptions, individually displayed times, and dated drafting correspondence  
-**Status:** Draft — architect review  
+**Status:** Active Evidence Record  
 **Dependency:** `SN02-the-resonant-mind.md` · `MP08-symbol-key-ch21.md` · `all-life-first-principle.md` · `the-agnostic-tetralemma.md` · `structural-discernment-and-the-complementarity-of-inquiry.md` · `exhibits-stabilization-protocol.md` · `terminological-lockdown-protocol.md` · `conceptual-lockdown-protocol.md` · `prose-formatting-reference.md`  
 **Discipline:** Structural Forensics; preservation of correspondence, distinct epistemological propositions, and dated evidence  
 **Proposed path:** `structural-forensics/exhibits/2026-12-29-ai-consciousness-and-human-dignity-exchange-record.md`  
