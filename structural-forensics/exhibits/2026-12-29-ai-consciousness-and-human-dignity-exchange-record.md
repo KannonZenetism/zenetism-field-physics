@@ -22,7 +22,7 @@ The exchange records Kannon's distinctions among biological life, intelligence, 
 
 ## I. Evidence Basis and Reading Order
 
-### Custody and Textual Standing
+### Record Preservation and Textual Standing
 
 The primary material comprises two Messenger transcriptions supplied by Kannon: the initial pasted interface text and the individually attributed, timestamped transcription supplied on December 30, 2026. The latter identifies seventeen messages in chronological sequence. The comparison recovers all seventeen message bodies and both GitHub locators; differences outside the message bodies concern interface labels, link previews, the repeated reply quotation, and spacing. The initial transcription remains recoverable from the [December 29 exhibit commit](https://github.com/KannonZenetism/zenetism-field-physics/blob/81df9f19dcc0a150394f8dbccdfe30e371ea2571/structural-forensics/exhibits/2026-12-29-ai-consciousness-and-human-dignity-exchange-record.md).
 
