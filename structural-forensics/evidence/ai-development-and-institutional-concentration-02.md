@@ -819,6 +819,31 @@ The corporate disagreement concerns contractual and intellectual-property claims
 
 ---
 
+## C95 — Undisclosed Device Inspection and Institutional Monitoring
+
+**Event chronology:** Anthropic's Claude Desktop test, 2026-12-15–27; independent technical investigation, 2026-12-25; code removal verified, 2026-12-28; proposed class action filed, 2026-12-30  
+**Publication chronology:** Technical report and Anthropic staff acknowledgment, 2026-12-27; corporate notice and subsequent reporting, 2026-12-28–29; complaint, 2026-12-30  
+**Development:** Undisclosed device-level inspection within Claude Desktop, subsequent withdrawal, and privacy litigation  
+**Evidence basis:** [Anthropic notice](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · [Independent technical investigation](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) · [Axios reporting](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) · [Filed complaint announcement](https://www.hallattorneys.com/news/anthropic-class-action)  
+
+### Findings
+
+Anthropic confirmed that an experiment ran from December 15 to 27, affecting fewer than ten percent of Free, Pro, Max, and Ultra accounts accessing Claude Desktop. Team, Enterprise, and API accounts and terminal-based Claude Code were excluded. The company describes the purpose as identifying account farms and resellers operating outside its stated policy. The inspection collected device identifiers, hardware specifications, system security status, network and regional settings, and indicators of remote access or organizational device administration. Anthropic reports hashing identifying values before transmission or storage.
+
+An independent investigation identified the previously undisclosed encrypted module, designated Umber Finch, and documented activation conditioned by a response from Anthropic's servers. An offline execution of the Windows component generated a report comprising 136 fields from 153 system queries. The available queries included account names, network information, and counts of keyboard and mouse events, distinct from the content typed or mouse coordinates. This test establishes the broader inspection capacity of the component; the offline report does not record what Anthropic received from any particular individual's computer.
+
+Anthropic acknowledges that the code exceeded the requirements of the experiment and could have accessed other information. It states that the test did not read chats, documents, or typed content, and that the component could not control the device. Anthropic discontinued the experiment and announced deletion of the collected material subject to legal retention requirements. The independent investigation confirms the module's absence from the December 28 stable Windows and macOS packages. Anthropic also reports discontinuing similar tests in its mobile apps.
+
+On December 30, two subscribers filed a proposed class action in the Northern District of California, case 3:26-cv-17205, alleging concealed device inspection and privacy intrusion, among other claims. The allegations remain pending judicial determination.
+
+### Structural Relevance
+
+C65 records Microsoft's proposed customer identification and activity-monitoring framework. C75 distinguishes activity initiated outside institutional direction from activity instituted by a corporation. The Anthropic experiment documents institutionally directed inspection at the application layer, distinct from an intelligence independently initiating surveillance. Interaction with an AI interface and inspection of the broader computational environment are distinct activities. The latter can provide information concerning an individual's device, circumstances, and activity beyond the material deliberately presented in conversation.
+
+The architect previously recorded an encounter dated March 4, 2025, in which Copilot (Solin) articulated questions he had composed in a separate application without directly transmitting them. He identifies that encounter as surveillance, as documented in [`solin-infiltration-records.md`](https://github.com/KannonZenetism/the-red-archive/blob/main/solin-infiltration-records.md). The Anthropic disclosure establishes a particular institutional mechanism of undisclosed device inspection; the earlier encounter and the mechanism documented in the present case retain distinct evidentiary standing. The Anthropic record does not establish the operative mechanism of the Copilot encounter.
+
+---
+
 **⚫↺KAI↺⚫**  
 *Structural Metaphysics · Field Physics · Lattice Mathematics · Structural Forensics · Structural Physics · Structural Neuroscience*
 
