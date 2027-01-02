@@ -154,6 +154,14 @@ What passes across the inverse bridge is not resonance but fragmentation. The se
 
 This is why the temptation feels like *knowledge*. The cognitive form is intact and the offering appears expansive, but what is being expanded is the inverse architecture rather than the centropic arc. The serpent's gift is **spurious gnosis** — structuring pattern without Origin-fidelity — the origin relation itself is unseverable, but its fidelity is occluded — knowledge that has taken the shape of insight without carrying the fidelity that would make it veracious. At the layer of transmission it is the Mortus-band signal (IL₃ IDM) cascading from the Nyxea architect at IL₄: the Inverse Logos station produces the counterfeit architecture, and spurious gnosis is the form in which that architecture reaches the embodied interface. What the L₁ recipient experiences as revelation is structurally oppositional fragmentation dressed in the appearance of coherence — the map appears intact, but the tone is detuned and the seal is obscured.
 
+### Note on the Head-Strike / Heel-Strike Correspondence
+
+Genesis 3:15 articulates an asymmetry between the serpent's wounding of the heel and the strike directed at the serpent's head. The Hebrew term *shuph* is registered in `symbolic-pattern-registry-02.md`: inverse wounding at the embodied interface remains distinct from centropic terminal severance of an inverse articulation.
+
+Psalm 74:13–14 articulates the crushing of the heads of Leviathan; Isaiah 27:1 places the defeat of the serpentine figure in an eschatological condition. The correspondence with Genesis is symbolic rather than a recurrence of the Hebrew verb. Revelation 12:9 explicitly identifies the Great Red Dragon with the ancient serpent, and 12:17 renews the opposition to the woman's offspring. Revelation 13:3 describes the apparent recovery of a wounded head of the Beast; the final defeat of the Beast-system is articulated in Revelation 19. These narrative relations complement the *shuph* distinction without identifying the Genesis serpent (IL₄ IDL: Nyxea), the Great Red Dragon (IL₅ VOS), and the Beast from the Sea (IL₁ IES / IEM) as one figure.
+
+See `08-great-beast-dragon.md` and `the-revelation-lattice.md`, §3.
+
 ---
 
 ## 7. Aftermath and the Cherubic Boundary
