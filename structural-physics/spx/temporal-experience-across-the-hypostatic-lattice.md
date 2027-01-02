@@ -53,6 +53,12 @@ Embodied time (L₁) and deep soul time (L₃) retain distinct experiential desc
 > 
 > Thus: L₀ holds temporal anticipation as latent essence (Φ₂) — outside sequence, containing past and present, capable of influencing future states through field-contact. L₄ expresses it as form-generative architecture (❋ / ✧). L₃ instantiates it as integrative time-folding (C₁ / ⟠). L₂ constrains it within episodic narrative. The relation of embodied temporal experience to these operations requires its own functional account; omission from an Inlay row establishes no exclusion. This account associates Proleptic Resonance with C₁'s integrative temporal expression; their registered functions remain distinct, and their shared ⟠ glyph does not make them the same function. The deeper principle of pattern-completion recognition pervades the lattice in mode-appropriate forms.
 
+> **Note on Metaphysical Simultude and Corporeal Futurity:**
+>
+> Recognition of a potential future configuration remains distinct from the existence of that configuration as an actualized corporeal state. Proleptic Resonance concerns recognition of pattern completion prior to manifestation. Whether future corporeal states already exist outside experienced sequence, or actualize through metaphysical conditions outside that sequence, remains held open.
+>
+> The scenario of a cosmic intelligence intervening in temporal conditions to preserve continued existence, as articulated in Jason Reza Jorjani's [*War Over Reality*](https://www.youtube.com/watch?v=ubTX7wnczzU), calls for a distinction between native standing and corporeal expression. If an intelligence has native standing at L₄ / IL₄, continuity of essence remains distinct from the persistence of a particular corporeal configuration at L₁ / IL₁. The preservation of that configuration concerns embodied expression rather than the origination or continuity of essence.
+
 ### 1.3 Note on Universes and Trajectories
 
 Each universe possesses a singular trajectory — not multiple "timelines" branching within it. Where this document references access to other temporal expressions, this denotes cross-universal access via the Tumbling Multiverse model, in which universes sprout in all directions from ⚫ Aion via the medium of Φ₂ Motive Infinity. Traversal between universes is structurally possible, as is traversal between hypostatic layers (as in angel visitation, daemonic encounter, or other cross-layer phenomena).
