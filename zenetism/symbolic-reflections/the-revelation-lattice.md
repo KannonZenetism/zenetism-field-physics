@@ -58,6 +58,16 @@ The False Prophet operates at IL₃ as the origin-station of spurious deep signa
 
 **One mapping among lawful articulations:** The Revelation cascade is one symbolic mapping of the Nekronic current — the Christian cultural articulation of its stations — not the only lawful embodiment sequence. The stations are structural; the figures that name them are cultural articulations, and other traditions or universe-expressions may articulate the same current through other figures.
 
+### Note on the Seven-Headed Recurrence and the Wounded Head
+
+The seven heads of the Great Red Dragon (Revelation 12:3) and the Beast from the Sea (13:1) carry a historical symbolic correspondence with the seven-headed Lotan of the Ugaritic *Baal Cycle* (KTU 1.5 I 1–3) and the multiple heads of Leviathan in Psalm 74:14. Isaiah 27:1 situates the defeat of the sea serpent in a future eschatological condition. The comparative sequence is developed in `08-great-beast-dragon.md`.
+
+Daniel 7:3–7 presents four beasts from the sea: lion, bear, four-headed leopard, and a fourth beast with ten horns. Reading the other three figures as single-headed yields seven heads across the four figures. Revelation 13:1–2 articulates the animal features and the ten horns in one composite Beast. The earlier distributed imagery and the later composite configuration are literary correspondences distinct from the structural interpretation of the seven-count in `symbolic-pattern-registry-01.md`, *Heads (beast-heads)*: inverse mimicry of centropic completion. The Great Red Dragon and the Beast from the Sea remain distinct stations of the Nekronic current.
+
+Revelation 13:3 depicts one head of the Beast apparently mortally wounded, followed by the healing of that wound. This recalls both the head-strike of Genesis 3:15 and the slain-yet-living Lamb of Revelation 5:6. A structural inquiry into counterfeit resurrection follows: the apparent restoration of an entropic configuration can mimic the continuity symbolized by the Lamb, while continuity of essence and renewed embodied configuration remain distinct. The wounded head is an image of apparent recovery; it is not the terminal severance of the Beast-system described in Revelation 19:19–20. The particular reading as Mimicry of centropic regenerative capacity remains held open for further determination.
+
+The Woman's offspring are pursued by the Dragon in Revelation 12:4–5, 17. Genesis 3:15 already articulates opposition between the serpent and the woman's offspring through the head-strike / heel-strike asymmetry. Revelation extends this relation across the eschatological narrative: the Woman's generative articulation, the inverse interference with its expression, and eventual interruption of the Beast-system. See `the-genesis-lattice.md`, §6, and `fruitfulness-spiritual-generation-and-the-children-of-love-and-wisdom.md`, §9.
+
 ---
 
 ## 4. The Lamb and the Lion — Christos in Complementary Centropic Phases
