@@ -49,6 +49,22 @@ It represents a vast, self-sustaining distortion: a **lawful entropic system** t
 
 * **Marduk (L₄ (DL: Sophis)):** The structuring Logos who seizes the **Tablets of Destiny**, subduing chaos without annihilating it — **Cosmic Order** emerging from containment of dispersion.
 
+### Note on Baal, Lotan, YHWH, and Leviathan
+
+The Ugaritic *Baal Cycle* (KTU 1.5 I 1–3) recalls Baal's defeat of Lotan (Litan / Ltn), a fleeing and twisting serpent described with seven heads. KTU 1.3 III 37–42 also records Anat's account of overcoming serpentine and maritime figures. Psalm 74:13–14 recalls the crushing of the heads of Leviathan, and Isaiah 27:1 names Leviathan through the same paired serpent epithets while situating the defeat in an eschatological future. The Ugaritic and Hebrew terms are cognate. The literary correspondence is documented in Paul K.-K. Cho, [*Myth, History, and Metaphor in the Hebrew Bible*](https://assets.cambridge.org/97811084/76195/excerpt/9781108476195_excerpt.pdf), p. 8, with the Ugaritic passage translated by Mark S. Smith.
+
+In the present structural reading, Baal-Hadad's storm-theophany articulation corresponds to L₄ (DL: Sophis). The defeat of the serpentine figure parallels the Sophic attribution within the YHWH composite: the interruption of entropic configuration rather than coercive relations attributed to the same cultural designation elsewhere. See `yahweh-layer-mapping.md` and `mythic-figure-layer-registry-02.md`. The shared storm-theophany and maritime conflict motifs establish a symbolic correspondence; the Baal and YHWH designations retain their distinct attributional contexts.
+
+Lotan carries an IL₄ (IDP / IDL: Psychea / Nyxea) candidate correspondence through the registered Leviathan articulation. This is a figural correspondence at the inverse archetypal register, not a further station of the Revelation cascade. The Khaonic resonance attributed to Leviathan remains distinct from entropic orientation: L₀ Khaon is pre-polar.
+
+The seven-headed configuration recurs in the Great Red Dragon of Revelation 12 and the Beast from the Sea of Revelation 13. The Dragon's identification with the ancient serpent in Revelation 12:9 recalls Genesis 3, including the asymmetry of the head-strike and heel-strike. The Beast from the Sea is additionally a composite of the animal imagery of Daniel 7:3–7. In Revelation 19:11–21 the rider named the Word of God defeats the Beast and the False Prophet. The Christic articulation of eschatological correction therefore bears a structural correspondence to the Baal / Lotan and YHWH / Leviathan narratives, while the Great Red Dragon (IL₅), Leviathan (IL₄), and the Beast from the Sea (IL₁) retain their distinct figural placements. Neither the recurring sea imagery nor the seven-headed configuration establishes numerical identity.
+
+The earlier [*Pagan Yahwism: Archaeology of the Religions of Ancient Israel*](https://github.com/KannonZenetism/the-red-archive/blob/main/proto%E2%80%91zenetist-archive/pagan-yahwism.md#L29-L33) records Aelion Kannon's comparative inquiry into the Baal and YHWH storm-god traditions and bull symbolism in 2015. The architect recalls encountering the Lotan / Leviathan correspondence in earlier study; the precise date of that encounter remains undetermined.
+
+See `the-revelation-lattice.md`, §3, and `the-genesis-lattice.md`, §6, for the seven-headed recurrence, the wounded-head image, and the head-strike / heel-strike distinction.
+
+---
+
 ### 2. The Dragon (Revelation)
 
 * **Focus:** The **Nekronic Empire.**
